@@ -296,6 +296,27 @@ export const MATH_REFERENCE={
     derivative:[rule('İstemci–sunucu süre alt sınırı','Client–server lower bound',cs)],
     integral:[rule('P2P süre alt sınırı','P2P lower bound',p2p)]
   },
+  'kurose-ross-8e:2.2':{
+    derivative:[
+      rule('Kalıcı olmayan HTTP (seri, bağlantılar art arda)','Non-persistent HTTP (serial connections)',sub(v('T'),v('non-serial'))+eq+n(2)+o('·')+p(n(1)+plus+v('N'))+o('·')+v('RTT')+plus+f(sub(v('L'),v('total')),v('R'))),
+      rule('Kalıcı ardışık olmayan HTTP (N nesne)','Persistent HTTP without pipelining (N objects)',sub(v('T'),v('persist-seq'))+eq+p(n(2)+plus+v('N'))+o('·')+v('RTT')+plus+f(sub(v('L'),v('total')),v('R'))),
+      rule('Kalıcı ardışık (pipelined) HTTP','Persistent pipelined HTTP',sub(v('T'),v('pipelined'))+eq+n(3)+o('·')+v('RTT')+plus+f(sub(v('L'),v('total')),v('R'))),
+      rule('HTTP/2 serpiştirilmiş küçük nesne bitişi (N küçük nesne, F çerçeve)','HTTP/2 interleaved finish (N small objects, F frames)',sub(v('F'),v('h2,small'))+eq+n(2)+o('·')+v('N'))
+    ],
+    integral:[
+      rule('Kurumsal erişim trafiği yoğunluğu','Institutional access traffic intensity',v('ρ')+eq+p(n(1)+minus+v('h'))+o('·')+f(v('a')+o('·')+sub(v('L'),v('obj')),v('R'))+o('<')+n(1)),
+      rule('Web önbelleği ağırlıklı ortalama gecikmesi','Web cache weighted average delay',sub(v('T'),v('avg'))+eq+v('h')+o('·')+sub(v('T'),v('LAN'))+plus+p(n(1)+minus+v('h'))+o('·')+sub(v('T'),v('miss')))
+    ]
+  },
+  'kurose-ross-8e:2.3':{
+    derivative:[
+      rule('7-bit ASCII Base64 SMTP yükü','7-bit ASCII Base64 SMTP payload',sub(v('L'),v('SMTP'))+eq+sub(v('L'),v('hdr'))+plus+n(4)+o('·')+o('⌈')+f(sub(v('L'),v('bin')),n(3))+o('⌉')),
+      rule('Kalıcı SMTP oturumu (k ileti)','Persistent SMTP session (k messages)',sub(v('T'),v('SMTP'))+p(v('k'))+eq+p(n(2)+plus+n(3)+v('k'))+o('·')+v('RTT')+plus+v('k')+o('·')+f(sub(v('L'),v('SMTP')),v('R')))
+    ],
+    integral:[
+      rule('Base64 boyut genişleme oranı (4/3 ≈ +33,3%)','Base64 size expansion ratio (4/3 ≈ +33.3%)',f(sub(v('L'),v('Base64')),sub(v('L'),v('bin')))+o('≈')+f(n(4),n(3)))
+    ]
+  },
   '7.5':{
     derivative:[dProduct,dExpChain,dSin,dCos,dOperatorDet,dCramerOperator,dLaplacePrime,dLaplaceSecond,dHeavisideShift,dDiracLaplace,dJordanChain,dFundamentalMatrixEq],
     integral:[iExpA,iParts,iInversePartialFrac,iInverseConvolution,iMatrixVariation,iStateTransition]

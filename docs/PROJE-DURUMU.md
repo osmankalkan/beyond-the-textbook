@@ -69,3 +69,8 @@ Türkçe ve İngilizce ders, §2.1’in mimari, süreç, soket, taşıma hizmeti
 ## 24 Kasım 2026 — Çalışma masası
 
 Kitap rafı, ders notu, rehber ve deney, sınav kliniği, kişisel not ve kitap haritası onaylanan retro kabuğu kullanır. İki kitabın kataloğu, ders bazlı kayıtlar ve çift dilli deneyler aynı çalışma zamanı üzerinden çalışır. [Arayüz standardı](UI-STANDARD.md) sonraki dersler için bağlayıcıdır.
+
+## 5 Aralık 2026 — Kurose & Ross §2.2 Web ve HTTP ve §2.3 İnternet’te Elektronik Posta
+
+- **§2.2 Web ve HTTP (`kurose-ross-8e:2.2`):** Basılı s. 95–116 (PDF s. 106–127), Şekil 2.6–2.13 ve Problemler P1, P3–P13 temelinde §2.2.1–§2.2.6 bütünü tamamlandı (`dist/models/web-http.js`, `dist/labs/web-http/controller.js`, `dist/lessons/kurose-ross-8e/2-2/`). 6 özgün SVG şema, 6 blok ve 19 satır içi MathML formülü, 2 tahmin, ikişer 5 adımlı türetim, 22 puanlık 4 klinik vakası ve 12 soru eklendi.
+- **§2.3 İnternet’te Elektronik Posta (`kurose-ross-8e:2.3`):** Basılı s. 116–122 (PDF s. 127–133), Şekil 2.14–2.16, R15–R17 ve P15–P17 temelinde §2.3.1–§2.3.3 tamamlandı (`dist/models/electronic-mail.js`, `dist/labs/electronic-mail/controller.js`, `dist/lessons/kurose-ross-8e/2-3/`). 4 özgün SVG şema, 2 blok ve eşlenmiş satır içi MathML formülü, 2 tahmin, ikişer 5 adımlı türetim, 22 puanlık 4 klinik vakası ve 12 soru içerir; 3 sekmeli labda Alice→Bob uçtan uca akış, Base64 ASCII genişlemesi, Port 25 SMTP el sıkışma izi ve Problem P17 `Received:` spam izleme yer alır. Doğrulama: `python3 build_math.py`, `npm test` ve `git diff --check` hatasız geçer.

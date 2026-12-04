@@ -1095,7 +1095,9 @@ const labHost=createLabHost({
   'network-defense':()=>import('./labs/network-defense/controller.js'),
   'network-history':()=>import('./labs/network-history/controller.js'),
   'network-review':()=>import('./labs/network-review/controller.js'),
-  'application-principles':()=>import('./labs/application-principles/controller.js')
+  'application-principles':()=>import('./labs/application-principles/controller.js'),
+  'web-http':()=>import('./labs/web-http/controller.js'),
+  'electronic-mail':()=>import('./labs/electronic-mail/controller.js')
 });
 const studyGuide=createStudyGuide(document.querySelector('#lesson-guide'));
 async function activateLab(){

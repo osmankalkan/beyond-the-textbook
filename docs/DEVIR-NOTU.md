@@ -38,3 +38,5 @@ Yerel tarayıcı incelemesinde §1.1 ve §1.2'nin rehber ve klinik verileri bulu
 22 Kasım 2026: Kurose & Ross §2.1 tamamlandı. Ders `dist/lessons/kurose-ross-8e/2-1/`, iki deney `dist/labs/application-principles/controller.js` altında. Kullanıcı incelemesi sonrası sıradaki başlık §2.2 Web ve HTTP.
 
 24 Kasım 2026: Çalışma masası varsayılan arayüzdür. Yeni dersleri [arayüz standardına](UI-STANDARD.md) göre geliştir. Stil ve özgün görseller `dist/retro/` altında. Eski görünümler `?ui=classic` ve `?ui=focus` üzerinden açılabilir.
+
+5 Aralık 2026: **Kurose & Ross §2.2 Web ve HTTP (`kurose-ross-8e:2.2`)** ve **§2.3 İnternet’te Elektronik Posta (`kurose-ross-8e:2.3`)** tamamlandı (`dist/models/web-http.js`, `dist/labs/web-http/controller.js`, `dist/lessons/kurose-ross-8e/2-2/`, `dist/models/electronic-mail.js`, `dist/labs/electronic-mail/controller.js`, `dist/lessons/kurose-ross-8e/2-3/`). Toplam hazır ders sayısı **37** (Xie 26 + Kurose & Ross 11). Kullanıcı incelemesi sonrası sıradaki başlık **§2.4 DNS — İnternet’in Dizin Hizmeti** veya kullanıcı talebine göre devam edilir.

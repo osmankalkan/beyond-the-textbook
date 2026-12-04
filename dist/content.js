@@ -32,6 +32,8 @@ import {networkDefenseLesson} from './lessons/kurose-ross-8e/1-6/content.js';
 import {networkHistoryLesson} from './lessons/kurose-ross-8e/1-7/content.js';
 import {networkReviewLesson} from './lessons/kurose-ross-8e/1-8/content.js';
 import {applicationPrinciplesLesson} from './lessons/kurose-ross-8e/2-1/content.js';
+import {webHttpLesson} from './lessons/kurose-ross-8e/2-2/content.js';
+import {electronicMailLesson} from './lessons/kurose-ross-8e/2-3/content.js';
 import { deepLocalize, normalizeLang } from './i18n.js';
 
 export const LEGACY_LESSON_ID = 'xie-2010:3.1';
@@ -1132,7 +1134,9 @@ export const BOOKS = [
       networkDefenseLesson,
       networkHistoryLesson,
       networkReviewLesson,
-      applicationPrinciplesLesson
+      applicationPrinciplesLesson,
+      webHttpLesson,
+      electronicMailLesson
     ],
     chapters: [
       [

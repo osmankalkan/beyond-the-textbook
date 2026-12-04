@@ -9,7 +9,7 @@ An interactive study desk for mathematics and computer networking, in English an
 | Textbook | Ready to study |
 | --- | --- |
 | *Differential Equations for Engineers* · Wei-Chau Xie | 26 lessons, from first-order equations to Laplace transforms and linear systems |
-| *Computer Networking: A Top-Down Approach* · Kurose & Ross, 8th ed. | 9 lessons covering all of Chapter 1 and the principles of network applications (§2.1) |
+| *Computer Networking: A Top-Down Approach* · Kurose & Ross, 8th ed. | 11 lessons covering all of Chapter 1, application principles (§2.1), the Web & HTTP (§2.2), and electronic mail (§2.3) |
 
 The first networking lesson traces how home, mobile, and enterprise networks reach a datacenter.
 
