@@ -60,6 +60,8 @@ AUTO_BLOCK_SETS = [
     ('lessons/kurose-ross-8e/2-1/lesson.md', 'lessons/kurose-ross-8e/2-1/lesson-en.md', 'lessons/kurose-ross-8e/2-1/math.json'),
     ('lessons/kurose-ross-8e/2-2/lesson.md', 'lessons/kurose-ross-8e/2-2/lesson-en.md', 'lessons/kurose-ross-8e/2-2/math.json'),
     ('lessons/kurose-ross-8e/2-3/lesson.md', 'lessons/kurose-ross-8e/2-3/lesson-en.md', 'lessons/kurose-ross-8e/2-3/math.json'),
+    ('lessons/kurose-ross-8e/2-4/lesson.md', 'lessons/kurose-ross-8e/2-4/lesson-en.md', 'lessons/kurose-ross-8e/2-4/math.json'),
+    ('lessons/kurose-ross-8e/2-5/lesson.md', 'lessons/kurose-ross-8e/2-5/lesson-en.md', 'lessons/kurose-ross-8e/2-5/math.json'),
 ]
 
 # Optional named formula registries let activities use IDs rather than JSON order.
@@ -237,6 +239,16 @@ INLINE_SETS = {
     'lessons/kurose-ross-8e/2-3/lesson.md': (
         'lessons/kurose-ross-8e/2-3/lesson-en.md',
         'lessons/kurose-ross-8e/2-3/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/2-4/lesson.md': (
+        'lessons/kurose-ross-8e/2-4/lesson-en.md',
+        'lessons/kurose-ross-8e/2-4/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/2-5/lesson.md': (
+        'lessons/kurose-ross-8e/2-5/lesson-en.md',
+        'lessons/kurose-ross-8e/2-5/inline.json',
         None,
     ),
 }

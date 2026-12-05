@@ -317,6 +317,24 @@ export const MATH_REFERENCE={
       rule('Base64 boyut genişleme oranı (4/3 ≈ +33,3%)','Base64 size expansion ratio (4/3 ≈ +33.3%)',f(sub(v('L'),v('Base64')),sub(v('L'),v('bin')))+o('≈')+f(n(4),n(3)))
     ]
   },
+  'kurose-ross-8e:2.4':{
+    derivative:[
+      rule('DNS sorgu + yanıt mesaj sayısı (H_servers dış sunucu)','DNS query + reply message count (H_servers external hops)',sub(v('N'),v('msg'))+eq+n(2)+o('·')+p(n(1)+plus+sub(v('H'),v('servers')))),
+      rule('Toplam DNS + HTTP ilk nesne gecikmesi','Total DNS + single-object HTTP latency',sub(v('T'),v('total'))+eq+sub(v('T'),v('DNS'))+plus+n(2)+o('·')+sub(v('RTT'),n(0)))
+    ],
+    integral:[
+      rule('Kaynak Kaydı dörtlüsü (Name, Value, Type, TTL)','Resource Record four-tuple (Name, Value, Type, TTL)',p(v('Name')+o(',')+v('Value')+o(',')+v('Type')+o(',')+v('TTL')))
+    ]
+  },
+  'kurose-ross-8e:2.5':{
+    derivative:[
+      rule('İstemci–sunucu dağıtım süresi (Denklem 2.1)','Client–server distribution time (Equation 2.1)',cs),
+      rule('P2P dağıtım süresi (Denklem 2.3)','P2P distribution time (Equation 2.3)',p2p)
+    ],
+    integral:[
+      rule('Tam örgü (Mesh) overlay kenar sayısı (P25)','Full-mesh overlay edge count (P25)',v('E')+eq+f(v('N')+p(v('N')+minus+n(1)),n(2)))
+    ]
+  },
   '7.5':{
     derivative:[dProduct,dExpChain,dSin,dCos,dOperatorDet,dCramerOperator,dLaplacePrime,dLaplaceSecond,dHeavisideShift,dDiracLaplace,dJordanChain,dFundamentalMatrixEq],
     integral:[iExpA,iParts,iInversePartialFrac,iInverseConvolution,iMatrixVariation,iStateTransition]
