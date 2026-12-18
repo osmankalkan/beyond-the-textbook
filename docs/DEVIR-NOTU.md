@@ -39,4 +39,8 @@ Yerel tarayıcı incelemesinde §1.1 ve §1.2'nin rehber ve klinik verileri bulu
 
 24 Kasım 2026: Çalışma masası varsayılan arayüzdür. Yeni dersleri [arayüz standardına](UI-STANDARD.md) göre geliştir. Stil ve özgün görseller `dist/retro/` altında. Eski görünümler `?ui=classic` ve `?ui=focus` üzerinden açılabilir.
 
-5 Aralık 2026: **Kurose & Ross §2.2–§2.5** tamamlandı (§2.5 `dist/models/p2p-distribution.js`, `dist/labs/p2p-distribution/controller.js`, `dist/lessons/kurose-ross-8e/2-5/`). Toplam hazır ders sayısı **39** (Xie 26 + Kurose & Ross 13). Kullanıcı incelemesi sonrası sıradaki başlık **§2.6 Video Akışı ve İçerik Dağıtım Ağları (CDN)** veya kullanıcı talebine göre devam edilir.
+17 Aralık 2026: **Kurose & Ross 2. Ünite (2.1–2.8) eksiksiz tamamlandı** (2.6 `video-cdn`, 2.7 `socket-programming`, 2.8 `app-review` eklendi). Toplam hazır ders sayısı **42** (Xie 26 + Kurose & Ross 16). Kullanıcı incelemesi sonrası sıradaki ünite **3. Ünite (Taşıma Katmanı — 3.1)** veya kullanıcı talebine göre devam edilir.
+
+17 Aralık 2026 (Sade görünüm kuralı): Kullanıcı talebiyle [UI-STANDARD.md](UI-STANDARD.md) ve `AGENTS.md` içine **sade görünüm ve metin temizliği** kuralı eklendi (`§` simgesi kaldırıldı, uzun kaynak blokları ufak kapalı `▸ Kaynak` açılır etiketine alındı, `Formül özeti` etiketine geçildi, `<pre>` taşması giderildi).
+
+18 Aralık 2026 (Toplu sade görünüm revizyonu tamamlandı): Xie (1.1–7.5) ve Kurose & Ross (1.1–2.8) dahil tüm derslerdeki uzun sağ panel maddeleri 2–4 kelimelik kısa özetlere indirildi; başlıklardaki/şekil alt yazılarındaki/kod yorumlarındaki parantez ve sayfa kalabalığı (`(basılı s. ..., PDF s. ...)`, `Uyarlaması`, `Adapted from`) 22 ders dosyasında (98 satır) ve `dist/i18n.js` alt bilgi metinlerinde (20 satır) temizlendi. `dist/` metin dosyalarında kalan `§` sayısı: 0.

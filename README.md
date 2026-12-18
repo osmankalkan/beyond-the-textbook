@@ -9,14 +9,17 @@ An interactive study desk for mathematics and computer networking, in English an
 | Textbook | Ready to study |
 | --- | --- |
 | *Differential Equations for Engineers* · Wei-Chau Xie | 26 lessons, from first-order equations to Laplace transforms and linear systems |
-| *Computer Networking: A Top-Down Approach* · Kurose & Ross, 8th ed. | 13 lessons covering all of Chapter 1 and §§2.1–2.5 (application principles, Web/HTTP, e-mail, DNS, and P2P/BitTorrent) |
+| *Computer Networking: A Top-Down Approach* · Kurose & Ross, 8th ed. | 16 lessons covering all of Chapter 1 (1.1–1.8) and all of Chapter 2 (2.1–2.8) |
 
-The first networking lesson traces how home, mobile, and enterprise networks reach a datacenter.
+Each lesson pairs bilingual notes (English and Turkish) and inline diagrams with interactive labs, worked exam cases, and practice questions. Source references stay tucked inside collapsible `Source` / `Kaynak` toggles to keep the reading view focused.
 
 ![Networking lesson with an Internet topology diagram, lesson outline, and source references](docs/images/networking-lesson.webp)
 
 ## Run locally
 
-With Node.js installed, run `npm start` and open the local address printed in the terminal. No dependency install or build step is needed. Run `npm test` to check the models, lesson content and lab lifecycle.
+With Node.js installed, run `npm start` and open the local address printed in the terminal. No dependency install or build step is needed.
+
+- Run `npm test` to check the models, lesson content, formulas, and lab lifecycle.
+- Run `python3 build_math.py` after editing LaTeX equations in lesson Markdown files.
 
 [Architecture](ARCHITECTURE.md) · [UI standard](docs/UI-STANDARD.md) · [Project status](docs/PROJE-DURUMU.md)
