@@ -39,6 +39,21 @@ import {p2pDistributionLesson} from './lessons/kurose-ross-8e/2-5/content.js';
 import {videoCdnLesson} from './lessons/kurose-ross-8e/2-6/content.js';
 import {socketProgrammingLesson} from './lessons/kurose-ross-8e/2-7/content.js';
 import {appReviewLesson} from './lessons/kurose-ross-8e/2-8/content.js';
+import {transportServicesLesson} from './lessons/kurose-ross-8e/3-1/content.js';
+import {muxDemuxLesson} from './lessons/kurose-ross-8e/3-2/content.js';
+import {udpTransportLesson} from './lessons/kurose-ross-8e/3-3/content.js';
+import {reliableTransferLesson} from './lessons/kurose-ross-8e/3-4/content.js';
+import {tcpTransportLesson} from './lessons/kurose-ross-8e/3-5/content.js';
+import {congestionPrinciplesLesson} from './lessons/kurose-ross-8e/3-6/content.js';
+import {tcpCongestionLesson} from './lessons/kurose-ross-8e/3-7/content.js';
+import {transportEvolutionLesson} from './lessons/kurose-ross-8e/3-8/content.js';
+import {transportReviewLesson} from './lessons/kurose-ross-8e/3-9/content.js';
+import {networkOverviewLesson} from './lessons/kurose-ross-8e/4-1/content.js';
+import {routerInternalsLesson} from './lessons/kurose-ross-8e/4-2/content.js';
+import {ipAddressingLesson} from './lessons/kurose-ross-8e/4-3/content.js';
+import {generalizedSdnLesson} from './lessons/kurose-ross-8e/4-4/content.js';
+import {middleboxesLesson} from './lessons/kurose-ross-8e/4-5/content.js';
+import {dataplaneReviewLesson} from './lessons/kurose-ross-8e/4-6/content.js';
 import { deepLocalize, normalizeLang } from './i18n.js';
 
 export const LEGACY_LESSON_ID = 'xie-2010:3.1';
@@ -1146,7 +1161,22 @@ export const BOOKS = [
       p2pDistributionLesson,
       videoCdnLesson,
       socketProgrammingLesson,
-      appReviewLesson
+      appReviewLesson,
+      transportServicesLesson,
+      muxDemuxLesson,
+      udpTransportLesson,
+      reliableTransferLesson,
+      tcpTransportLesson,
+      congestionPrinciplesLesson,
+      tcpCongestionLesson,
+      transportEvolutionLesson,
+      transportReviewLesson,
+      networkOverviewLesson,
+      routerInternalsLesson,
+      ipAddressingLesson,
+      generalizedSdnLesson,
+      middleboxesLesson,
+      dataplaneReviewLesson
     ],
     chapters: [
       [

@@ -360,6 +360,126 @@ export const MATH_REFERENCE={
       rule('P2P dosya dağıtım sınırı','P2P distribution bound',p2p)
     ]
   },
+  'kurose-ross-8e:3.1':{
+    derivative:[
+      rule('Haftalık tek yön mektup sayısı (Ann & Bill)','One-way weekly letters (Ann & Bill)',v('M')+eq+v('k')+v('×')+v('k'))
+    ],
+    integral:[
+      rule('Segment sayısı','Segment count',sub(v('N'),v('seg'))+eq+v('⌈')+v('L')+v('/')+v('MSS')+v('⌉'))
+    ]
+  },
+  'kurose-ross-8e:3.2':{
+    derivative:[
+      rule('16 bitlik toplam port sayısı','Total 16-bit port count',sub(v('N'),v('port'))+eq+n(2)+v('^16')+eq+n(65536))
+    ],
+    integral:[
+      rule('UDP 2-li soket anahtarı','UDP 2-tuple socket key',v('(')+sub(v('IP'),v('dst'))+v(', ')+sub(v('port'),v('dst'))+v(')'))
+    ]
+  },
+  'kurose-ross-8e:3.3':{
+    derivative:[
+      rule('UDP segment toplam uzunluğu','UDP total segment length',sub(v('L'),v('UDP'))+eq+n(8)+plus+sub(v('L'),v('data')))
+    ],
+    integral:[
+      rule('TCP’ye göre başlık tasarrufu','Header savings vs. TCP',v('ΔH')+eq+n(20)+v('−')+n(8)+eq+n(12))
+    ]
+  },
+  'kurose-ross-8e:3.4':{
+    derivative:[
+      rule('Boru hattı gönderici kullanım oranı','Pipelined sender utilization',sub(v('U'),v('sender'))+eq+f(v('N')+v('·')+f(v('L'),v('R')),v('RTT')+plus+f(v('L'),v('R'))))
+    ],
+    integral:[
+      rule('Selective Repeat pencere sınırı','Selective Repeat window bound',n(2)+v('N')+v('≤')+v('k'))
+    ]
+  },
+  'kurose-ross-8e:3.5':{
+    derivative:[
+      rule('TCP zaman aşımı aralığı','TCP timeout interval',v('Timeout')+eq+v('EstimatedRTT')+plus+n(4)+v('·')+v('DevRTT'))
+    ],
+    integral:[
+      rule('Alıcı akış penceresi (rwnd)','Receive window (rwnd)',v('rwnd')+eq+v('RcvBuffer')+v('−')+v('Buffered'))
+    ]
+  },
+  'kurose-ross-8e:3.6':{
+    derivative:[
+      rule('İki göndericili pay sınırı','Two-sender goodput cap',sub(v('λ'),v('out'))+v('≤')+f(v('R'),n(2)))
+    ],
+    integral:[
+      rule('Tekrarlı yük ilişkisi','Offered load with retransmissions',v('λ′')+v('≥')+v('λ'))
+    ]
+  },
+  'kurose-ross-8e:3.7':{
+    derivative:[
+      rule('TCP testere ortalama verimi','TCP sawtooth avg throughput',v('T')+eq+f(n('0.75')+v('·')+v('W'),v('RTT')))
+    ],
+    integral:[
+      rule('Kayıp tabanlı TCP verimi','Loss-based TCP throughput',v('T')+eq+f(n('1.22')+v('·')+v('MSS'),v('RTT')+v('·')+v('√L')))
+    ]
+  },
+  'kurose-ross-8e:3.8':{
+    derivative:[
+      rule('QUIC yeni bağlantı kurulumu','QUIC new connection setup',sub(v('T'),v('QUIC'))+eq+n(1)+v('·')+v('RTT'))
+    ],
+    integral:[
+      rule('TCP + TLS kurulum farkı','TCP + TLS setup overhead',sub(v('T'),v('TCP+TLS'))+eq+n(2)+v('·')+v('RTT'))
+    ]
+  },
+  'kurose-ross-8e:3.9':{
+    derivative:[
+      rule('TCP etkin gönderim penceresi','TCP effective send window',v('W')+eq+v('min(cwnd, rwnd)'))
+    ],
+    integral:[
+      rule('Selective Repeat pencere sınırı','Selective Repeat window bound',n(2)+v('N')+v('≤')+v('k'))
+    ]
+  },
+  'kurose-ross-8e:4.1':{
+    derivative:[
+      rule('Veri düzlemi zaman ölçeği','Data plane timescale',sub(v('t'),v('fwd'))+v('∼')+v('ns'))
+    ],
+    integral:[
+      rule('Denetim düzlemi zaman ölçeği','Control plane timescale',sub(v('t'),v('route'))+v('∼')+v('ms–s'))
+    ]
+  },
+  'kurose-ross-8e:4.2':{
+    derivative:[
+      rule('Modern yönlendirici tampon boyutu','Modern router buffer sizing',v('B')+eq+f(v('RTT')+v('·')+v('C'),v('√N')))
+    ],
+    integral:[
+      rule('WFQ garanti bant genişliği payı','WFQ guaranteed bandwidth share',sub(v('R'),v('i'))+eq+f(sub(v('w'),v('i')),v('∑w'))+v('·')+v('C'))
+    ]
+  },
+  'kurose-ross-8e:4.3':{
+    derivative:[
+      rule('CIDR /x toplam adres sayısı','CIDR /x total addresses',sub(v('N'),v('addr'))+eq+n(2)+v('^(32−x)'))
+    ],
+    integral:[
+      rule('Kullanılabilir host adresi','Usable host addresses',sub(v('N'),v('host'))+eq+n(2)+v('^(32−x)')+v('−')+n(2))
+    ]
+  },
+  'kurose-ross-8e:4.4':{
+    derivative:[
+      rule('OpenFlow kural önceliği','OpenFlow rule priority',v('match')+v('⇒')+v('max(priority)'))
+    ],
+    integral:[
+      rule('Akış tablosu temel sütunları','Flow table core columns',v('Match')+plus+v('Action')+plus+v('Counters'))
+    ]
+  },
+  'kurose-ross-8e:4.5':{
+    derivative:[
+      rule('İnternet kum saati ince beli','Internet hourglass thin waist',v('L3')+eq+v('IP'))
+    ],
+    integral:[
+      rule('NAT katman kapsamı','NAT layer scope',v('NAT')+eq+v('L3')+plus+v('L4'))
+    ]
+  },
+  'kurose-ross-8e:4.6':{
+    derivative:[
+      rule('CIDR /x toplam adres','CIDR /x total addresses',sub(v('N'),v('addr'))+eq+n(2)+v('^(32−x)'))
+    ],
+    integral:[
+      rule('Modern tampon kuralı','Modern buffer rule',v('B')+eq+f(v('RTT')+v('·')+v('C'),v('√N')))
+    ]
+  },
   '7.5':{
     derivative:[dProduct,dExpChain,dSin,dCos,dOperatorDet,dCramerOperator,dLaplacePrime,dLaplaceSecond,dHeavisideShift,dDiracLaplace,dJordanChain,dFundamentalMatrixEq],
     integral:[iExpA,iParts,iInversePartialFrac,iInverseConvolution,iMatrixVariation,iStateTransition]

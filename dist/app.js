@@ -1126,7 +1126,22 @@ const labHost=createLabHost({
   'p2p-distribution':()=>import('./labs/p2p-distribution/controller.js'),
   'video-cdn':()=>import('./labs/video-cdn/controller.js'),
   'socket-programming':()=>import('./labs/socket-programming/controller.js'),
-  'app-review':()=>import('./labs/app-review/controller.js')
+  'app-review':()=>import('./labs/app-review/controller.js'),
+  'transport-services':()=>import('./labs/transport-services/controller.js'),
+  'mux-demux':()=>import('./labs/mux-demux/controller.js'),
+  'udp-transport':()=>import('./labs/udp-transport/controller.js'),
+  'reliable-transfer':()=>import('./labs/reliable-transfer/controller.js'),
+  'tcp-transport':()=>import('./labs/tcp-transport/controller.js'),
+  'congestion-principles':()=>import('./labs/congestion-principles/controller.js'),
+  'tcp-congestion':()=>import('./labs/tcp-congestion/controller.js'),
+  'transport-evolution':()=>import('./labs/transport-evolution/controller.js'),
+  'transport-review':()=>import('./labs/transport-review/controller.js'),
+  'network-overview':()=>import('./labs/network-overview/controller.js'),
+  'router-internals':()=>import('./labs/router-internals/controller.js'),
+  'ip-addressing':()=>import('./labs/ip-addressing/controller.js'),
+  'generalized-sdn':()=>import('./labs/generalized-sdn/controller.js'),
+  'middleboxes':()=>import('./labs/middleboxes/controller.js'),
+  'dataplane-review':()=>import('./labs/dataplane-review/controller.js')
 });
 const studyGuide=createStudyGuide(document.querySelector('#lesson-guide'));
 async function activateLab(){
