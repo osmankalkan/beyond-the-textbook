@@ -1,0 +1,55 @@
+import { T } from '../../../study/math.js';
+import { choice, numeric } from '../chapter-one-study.js';
+
+const hdrTag = T('TCP Yapısı', 'TCP Structure');
+const rttTag = T('RTT & Hızlı Tekrar', 'RTT & Fast Retx');
+const ctrlTag = T('Akış & El Sıkışma', 'Flow & Handshake');
+
+export const questions = [
+  choice(hdrTag, T('TCP sıra numarası', 'TCP sequence number'), T('TCP başlığındaki sıra numarası (Sequence number) neyi gösterir?', 'What does the TCP Sequence number represent?'),
+    T(['Segmentteki ilk veri baytının akış numarasını', 'Toplam paket sayısını', 'Port numarasını', 'Başlık boyutunu'], ['Byte-stream number of the first data byte in the segment', 'Total packet count', 'Port number', 'Header length']),
+    0, [T('TCP bayt akışı tabanlıdır.', 'TCP is byte-stream oriented.'), T('İlk veri baytının numarasıdır.', 'It indexes the first payload byte.')],
+    T('TCP sıra numarası segmentin ilk uygulama veri baytının numarasıdır.', 'Sequence number is the byte index of the first data byte.')),
+  choice(hdrTag, T('TCP ACK numarası', 'TCP ACK number'), T('TCP onay (ACK) numarası neyi bildirir?', 'What does the TCP acknowledgment number indicate?'),
+    T(['Alıcının karşı taraftan beklediği bir sonraki baytın numarasını', 'Alınan son segmentin boyutunu', 'Kalan tampon boyutunu', 'Gönderici portunu'], ['The next byte number expected from the peer', 'Size of the last segment', 'Remaining buffer size', 'Sender port']),
+    0, [T('TCP kümülatif ACK kullanır.', 'TCP uses cumulative ACKs.'), T('Bir sonraki beklenen bayt numarasıdır.', 'It is the next expected byte.')],
+    T('TCP ACK numarası alıcının beklediği bir sonraki bayt numarasıdır.', 'TCP ACK indicates the next expected byte.')),
+  choice(hdrTag, T('MSS tanımı', 'MSS definition'), T('MSS (Maximum Segment Size) neyi sınırlar?', 'What does MSS (Maximum Segment Size) limit?'),
+    T(['Tek TCP segmentindeki en büyük uygulama verisi boyutunu (başlıklar hariç)', 'TCP + IP başlık toplamını', 'Alıcı tampon boyutunu', 'Toplam dosya boyutunu'], ['Maximum application-layer payload in a segment (excluding headers)', 'TCP + IP header sum', 'Receive buffer size', 'Total file size']),
+    0, [T('MTU = 1500 B iken 40 B başlık düşülünce MSS = 1460 B olur.', 'MTU 1500 B minus 40 B headers gives MSS 1460 B.'), T('Başlıklar MSS’e dahil değildir.', 'Headers are excluded from MSS.')],
+    T('MSS yalnızca bir TCP segmentinin taşıyabileceği en büyük uygulama verisi miktarıdır.', 'MSS is the maximum payload size per segment, excluding headers.')),
+  choice(rttTag, T('EWMA α katsayısı', 'EWMA α weight'), T('RFC 6298’de EstimatedRTT güncellemesi için önerilen α ağırlığı nedir?', 'What is the recommended α weight for EstimatedRTT in RFC 6298?'),
+    T(['0,125 (1/8)', '0,5', '0,9', '0,01'], ['0.125 (1/8)', '0.5', '0.9', '0.01']),
+    0, [T('Yeni örneğe küçük bir ağırlık verilir.', 'New samples get a modest weight.'), T('1/8 = 0,125.', '1/8 = 0.125.')],
+    T('EstimatedRTT için önerilen katsayı α = 0,125’tir.', 'The standard weight is α = 0.125.')),
+  choice(rttTag, T('Hızlı tekrar gönderim', 'Fast retransmit'), T('TCP hızlı tekrar gönderim (fast retransmit) kaç yinelenen ACK ile tetiklenir?', 'How many duplicate ACKs trigger TCP fast retransmit?'),
+    T(['3 yinelenen ACK', '1 yinelenen ACK', '5 yinelenen ACK', '10 yinelenen ACK'], ['3 duplicate ACKs', '1 duplicate ACK', '5 duplicate ACKs', '10 duplicate ACKs']),
+    0, [T('Toplam 4 aynı ACK (1 özgün + 3 yinelenen).', '4 identical ACKs total (1 original + 3 duplicates).'), T('Üçlü yinelenen ACK kuralı.', 'Triple duplicate ACK rule.')],
+    T('3 yinelenen ACK alındığında zaman aşımı beklenmeden kayıp segment tekrar gönderilir.', '3 duplicate ACKs trigger immediate retransmission.')),
+  choice(rttTag, T('Tekrar gönderilen segmentte SampleRTT', 'SampleRTT on retransmissions'), T('TCP neden tekrar gönderilen segmentler için SampleRTT ölçümü yapmaz?', 'Why does TCP skip SampleRTT measurement on retransmitted segments?'),
+    T(['Gelen ACK’in ilk gönderime mi yoksa tekrar gönderime mi ait olduğu belirsiz olduğu için', 'Zamanlayıcı kapalı olduğu için', 'Checksum çalışmadığı için', 'Port değiştiği için'], ['It is ambiguous whether the ACK belongs to the original or retransmitted copy', 'Timer is off', 'Checksum is disabled', 'Port changed']),
+    0, [T('Karn algoritması mantığını düşün.', 'Think of the retransmission ambiguity problem.'), T('ACK iki kopyadan hangisini onaylıyor bilinemez.', 'You cannot tell which transmission the ACK confirms.')],
+    T('Belirsizliği önlemek için SampleRTT yalnızca tek seferde onaylanan segmentlerden ölçülür.', 'SampleRTT is measured only for non-retransmitted segments.')),
+  choice(ctrlTag, T('Akış denetiminin amacı', 'Purpose of flow control'), T('TCP akış denetimi (flow control) neyi engeller?', 'What does TCP flow control prevent?'),
+    T(['Göndericinin alıcı tamponunu (RcvBuffer) taşırmasını', 'Ara yönlendiricilerin dolmasını', 'DNS önbelleğinin dolmasını', 'Port çakışmasını'], ['The sender from overflowing the receiver’s buffer (RcvBuffer)', 'Router queue overflow', 'DNS cache overflow', 'Port collisions']),
+    0, [T('Tıkanıklık denetimiyle karıştırma: bu alıcıyı korur.', 'Do not confuse with congestion control: this protects the receiver.'), T('rwnd alanı üzerinden yürür.', 'Driven by the rwnd header field.')],
+    T('Akış denetimi, rwnd aracılığıyla göndericiyi alıcının okuma hızıyla eşleştirir.', 'Flow control matches sender rate to receiver buffer space via rwnd.')),
+  choice(ctrlTag, T('rwnd = 0 durumu', 'Zero-window state'), T('Alıcı `rwnd = 0` bildirdiğinde TCP kilitlenmeyi nasıl önler?', 'How does TCP avoid deadlock when the receiver advertises `rwnd = 0`?'),
+    T(['Gönderici periyodik 1 baytlık yoklama segmentleri yollar', 'Alıcı sürekli boş ACK yollar', 'Bağlantı hemen sıfırlanır', 'UDP’ye geçilir'], ['Sender transmits periodic 1-byte probe segments', 'Receiver streams empty ACKs', 'Connection resets immediately', 'Falls back to UDP']),
+    0, [T('Alıcı yalnız veri gelince ACK yollar.', 'Receiver only sends ACKs upon receiving segments.'), T('1 baytlık yoklama güncel rwnd’yi tetikler.', '1-byte probes elicit an updated rwnd.')],
+    T('Gönderici 1 baytlık yoklamalar göndererek alıcı tamponu açıldığında yeni rwnd’yi alır.', '1-byte probes let the sender discover when buffer space frees up.')),
+  choice(ctrlTag, T('SYN flood savunması', 'SYN flood defense'), T('Sunucunun yarı açık (half-open) TCP bağlantılarıyla bellek tüketmesini engelleyen savunma mekanizması nedir?', 'Which defense stops half-open TCP SYN floods from exhausting server memory?'),
+    T(['SYN cookies', 'Base64 kodlama', 'DNSSEC', 'Rarest first'], ['SYN cookies', 'Base64 encoding', 'DNSSEC', 'Rarest first']),
+    0, [T('Sunucu ilk SYN’de tampon ayırmaz, hash tabanlı bir sıra no döndürür.', 'Server avoids allocating state on SYN by encoding a hash ISN.'), T('SYN çerezleri.', 'SYN cookies.')],
+    T('SYN cookies, sunucunun geçerli 3. ACK gelmeden bellek ayırmasını önleyerek SYN taşmasını engeller.', 'SYN cookies avoid allocating server state until the client completes step 3.')),
+  choice(ctrlTag, T('3. el sıkışma segmenti', 'Third handshake segment'), T('TCP 3 yollu el sıkışmada hangi segment uygulama verisi taşıyabilir?', 'Which segment of the TCP 3-way handshake may carry application payload?'),
+    T(['3. segment (SYN=0, ACK=1)', 'Yalnız 1. segment (SYN=1)', 'Yalnız 2. segment (SYNACK)', 'Hiçbiri'], ['3rd segment (SYN=0, ACK=1)', 'Only 1st segment (SYN=1)', 'Only 2nd segment (SYNACK)', 'None of them']),
+    0, [T('İlk iki segment veri taşımaz.', 'The first two segments carry no data.'), T('3. segmentte SYN=0 olur ve veri eklenebilir.', 'The 3rd segment sets SYN=0 and can carry payload.')],
+    T('3. el sıkışma segmenti SYN=0, ACK=1 bayraklarıyla uygulama verisi taşıyabilir.', 'The third handshake segment (SYN=0, ACK=1) may carry payload.')),
+  numeric(rttTag, T('TimeoutInterval hesabı', 'TimeoutInterval math'), T('EstimatedRTT = 80 ms ve DevRTT = 10 ms ise TCP TimeoutInterval kaç ms olur?', 'If EstimatedRTT = 80 ms and DevRTT = 10 ms, what is TimeoutInterval (in ms)?'),
+    120, 0, [T('TimeoutInterval = EstimatedRTT + 4·DevRTT.', 'TimeoutInterval = EstimatedRTT + 4·DevRTT.'), T('80 + 4 × 10 = ?', '80 + 4 × 10 = ?')],
+    T('80 + 4 × 10 = 120 ms.', '80 + 4 × 10 = 120 ms.')),
+  numeric(hdrTag, T('Sonraki TCP Seq', 'Next TCP Seq'), T('İlk segment Seq = 200 ve 150 bayt veri taşıyorsa bir sonraki segmentin Seq numarası nedir?', 'If a segment has Seq = 200 and 150 bytes of data, what is the next segment’s Seq?'),
+    350, 0, [T('Sıra numarası bayt cinsinden artar.', 'Sequence numbers increment by bytes.'), T('200 + 150 = ?', '200 + 150 = ?')],
+    T('200 + 150 = 350.', '200 + 150 = 350.'))
+];
