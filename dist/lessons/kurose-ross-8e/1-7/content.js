@@ -21,13 +21,13 @@ export const networkHistoryLesson = {
   downloadName: T('1-7-ders-notu.md', '1-7-network-history.md'),
   highlights: T(['ARPANET ve paket radyosu', 'Ağlar arası ortak protokoller', 'Web, mobil erişim ve içerik ağları'], ['ARPANET and packet radio', 'Common internetworking protocols', 'Web, mobile access, and content networks']),
   sourceSummary: T(
-    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8. baskı, §1.7, basılı s. 58–64 (PDF 69–75). Şemalar ve sorular bu ders için yazıldı.',
-    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8th ed., §1.7, printed pp. 58–64 (PDF 69–75). Diagrams and questions were created for this lesson.'
+    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8. baskı, 1.7, basılı s. 58–64 (PDF 69–75). Şemalar ve sorular bu ders için yazıldı.',
+    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8th ed., 1.7, printed pp. 58–64 (PDF 69–75). Diagrams and questions were created for this lesson.'
   ),
   modelLimits: T('Zaman çizelgesi seçili dönüm noktalarını özetler. Tarihler farklı ağların tamamı için geçiş yılı değildir.', 'The timeline selects key milestones. Dates do not mark a universal transition of all networks.'),
   notesPlaceholder: T('Bu dersteki ilk tahminin ve gerekçen neydi?', 'What was your first prediction and why?'),
   presentation: {
-    clinicEyebrow: T('§1.7 · Bilgisayar ağlarının ve İnternet’in tarihçesi', '§1.7 · History of computer networking and the Internet'),
+    clinicEyebrow: T('1.7 · Bilgisayar ağlarının ve İnternet’in tarihçesi', '1.7 · History of computer networking and the Internet'),
     lab: T('Zaman çizelgesi labı', 'Timeline lab'),
     practice: T('Çözümler ve sorular', 'Worked cases and questions'),
     practiceTitle: T('Sonucu gerekçelendir ve kontrol et.', 'Explain and check your result.'),

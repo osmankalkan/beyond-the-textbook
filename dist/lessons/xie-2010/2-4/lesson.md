@@ -1,6 +1,6 @@
-# §2.4 · Birinci mertebe doğrusal denklemler ve Bernoulli denklemleri
+# 2.4 · Birinci mertebe doğrusal denklemler ve Bernoulli denklemleri
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.4, basılı s.55–60 / PDF s.73–78. Örnek 2.30–2.34. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.4, basılı s.55–60 / PDF s.73–78. Örnek 2.30–2.34. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 

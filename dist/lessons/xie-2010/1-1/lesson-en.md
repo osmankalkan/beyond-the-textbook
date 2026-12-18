@@ -1,6 +1,6 @@
-# §1.1 · Motivating examples
+# 1.1 · Motivating examples
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §1.1, printed pp.1–6 / PDF pp.19–24. This is an original English study adaptation explaining the physical reasoning behind six examples, not a verbatim reproduction. Conditions for the sixth example appear at the top of printed p.6, before §1.2 starts.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 1.1, printed pp.1–6 / PDF pp.19–24. This is an original English study adaptation explaining the physical reasoning behind six examples, not a verbatim reproduction. Conditions for the sixth example appear at the top of printed p.6, before 1.2 starts.
 
 ## Learning goals
 
@@ -132,7 +132,7 @@ Initial information alone is not enough; the behavior at the ends of the beam al
 
 For each example, describe the unknown, independent variable, physical balance and one assumption in your own words. Predict what will happen before changing a parameter in either interactive plot. Then complete the six concept checks.
 
-This update adds only §1.1. §1.2, “General Concepts and Definitions,” is reserved for after this topic has been reviewed.
+This update adds only 1.1. 1.2, “General Concepts and Definitions,” is reserved for after this topic has been reviewed.
 
 
 ---

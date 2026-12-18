@@ -1,6 +1,6 @@
-# §2.6 · Simple higher-order differential equations
+# 2.6 · Simple higher-order differential equations
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.6, printed pp.68–73 / PDF pp.86–91. Examples 2.40–2.45. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.6, printed pp.68–73 / PDF pp.86–91. Examples 2.40–2.45. This is an original English study adaptation.
 
 ## What you will learn
 

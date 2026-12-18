@@ -1,4 +1,4 @@
-# §6.2 Heaviside Basamak Fonksiyonu ve İkinci Kaydırma Teoremi
+# 6.2 Heaviside Basamak Fonksiyonu ve İkinci Kaydırma Teoremi
 
 Mühendislik sistemlerinde dış kuvvetler ve giriş sinyalleri her zaman düzgün (smooth) ve sürekli değildir. Bir elektrik devresinde anahtarın aniden kapatılması, bir yapıya ani bir rüzgar darbesinin veya patlama yükünün etki etmesi, ya da bir motorun belirli bir zaman aralığında çalışıp durması gibi durumlarda **parçalı sürekli (piecewise continuous)** ve **süreksiz** fonksiyonlar ortaya çıkar.
 
@@ -51,8 +51,8 @@ Böylece **İkinci Kaydırma Teoremi** kanıtlanmış olur:
 $$ \mathcal{L}\{f(t - a) H(t - a)\} = e^{-as} F(s), \qquad s > s_0 \ge 0 $$
 
 > **Temel Karşılaştırma:**
-> - **1. Kaydırma (Frekans Kayması, §6.1):** \(\mathcal{L}\{e^{at}f(t)\} = F(s - a)\). Zaman domeninde üstelle çarpım, \(s\)-eksenini öteler.
-> - **2. Kaydırma (Zaman Gecikmesi, §6.2):** \(\mathcal{L}\{f(t - a)H(t - a)\} = e^{-as}F(s)\). Zaman domeninde gecikme, \(s\)-spektrumunu \(e^{-as}\) ile modüle eder.
+> - **1. Kaydırma (Frekans Kayması, 6.1):** \(\mathcal{L}\{e^{at}f(t)\} = F(s - a)\). Zaman domeninde üstelle çarpım, \(s\)-eksenini öteler.
+> - **2. Kaydırma (Zaman Gecikmesi, 6.2):** \(\mathcal{L}\{f(t - a)H(t - a)\} = e^{-as}F(s)\). Zaman domeninde gecikme, \(s\)-spektrumunu \(e^{-as}\) ile modüle eder.
 
 ---
 

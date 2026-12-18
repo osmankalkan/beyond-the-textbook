@@ -23,24 +23,18 @@ export const systemsSummaryLesson = {
   downloadName: text('7-5-dogrusal-sistemler-ozet.md', '7-5-linear-systems-summary.md'),
   highlights: text(
     [
-      'Üç temel yöntemin kapsamlı karşılaştırma matrisi: Operatör, Laplace ve Matris yöntemleri',
-      '60 saniyelik hızlı tarama ve yöntem seçim algoritması',
-      'Operatör yönteminde karakteristik derece N ve fazla sabitleri yok etme protokolü',
-      'Laplace dönüşümü ile başlangıç koşullarının doğrudan soğurulması ve süreksiz darbe çözümleri',
-      'Matris yöntemi ile özdeğer spektrumu, genelleştirilmiş Jordan zincirleri ve temel matris evirtimi',
-      'Çok serbestlik dereceli (MDOF) sistemlerde modal ayrışma ve fiziksel osilatörlerin bağımsızlaşması',
-      'On temsilci teşhis kartı ile anlık dönütlü interaktif karar laboratuvarı',
-      'Bölüm sonu vize/final kliniği: 22 puanlık dört kapsamlı sınav çözümü'
+      'Üç yöntem matrisi',
+      '60 sn hızlı tarama',
+      'Operatör ve Laplace',
+      'Matris ve modal ayrışma',
+      '10 teşhis kartı'
     ],
     [
-      'Comprehensive comparative matrix across Operator, Laplace, and Matrix methods',
-      '60-second rapid triage and method selection algorithm',
-      'Characteristic order N and excess constant elimination protocol in the operator method',
-      'Direct initial condition absorption and discontinuous pulse response via Laplace transform',
-      'State-space matrix method: eigenvalue spectrum, generalized Jordan chains, and fundamental matrix inversion',
-      'Modal decoupling in multiple degree-of-freedom (MDOF) structural dynamics',
-      'Interactive diagnostic workbench with instant feedback across 10 representative challenge cards',
-      'Capstone midterm/final clinic: four comprehensive worked exam cases worth 22 points'
+      'Three-method matrix',
+      '60-sec rapid triage',
+      'Operator & Laplace',
+      'Matrix & modal split',
+      '10 diagnostic cards'
     ]
   ),
   notesPlaceholder: text(
@@ -48,15 +42,15 @@ export const systemsSummaryLesson = {
     'When facing a new differential system, how do I select the shortest path among Operator, Laplace, and Matrix methods within the first 30 seconds?'
   ),
   sourceSummary: text(
-    '§7.5, s.347–356 (PDF s.365–374) temelinde kapsamlı bölüm sentezi. Operatör, Laplace ve matris yöntemlerini karar motoru ve teşhis atölyesiyle tek çatı altında birleştirir.',
-    'Comprehensive chapter synthesis based on §7.5, pp. 347–356 (PDF pp. 365–374). Unifies Operator, Laplace, and Matrix methods under an interactive decision engine and diagnostic workbench.'
+    '7.5, s.347–356 (PDF s.365–374) temelinde kapsamlı bölüm sentezi. Operatör, Laplace ve matris yöntemlerini karar motoru ve teşhis atölyesiyle tek çatı altında birleştirir.',
+    'Comprehensive chapter synthesis based on 7.5, pp. 347–356 (PDF pp. 365–374). Unifies Operator, Laplace, and Matrix methods under an interactive decision engine and diagnostic workbench.'
   ),
   modelLimits: text(
     'On temsilci teşhis problemi Chapter 7\'nin tüm tipik sistem yapılarını (harmonik salınım, süreksiz Heaviside basamakları, Dirac delta darbeleri, eyer noktaları, kararlı sarmal odaklar, dejenere katlı kökler, parametrelerin değişimi ve modal ayrışma) kapsar.',
     'Ten representative diagnostic problems cover all canonical system structures of Chapter 7 (harmonic oscillation, discontinuous Heaviside steps, Dirac delta impulses, saddle points, spiral sinks, defective repeated roots, variation of parameters, and modal decoupling).'
   ),
   presentation: {
-    clinicEyebrow: text('§7.5 · VİZE / FİNAL BÖLÜM KAPANIŞI · USTA KLİNİK', '§7.5 · MIDTERM / FINAL CAPSTONE · MASTER CLINIC'),
+    clinicEyebrow: text('7.5 · VİZE / FİNAL BÖLÜM KAPANIŞI · USTA KLİNİK', '7.5 · MIDTERM / FINAL CAPSTONE · MASTER CLINIC'),
     lab: text('Doğrusal sistemler karar ve teşhis simülatörü', 'Linear systems decision and diagnostic simulator'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Doğru yöntemi 60 saniyede seç ve en kısa yoldan çöz', 'Pick the right method in 60 seconds and solve via the shortest path'),

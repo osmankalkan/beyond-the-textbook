@@ -43,7 +43,7 @@ export const extraQuestions = [
   },
   {
     title: { tr: 'Cauchy–Euler üçüncü türev özdeşliği', en: 'Cauchy–Euler third-derivative identity' },
-    tag: 'CAUCHY–EULER / §4.4',
+    tag: 'CAUCHY–EULER / 4.4',
     text: {
       tr: 'x = e^z (z = ln x) ve 𝒟 = d/dz dönüşümü altında x³D³ operatörü aşağıdakilerden hangisine eşittir?',
       en: 'Under the substitution x = e^z (z = ln x) and 𝒟 = d/dz, what is the operator x³D³ equal to?'
@@ -64,7 +64,7 @@ export const extraQuestions = [
   },
   {
     title: { tr: 'Cauchy–Euler katlı kök tabanı', en: 'Cauchy–Euler repeated-root basis' },
-    tag: 'CAUCHY–EULER / §4.4',
+    tag: 'CAUCHY–EULER / 4.4',
     text: {
       tr: 'Bir Cauchy–Euler denkleminin z = ln x dönüşümü sonrası karakteristik denklemi (λ − 1)³ = 0 ise x > 0 için tamamlayıcı çözüm y_C(x) nedir?',
       en: 'If a Cauchy–Euler equation has characteristic equation (λ − 1)³ = 0 after setting z = ln x, what is the complementary solution y_C(x) for x > 0?'

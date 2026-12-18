@@ -178,7 +178,7 @@ export const clinic = {
     ),
     worked(
       5,
-      T('Vaka 4 (§2.4.3 Odak: Güvenlik): 2002 Kök Saldırısı vs 2016 Dyn & DNSSEC', 'Case 4 (§2.4.3 Security): 2002 Root DDoS vs. 2016 Dyn & DNSSEC'),
+      T('Vaka 4 (2.4.3 Odak: Güvenlik): 2002 Kök Saldırısı vs 2016 Dyn & DNSSEC', 'Case 4 (2.4.3 Security): 2002 Root DDoS vs. 2016 Dyn & DNSSEC'),
       T('2002’de 13 kök DNS sunucusuna yapılan büyük DDoS saldırısı İnternet’i çökertemezken, 21 Ekim 2016’da `.com` TLD sağlayıcısı Dyn’e yapılan saldırı neden büyük kesintiye yol açtı? Önbellek zehirlenmesini (DNS poisoning) hangi uzantı engeller?',
         'Why did the massive 2002 DDoS against all 13 root DNS servers barely affect users, whereas the October 21, 2016 Mirai attack on TLD provider Dyn caused widespread outages? What extension prevents DNS cache poisoning?'),
       T('Kök sunucuların 2002’de saldırıya hiç uğramadığını sanmak veya HTTP TLS’nin DNS önbellek zehirlenmesini önlediğini yazmak.',

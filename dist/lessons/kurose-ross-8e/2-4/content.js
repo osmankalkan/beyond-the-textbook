@@ -30,18 +30,18 @@ export const dnsDirectoryLesson = {
   downloadName: T('2-4-dns-dizin-hizmeti.md', '2-4-dns-directory-service.md'),
   highlights: T(
     [
-      'Ad→IP çevirisi, CNAME/MX takma adları ve DNS IP döndürmeli yük dağıtımı (§2.4.1)',
-      'Kök (13 mantıksal / 1000+ kopya), TLD ve Yetkili DNS hiyerarşisi (Şekil 2.17–2.18)',
-      'Özyinelemeli vs yinelemeli sorgular (8 veya 10 mesaj) ve TTL önbellekleme (Şekil 2.19–2.20)',
-      'Kaynak Kayıtları (A, NS, CNAME, MX) ve 12 baytlık DNS mesaj biçimi (Şekil 2.21)',
-      '2002 Kök vs 2016 Dyn TLD DDoS saldırıları, önbellek zehirlenmesi ve DNSSEC (§2.4.3)'
+      'Ad çevirisi ve yük dağıtımı',
+      'Kök, TLD ve Yetkili DNS',
+      'Özyinelemeli vs yinelemeli sorgu',
+      'A, NS, CNAME ve MX kayıtları',
+      'DNS önbellekleme ve güvenlik'
     ],
     [
-      'Name-to-IP translation, CNAME/MX aliasing, and DNS IP-rotation load distribution (§2.4.1)',
-      'Root (13 logical / 1000+ instances), TLD, and Authoritative hierarchy (Figs. 2.17–2.18)',
-      'Recursive vs. iterative queries (8 or 10 messages) and TTL caching (Figs. 2.19–2.20)',
-      'Resource Records (A, NS, CNAME, MX) and 12-byte DNS message format (Fig. 2.21)',
-      '2002 Root vs. 2016 Dyn TLD DDoS attacks, cache poisoning, and DNSSEC (§2.4.3)'
+      'Name resolution & load balance',
+      'Root, TLD & Authoritative DNS',
+      'Recursive vs. iterative queries',
+      'A, NS, CNAME, and MX records',
+      'DNS caching and security'
     ]
   ),
   studySupport: {

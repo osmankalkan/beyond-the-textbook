@@ -1,6 +1,6 @@
-# §1.6 Saldırı altındaki ağlar
+# 1.6 Saldırı altındaki ağlar
 
-> Kurose ve Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, §1.6, basılı s. 54–58 (PDF 65–69).
+> Kurose ve Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, 1.6, basılı s. 54–58 (PDF 65–69).
 
 Kampüs portalı açık, fakat kullanıcılar dosya alamıyor. Aynı gün bir günlük kaydında açık metin mesaj görülüyor. **Bu iki belirtiyi tek bir önlem çözer mi?** İlk olayda hizmetin ulaşılabilirliğini, ikincide içeriğin gizliliğini incele.
 
@@ -33,10 +33,10 @@ $$ A = \frac{S}{N} $$
 Burada \(S\) tamamlanan, \(N\) talep edilen meşru iş birimidir. Örneğin ortak kapasite 100, halihazırda meşgul bölüm 60 ve yeni meşru talep 80 birimse mevcut pencere en fazla 40 işi tamamlar. Modelde 80 birimlik bir rezervasyonla pay %50’den %100’e çıkar. Bu sentetik örnekte rezervasyon ortak bütçenin paylaşımını değiştirir. Gerçekte kimlerin öncelik alacağı ve hangi kaynağın dolduğu ayrıca belirlenir.
 
 <figure class="lesson-figure">
-  <svg viewBox="0 0 420 115" role="img" aria-label="Ortak havuzdaki kullanılabilir kapasite. §1.6 için özgün sentetik örnek." font-family="system-ui, sans-serif" font-size="13">
+  <svg viewBox="0 0 420 115" role="img" aria-label="Ortak havuzdaki kullanılabilir kapasite. 1.6 için özgün sentetik örnek." font-family="system-ui, sans-serif" font-size="13">
     <text x="215" y="24" text-anchor="middle" fill="#34584b">100 iş birimi</text><rect x="35" y="39" width="216" height="34" rx="6" fill="#855239"/><text x="143.0" y="61" text-anchor="middle" fill="#fff">60 meşgul</text><rect x="251" y="39" width="144" height="34" rx="6" fill="#315d50"/><text x="323.0" y="61" text-anchor="middle" fill="#fff">40 boş</text><text x="215" y="97" text-anchor="middle" fill="#34584b">80 yeni birimden 40’ı tamamlanır</text>
   </svg>
-  <figcaption>Ortak havuzdaki kullanılabilir kapasite. §1.6 için özgün sentetik örnek.</figcaption>
+  <figcaption>Ortak havuzdaki kullanılabilir kapasite. 1.6 için özgün sentetik örnek.</figcaption>
 </figure>
 
 **Lab kontrolü:** Kapasite olayında şifreli kanal seçip 40/80 sayısını oku. Sonra meşru iş için kapasite ayır ve 80/80 ile karşılaştır. İçerik gözlemine dönüp hangi güvenlik hedefinin değiştiğini açıkla.

@@ -3,8 +3,8 @@
  * Transmission Delay (L/R), Propagation Delay (d/v), and End-to-End Pipelining.
  *
  * Reference: Kurose & Ross, Computer Networking: A Top-Down Approach, 8th Ed.,
- * §1.3.1 (Packet Switching & Store-and-Forward, pp. 23–26) and
- * §1.4.1–§1.4.4 (Overview of Delay, Queuing, End-to-End Delay, Throughput, pp. 35–46).
+ * 1.3.1 (Packet Switching & Store-and-Forward, pp. 23–26) and
+ * 1.4.1–1.4.4 (Overview of Delay, Queuing, End-to-End Delay, Throughput, pp. 35–46).
  *
  * Units used in model API:
  * - L (packetBits): bits (> 0)

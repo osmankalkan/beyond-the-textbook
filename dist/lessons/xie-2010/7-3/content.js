@@ -23,24 +23,18 @@ export const laplaceSystemsLesson = {
   downloadName: text('7-3-laplace-donusumu-yontemi.md', '7-3-the-method-of-laplace-transform.md'),
   highlights: text(
     [
-      'Türev kuralı L{ẋ} = sX(s) − x(0) ile diferansiyel sistemlerin lineer cebirsel matris formuna aktarılması',
-      'Başlangıç koşullarının ilk adımda cebirsel sağ tarafa soğurulması ve fazlalık sabit eleme adımının elenmesi',
-      's-uzayında Cramer kuralı: karakteristik determinant Δ(s) ve pay determinantları Δ_x(s), Δ_y(s)',
-      'Sıfır Giriş Yanıtı (ZIR) ile Sıfır Durum Yanıtı (ZSR) doğal ayrışması',
-      '2. kaydırma teoremi L{f(t − a)H(t − a)} = e^(−as)F(s) ile basamaklı ve gecikmeli zorlamaların çözümü',
-      'Bağlı türevli sistemlerde başlangıç koşulu çarpanlarının hatasız toplanması: a x(0) + b y(0)',
-      'Karakteristik polinomdaki kutupların pay determinantındaki sıfırlarla sadeleşmesi ve uyarılmayan modlar',
-      'Analitik çözümlerin diferansiyel sistem kalıntıları (E₁(t), E₂(t) ≡ 0) ve RK4 integratörü ile bağımsız doğrulanması'
+      's-uzayında Cramer',
+      'ZIR ve ZSR ayrımı',
+      '2. kaydırma ile gecikme',
+      'Kutup-sıfır sadeleşme',
+      'Kalınlık ve RK4 kontrolü'
     ],
     [
-      'Transforming differential systems into algebraic matrix equations via the derivative rule L{ẋ} = sX(s) − x(0)',
-      'Immediate incorporation of initial conditions into the algebraic RHS, eliminating redundant constant elimination',
-      'Cramer’s rule in the s-domain: characteristic determinant Δ(s) and numerator determinants Δ_x(s), Δ_y(s)',
-      'Natural decomposition into Zero-Input Response (ZIR) and Zero-State Response (ZSR)',
-      'Solving delayed step forcing via the 2nd shifting theorem L{f(t − a)H(t − a)} = e^(−as)F(s)',
-      'Accurate collection of initial value multipliers in coupled derivative terms: a x(0) + b y(0)',
-      'Pole-zero cancellations between numerator determinants and characteristic polynomials explaining unexcited modes',
-      'Independent verification of analytical solutions via system ODE residuals (E₁(t), E₂(t) ≡ 0) and RK4 simulation'
+      'Cramer in s-domain',
+      'ZIR vs. ZSR split',
+      'Delayed step forcing',
+      'Pole-zero cancellation',
+      'Residual & RK4 check'
     ]
   ),
   notesPlaceholder: text(
@@ -48,15 +42,15 @@ export const laplaceSystemsLesson = {
     'E.g., why does the Laplace transform avoid generating 2N constants requiring N eliminations, and how is the 2nd shifting theorem applied to delayed forcing?'
   ),
   sourceSummary: text(
-    '§7.3 The Method of Laplace Transform for Systems of Linear Differential Equations, s.318–325 (PDF s.336–343, Örnek 7.11, 7.12 ve 7.13) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
-    'In-depth instructional module based on §7.3 The Method of Laplace Transform for Systems of Linear Differential Equations, pp. 318–325 (PDF pp. 336–343, Examples 7.11, 7.12, and 7.13), with two guided derivation paths and a 22-point exam clinic.'
+    '7.3 The Method of Laplace Transform for Systems of Linear Differential Equations, s.318–325 (PDF s.336–343, Örnek 7.11, 7.12 ve 7.13) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
+    'In-depth instructional module based on 7.3 The Method of Laplace Transform for Systems of Linear Differential Equations, pp. 318–325 (PDF pp. 336–343, Examples 7.11, 7.12, and 7.13), with two guided derivation paths and a 22-point exam clinic.'
   ),
   modelLimits: text(
     'Laplace sistemleri laboratuvarı, ders kitabındaki Örnek 7.11 (harmonik sistem ve üstel zorlama), Örnek 7.12 (bağlı türevler ve gecikmeli sinüs zorlaması) ve Örnek 7.13 (2. mertebe bağlı sistem ve gecikmeli rampa) senaryolarını analitik ve sayısal olarak inceler. Model, Total Response, ZIR ve ZSR modları arasında anlık geçiş imkanı tanır; gecikmeli aktivasyon anı (t = t_delay) dikey göstergeyle vurgulanır. Elde edilen yörüngeler bağımsız bir 4. mertebe Runge-Kutta (RK4) sayısal integratörüyle eş zamanlı karşılaştırılır. Model, doğrusal sabit katsayılı sistemlerle sınırlıdır.',
     'The Laplace systems workbench evaluates textbook Examples 7.11 (harmonic system with exponential forcing), 7.12 (coupled derivatives with delayed sinusoidal forcing), and 7.13 (second-order coupled system with delayed ramp) analytically and numerically. The interactive engine supports seamless toggling between Total Response, ZIR, and ZSR views, highlighting the activation threshold t = t_delay with a dedicated marker line. Analytical trajectories are cross-verified against an independent Runge-Kutta 4th-order (RK4) numerical integrator. The framework is restricted to linear systems with constant coefficients.'
   ),
   presentation: {
-    clinicEyebrow: text('§7.3 · LAPLACE YÖNTEMİ · USTA KLİNİK', '§7.3 · THE METHOD OF LAPLACE TRANSFORM · MASTER CLINIC'),
+    clinicEyebrow: text('7.3 · LAPLACE YÖNTEMİ · USTA KLİNİK', '7.3 · THE METHOD OF LAPLACE TRANSFORM · MASTER CLINIC'),
     lab: text('Laplace sistemleri ve gecikmeli zorlama laboratuvarı', 'Laplace systems & delayed forcing workbench'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('s-uzayı matrisini, Cramer oranını ve gecikmeli basamak yanıtını 60 saniyede kur', 'Formulate s-domain matrices, Cramer ratios, and delayed step responses in 60 seconds'),

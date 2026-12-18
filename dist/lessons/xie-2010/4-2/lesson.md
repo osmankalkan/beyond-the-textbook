@@ -1,6 +1,6 @@
-# §4.2 · Homojen çözümler ve karakteristik denklem
+# 4.2 · Homojen çözümler ve karakteristik denklem
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §4.2, basılı s.143–152 / PDF s.161–170. Örnek 4.2–4.11. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 4.2, basılı s.143–152 / PDF s.161–170. Örnek 4.2–4.11. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 

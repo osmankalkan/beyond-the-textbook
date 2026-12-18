@@ -1,12 +1,12 @@
 /**
- * Chapter 6 Summary & Method Navigator Model (§6.7)
+ * Chapter 6 Summary & Method Navigator Model (6.7)
  * Catalog of 10 Laplace methods, 10 diagnostic challenge cards, and classification engine.
  */
 
 export const LAPLACE_METHODS = [
   {
     id: 'laplace-table',
-    badge: '§6.1',
+    badge: '6.1',
     category: 'forward',
     name: {
       tr: '1. Temel Dönüşüm Çiftleri ve Doğrusallık',
@@ -16,7 +16,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'first-shift',
-    badge: '§6.1',
+    badge: '6.1',
     category: 'forward',
     name: {
       tr: '2. Birinci Frekans Kaydırma Teoremi',
@@ -26,7 +26,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'freq-derivative',
-    badge: '§6.1',
+    badge: '6.1',
     category: 'forward',
     name: {
       tr: '3. Frekans Bölgesinde Türetim Kuralı',
@@ -36,7 +36,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'heaviside-second-shift',
-    badge: '§6.2',
+    badge: '6.2',
     category: 'forward',
     name: {
       tr: '4. Heaviside Basamağı ve 2. Kaydırma Teoremi',
@@ -46,7 +46,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'dirac-sifting',
-    badge: '§6.3',
+    badge: '6.3',
     category: 'forward',
     name: {
       tr: '5. Dirac Delta ve Süzme (Sifting) İlkesi',
@@ -56,7 +56,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'partial-fractions',
-    badge: '§6.4',
+    badge: '6.4',
     category: 'inverse',
     name: {
       tr: '6. Basit Kesirlere Ayırma ve Kapatma Yöntemi',
@@ -66,7 +66,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'convolution-theorem',
-    badge: '§6.4',
+    badge: '6.4',
     category: 'inverse',
     name: {
       tr: '7. Konvolüsyon İntegrali Teoremi',
@@ -76,7 +76,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'ivp-algebraic',
-    badge: '§6.5',
+    badge: '6.5',
     category: 'ode',
     name: {
       tr: '8. Türev Dönüşümleri ile Doğrudan IVP Çözümü',
@@ -86,7 +86,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'delayed-polynomial',
-    badge: '§6.5',
+    badge: '6.5',
     category: 'ode',
     name: {
       tr: '9. Gecikmeli Polinom ve Taylor Açılımı',
@@ -96,7 +96,7 @@ export const LAPLACE_METHODS = [
   },
   {
     id: 'periodic-transform',
-    badge: '§6.6',
+    badge: '6.6',
     category: 'application',
     name: {
       tr: '10. Periyodik Sinyaller ve Sistem Uygulamaları',

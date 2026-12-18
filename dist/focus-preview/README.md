@@ -2,7 +2,7 @@
 
 Open http://127.0.0.1:4317/focus-preview/index.html after running npm start. Use the port printed by the server if 4317 is busy.
 
-study-tools.html is a seven-screen design prototype with independent browser storage under btt-focus-preview. The lesson is a compact §3.1 sample, not a replacement for the complete course. Existing course progress is not imported. Timer state lasts for the current page session; theme, language, reading completion and latest quiz answers persist when browser storage is available.
+study-tools.html is a seven-screen design prototype with independent browser storage under btt-focus-preview. The lesson is a compact 3.1 sample, not a replacement for the complete course. Existing course progress is not imported. Timer state lasts for the current page session; theme, language, reading completion and latest quiz answers persist when browser storage is available.
 
 ## Files in delivery order
 

@@ -3,7 +3,7 @@ const text = (tr, en) => ({tr, en});
 export const networkEdgeExtraQuestions = [
   {
     title: text('DSL frekans kanalları ve aynı anda telefon görüşmesi (Şekil 1.5)', 'DSL frequency channels and simultaneous voice calls (Figure 1.5)'),
-    tag: text('DSL · §1.2.1', 'DSL · §1.2.1'),
+    tag: text('DSL · 1.2.1', 'DSL · 1.2.1'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'DSL bağlantısı tek bir mevcut bakır telefon hattı üzerinden hem geleneksel sesli telefon görüşmesini hem de yüksek hızlı internet verisini aynı anda nasıl taşıyabilir?',
@@ -45,7 +45,7 @@ export const networkEdgeExtraQuestions = [
   },
   {
     title: text('FTTH PON bileşenleri: ONT, Optik Ayırıcı ve OLT (Şekil 1.7)', 'FTTH PON components: ONT, Optical Splitter, and OLT (Figure 1.7)'),
-    tag: text('FTTH · §1.2.1', 'FTTH · §1.2.1'),
+    tag: text('FTTH · 1.2.1', 'FTTH · 1.2.1'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'FTTH Pasif Optik Ağ (PON) mimarisinde ev tarafındaki sonlandırıcı ile telefon santralindeki (CO) optik–elektrik dönüştürücü sırasıyla hangileridir?',
@@ -87,7 +87,7 @@ export const networkEdgeExtraQuestions = [
   },
   {
     title: text('Kablosuz erişim menzili: WiFi (802.11) vs 4G/5G Hücresel', 'Wireless access range: WiFi (802.11) vs. 4G/5G Cellular'),
-    tag: text('KABLOSUZ · §1.2.1 · R4', 'WIRELESS · §1.2.1 · R4'),
+    tag: text('KABLOSUZ · 1.2.1 · R4', 'WIRELESS · 1.2.1 · R4'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'WiFi (IEEE 802.11) ile 4G LTE / 5G hücresel erişim arasındaki temel menzil ve sınıf farkı nedir?',
@@ -188,8 +188,8 @@ export const networkEdgeExtraQuestions = [
     )
   },
   {
-    title: text('Kılavuzlu vs Kılavuzsuz ortam sınıflandırması (§1.2.2)', 'Guided vs. Unguided media classification (§1.2.2)'),
-    tag: text('ORTAMLAR · §1.2.2', 'MEDIA · §1.2.2'),
+    title: text('Kılavuzlu vs Kılavuzsuz ortam sınıflandırması (1.2.2)', 'Guided vs. Unguided media classification (1.2.2)'),
+    tag: text('ORTAMLAR · 1.2.2', 'MEDIA · 1.2.2'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'Aşağıdaki fiziksel ortam gruplarından hangisi YALNIZCA kılavuzlu (guided) ortamlardan oluşur?',
@@ -231,7 +231,7 @@ export const networkEdgeExtraQuestions = [
   },
   {
     title: text('Bükümlü bakır telin (UTP) neden büküldüğü ve Cat 6a hızı', 'Why twisted-pair copper is twisted and Cat 6a speed'),
-    tag: text('BAKIR · §1.2.2', 'COPPER · §1.2.2'),
+    tag: text('BAKIR · 1.2.2', 'COPPER · 1.2.2'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'Bükümlü bakır kabloda (twisted-pair) iki yalıtılmış bakır telin sarmal biçimde birbirine dolanmasının temel fiziksel amacı nedir?',
@@ -259,11 +259,11 @@ export const networkEdgeExtraQuestions = [
     hints: text(
       [
         'Bir demet içinde yan yana duran bakır teller birbirinde istenmeyen elektriksel akım indükleyebilir.',
-        '§1.2.2 (basılı s. 19): "The wires are twisted together to reduce the electrical interference..."'
+        '1.2.2 (basılı s. 19): "The wires are twisted together to reduce the electrical interference..."'
       ],
       [
         'Parallel copper pairs bundled together induce unwanted electrical noise in one another.',
-        'Per §1.2.2 (printed p. 19), twisting reduces electrical interference from similar pairs close by.'
+        'Per 1.2.2 (printed p. 19), twisting reduces electrical interference from similar pairs close by.'
       ]
     ),
     solutionSummary: text(
@@ -272,8 +272,8 @@ export const networkEdgeExtraQuestions = [
     )
   },
   {
-    title: text('Fiber optiğin uzun mesafe omurgadaki 3 üstünlüğü (§1.2.2)', 'Three advantages of fiber optics for long-haul backbones (§1.2.2)'),
-    tag: text('FİBER · §1.2.2', 'FIBER · §1.2.2'),
+    title: text('Fiber optiğin uzun mesafe omurgadaki 3 üstünlüğü (1.2.2)', 'Three advantages of fiber optics for long-haul backbones (1.2.2)'),
+    tag: text('FİBER · 1.2.2', 'FIBER · 1.2.2'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'Fiber optik kabloların okyanus aşırı bağlantılarda ve İnternet omurgasında tercih edilmesinin başlıca teknik nedenleri hangisinde doğru verilmiştir?',
@@ -301,7 +301,7 @@ export const networkEdgeExtraQuestions = [
     hints: text(
       [
         'Fiber ışık darbesi taşır — elektromanyetik gürültü ışığı etkiler mi?',
-        '§1.2.2 (basılı s. 20): fiberin üç temel avantajını ve kısa mesafedeki maliyet dezavantajını hatırla.'
+        '1.2.2 (basılı s. 20): fiberin üç temel avantajını ve kısa mesafedeki maliyet dezavantajını hatırla.'
       ],
       [
         'Fiber carries light pulses — is light affected by electromagnetic interference?',
@@ -314,7 +314,7 @@ export const networkEdgeExtraQuestions = [
     )
   },
   {
-    title: text('Sayısal hesap: OC-12 optik taşıyıcı hızı (§1.2.2)', 'Numerical: OC-12 optical carrier bit rate (§1.2.2)'),
+    title: text('Sayısal hesap: OC-12 optik taşıyıcı hızı (1.2.2)', 'Numerical: OC-12 optical carrier bit rate (1.2.2)'),
     tag: text('SAYISAL · OC-n', 'NUMERICAL · OC-n'),
     difficulty: text('Orta', 'Intermediate'),
     text: text(

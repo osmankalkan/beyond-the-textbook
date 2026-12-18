@@ -25,7 +25,7 @@ export function mount(root, initial = {}) {
       <section class="sep-lab sum-workbench laplace-summary-workbench">
         <header class="cx-header">
           <p class="eyebrow">${esc(tr('BÖLÜM 6 ÖZET VE YÖNTEM REHBERİ', 'CHAPTER 6 SUMMARY & METHOD NAVIGATOR'))}</p>
-          <h2>${esc(tr('§6.7 Laplace Dönüşümü Karar Matrisi ve Teşhis Laboratuvarı', '§6.7 Laplace Transform Decision Matrix & Diagnostic Workbench'))}</h2>
+          <h2>${esc(tr('6.7 Laplace Dönüşümü Karar Matrisi ve Teşhis Laboratuvarı', '6.7 Laplace Transform Decision Matrix & Diagnostic Workbench'))}</h2>
           <p>${esc(tr(
             'Frekans bölgesi teoremleri, ters dönüşüm teknikleri, süreksiz zorlamalar ve mühendislik titreşimlerini 10 sınav kartı ile test edin.',
             'Test frequency domain theorems, inversion techniques, discontinuous forcing, and engineering vibrations across 10 exam cards.'

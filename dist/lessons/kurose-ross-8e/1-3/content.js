@@ -28,15 +28,15 @@ export const networkCoreLesson = {
   ),
   notesPlaceholder: T('Örneğin: Ortalama yük düşükken bir kuyruk nasıl oluşur?', 'For example: How can a queue form when average load is low?'),
   sourceSummary: T(
-    'Kurose & Ross, Computer Networking: A Top-Down Approach (8. baskı, Pearson, 2021), §1.3.1–§1.3.3, basılı s. 22–34 (PDF s. 33–45). Diyagramlar ve alıştırmalar bu ders için hazırlandı.',
-    'Kurose & Ross, Computer Networking: A Top-Down Approach (8th ed., Pearson, 2021), §1.3.1–§1.3.3, printed pp. 22–34 (PDF pp. 33–45). The diagrams and exercises were created for this lesson.'
+    'Kurose & Ross, Computer Networking: A Top-Down Approach (8. baskı, Pearson, 2021), 1.3.1–1.3.3, basılı s. 22–34 (PDF s. 33–45). Diyagramlar ve alıştırmalar bu ders için hazırlandı.',
+    'Kurose & Ross, Computer Networking: A Top-Down Approach (8th ed., Pearson, 2021), 1.3.1–1.3.3, printed pp. 22–34 (PDF pp. 33–45). The diagrams and exercises were created for this lesson.'
   ),
   modelLimits: T(
     'Lab tek çıkış hattı, eş boyutlu paketler, eşzamanlı geliş ve sınırsız kuyruk varsayar. Devre kurulumu ve uçtan uca gecikme hesap dışıdır.',
     'The lab assumes one output link, equal-size packets, synchronized arrivals, and an unlimited queue. Circuit setup and end-to-end delay are outside the model.'
   ),
   presentation: {
-    clinicEyebrow: T('§1.3 · AĞ ÇEKİRDEĞİ', '§1.3 · THE NETWORK CORE'),
+    clinicEyebrow: T('1.3 · AĞ ÇEKİRDEĞİ', '1.3 · THE NETWORK CORE'),
     lab: T('Paket ve devre labı', 'Packet and circuit lab'),
     practice: T('Çözümler ve sorular', 'Worked cases and questions'),
     practiceTitle: T('Çıkışı seç, kuyruğu hesapla, bağlantıyı yorumla.', 'Choose the output, compute the queue, and interpret the connection.'),

@@ -1,4 +1,4 @@
-# §7.1 Introduction: Particle Motion in a Plane and Multi-Story Shear Buildings
+# 7.1 Introduction: Particle Motion in a Plane and Multi-Story Shear Buildings
 
 Until now most problems have been written with a single independent variable \(t\) and a single dependent variable \(x(t)\) or \(y(t)\). Real engineering systems change several quantities at once: the horizontal and vertical position of a particle moving in a plane, the displacement of every floor of a multi-story building, or several currents in an electrical network. The unknowns are then not one function but a family of functions.
 

@@ -1,12 +1,12 @@
-# §2.2 Web ve HTTP (Bağlantı Kipleri, Mesajlar, Çerezler, Önbellek ve HTTP/2)
+# 2.2 Web ve HTTP (Bağlantı Kipleri, Mesajlar, Çerezler, Önbellek ve HTTP/2)
 
-> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **§2.2 The Web and HTTP** (§2.2.1–§2.2.6), **basılı s. 95–116 (PDF s. 106–127)**; **Şekil 2.6–2.13**; **Tekrar Soruları R10–R14 (s. 166)** ve **Problemler P1, P3–P13 (s. 168–171)**.
+> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **2.2 The Web and HTTP** (2.2.1–2.2.6), **basılı s. 95–116 (PDF s. 106–127)**; **Şekil 2.6–2.13**; **Tekrar Soruları R10–R14 (s. 166)** ve **Problemler P1, P3–P13 (s. 168–171)**.
 
 Tarayıcınızda tek bir bağlantıya tıkladığınızda aslında bir değil, çoğu zaman **onlarca dosya** talep edersiniz: bir ana HTML belgesi, biçim dosyaları, JavaScript kodları ve resimler. **Peki Web tarayıcınız bu nesnelerin her biri için sunucunun kapısını baştan mı çalar, yoksa tek bir açık kapıdan hepsini seri şekilde mi ister? Ve sunucu sizi her saniye unutuyorken alışveriş sepetinizi nasıl hatırlar?**
 
 ---
 
-## 1. HTTP’ye Genel Bakış: Nesneler, TCP ve Durumsuz Mimari (§2.2.1, Şekil 2.6)
+## 1. HTTP’ye Genel Bakış: Nesneler, TCP ve Durumsuz Mimari
 
 Web’in uygulama katmanı protokolü olan **HTTP (HyperText Transfer Protocol)** (**RFC 1945, 7230, 7540**), biri tarayıcıda (*istemci / client*), diğeri Web sunucusunda (*sunucu / server*, ör. Apache) çalışan iki program arasındaki konuşma kurallarını belirler.
 
@@ -41,12 +41,12 @@ Web’in uygulama katmanı protokolü olan **HTTP (HyperText Transfer Protocol)*
       <text x="342" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">HTTP Yanıtı (Yeniden gönderir)</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.6 Uyarlaması (basılı s. 97, PDF s. 108):</strong> HTTP istek–yanıt davranışı. Tarayıcı ve Web sunucusu TCP soketleri üzerinden mesajlaşır; sunucu istemci geçmişini tutmadığı için durumsuz (stateless) çalışır.</figcaption>
+  <figcaption><strong>Şekil 2.6:</strong> HTTP istek–yanıt davranışı. Tarayıcı ve Web sunucusu TCP soketleri üzerinden mesajlaşır; sunucu istemci geçmişini tutmadığı için durumsuz (stateless) çalışır.</figcaption>
 </figure>
 
 ---
 
-## 2. Kalıcısız ve Kalıcı Bağlantılar: RTT Hesabı (§2.2.2, Şekil 2.7)
+## 2. Kalıcısız ve Kalıcı Bağlantılar: RTT Hesabı
 
 Bir istemci ile sunucu aynı TCP bağlantısı üzerinden tek bir nesne mi taşımalı, yoksa sayfanın tamamını aynı açık hat üzerinden mi çekmeli?
 
@@ -94,12 +94,12 @@ $$ T_{\mathrm{persistent\text{-}pipe}} = T_{\mathrm{DNS}} + 3\,\mathrm{RTT} + \f
       <text x="394" y="194" font-size="9.5" fill="#047857">Tek TCP bağlantısı açık kalır; 8 istek art arda yollanır</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.7 Uyarlaması (basılı s. 100–101, PDF s. 111–112):</strong> Her yeni TCP bağlantısı 2 RTT (el sıkışma + istek/yanıt) maliyeti doğurur; HTTP/1.1 kalıcı boru hattı tek bağlantı üzerinden 8 gömülü nesneyi ek 1 RTT’de alır.</figcaption>
+  <figcaption><strong>Şekil 2.7:</strong> Her yeni TCP bağlantısı 2 RTT (el sıkışma + istek/yanıt) maliyeti doğurur; HTTP/1.1 kalıcı boru hattı tek bağlantı üzerinden 8 gömülü nesneyi ek 1 RTT’de alır.</figcaption>
 </figure>
 
 ---
 
-## 3. HTTP İstek ve Yanıt Mesaj Biçimi (§2.2.3, Şekil 2.8–2.9)
+## 3. HTTP İstek ve Yanıt Mesaj Biçimi
 
 HTTP mesajları **düz ASCII metin** olarak yazıldığı için bir ağ izleyicisinde (ör. Wireshark) insan gözüyle doğrudan okunabilir. Her satır `<cr><lf>` ile biter; başlıkların bittiğini göstermek için gövdeden önce mutlaka **boş bir satır** (`<cr><lf>`) yer alır.
 
@@ -140,12 +140,12 @@ HTTP mesajları **düz ASCII metin** olarak yazıldığı için bir ağ izleyici
       <text x="534" y="151" text-anchor="middle" font-size="9.5" fill="#334155">Entity Body (Nesne baytları; 304/HEAD’de boş)</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.8 &amp; 2.9 Uyarlaması (basılı s. 102–104, PDF s. 113–115):</strong> ASCII tabanlı HTTP istek ve yanıt mesajlarının genel yapısı. Nesnenin türünü dosya uzantısı değil, yanıt içindeki <code>Content-Type:</code> başlığı resmen bildirir.</figcaption>
+  <figcaption><strong>Şekil 2.8 &amp; 2.9:</strong> ASCII tabanlı HTTP istek ve yanıt mesajlarının genel yapısı. Nesnenin türünü dosya uzantısı değil, yanıt içindeki <code>Content-Type:</code> başlığı resmen bildirir.</figcaption>
 </figure>
 
 ---
 
-## 4. Durumsuz HTTP Üzerinde Kullanıcı Takibi: Çerezler (Cookies, §2.2.4, Şekil 2.10)
+## 4. Durumsuz HTTP Üzerinde Kullanıcı Takibi: Çerezler
 
 HTTP sunucusu durumsuzsa bir e-ticaret sitesi alışveriş sepetinizi veya bir hafta sonraki ziyaretinizde kim olduğunuzu nasıl hatırlar? Çözüm **RFC 6265 Çerez (Cookie)** teknolojisidir ve **dört bileşenden** oluşur:
 1. HTTP yanıtındaki **`Set-cookie:`** başlık satırı (`Set-cookie: 1678`),
@@ -175,12 +175,12 @@ Böylece durumsuz HTTP’nin üzerine bir **kullanıcı oturum katmanı** inşa 
       <text x="355" y="168" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0369a1">4. Kişiselleştirilmiş Yanıt (1678’e özel)</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.10 Uyarlaması (basılı s. 106, PDF s. 117):</strong> Çerezlerin dört bileşeni. Durumsuz HTTP protokolünde durum bilgisi, tarayıcıdaki çerez dosyası ile sunucu veri tabanı arasında <code>Set-cookie</code> ve <code>Cookie</code> başlıklarıyla taşınır.</figcaption>
+  <figcaption><strong>Şekil 2.10:</strong> Çerezlerin dört bileşeni. Durumsuz HTTP protokolünde durum bilgisi, tarayıcıdaki çerez dosyası ile sunucu veri tabanı arasında <code>Set-cookie</code> ve <code>Cookie</code> başlıklarıyla taşınır.</figcaption>
 </figure>
 
 ---
 
-## 5. Web Önbellekleme (Proxy Server) ve Koşullu GET (§2.2.5, Şekil 2.11–2.13)
+## 5. Web Önbellekleme (Proxy Server) ve Koşullu GET
 
 Bir **Web önbelleği (vekil sunucu / proxy server)**, kök (*origin*) sunucu adına HTTP isteklerini yanıtlayan ve son istenen nesnelerin kopyalarını kendi diskinde tutan bir ağ varlığıdır. Tarayıcıya karşı **sunucu**, kök sunucuya karşı **istemci** gibi davranır (**Şekil 2.11**).
 
@@ -222,12 +222,12 @@ Yerine koyduğumuzda \(T_{\mathrm{avg}} = 0.4(0.01) + 0.6(2.01) = 1.21\) sn çı
       <line x1="494" y1="66" x2="548" y2="96" stroke="#475569" stroke-width="2"/>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.13 Uyarlaması (basılı s. 111–113, PDF s. 122–124):</strong> Kurumsal önbellek erişim hattı trafik yoğunluğunu 1,0’dan 0,6’ya düşürür; bayatlamayı önlemek için <code>If-modified-since</code> + <code>304 Not Modified</code> mekanizması kullanılır.</figcaption>
+  <figcaption><strong>Şekil 2.13:</strong> Kurumsal önbellek erişim hattı trafik yoğunluğunu 1,0’dan 0,6’ya düşürür; bayatlamayı önlemek için <code>If-modified-since</code> + <code>304 Not Modified</code> mekanizması kullanılır.</figcaption>
 </figure>
 
 ---
 
-## 6. HTTP/2: Çerçeve Serpiştirme, HOL Engellemesi ve Server Push (§2.2.6)
+## 6. HTTP/2: Çerçeve Serpiştirme, HOL Engellemesi ve Server Push
 
 HTTP/1.1 tek kalıcı TCP bağlantısı üzerinde tüm sayfa nesnelerini sıraladığında **Başta Bekleme (Head-of-Line, HOL) Engellemesi** oluşur: sayfanın tepesindeki dev bir video klibi yavaş bir kablosuz bağlantıdan geçerken arkadaki küçük resimler ve CSS dosyaları tıkanır. HTTP/1.1 tarayıcıları bu tıkanmayı aşmak ve tıkanıklık kontrolünden daha çok pay kapmak için sayfa başına 6’ya kadar **paralel TCP bağlantısı** açar; bu da sunucu soket yükünü şişirir.
 
@@ -263,5 +263,5 @@ $$ N_{\mathrm{HTTP/2}} = F_s \cdot (1 + S) $$
       <text x="360" y="174" text-anchor="middle" font-size="10" fill="var(--muted-ink,#52634c)">HTTP/2 · Tek TCP Bağlantısı · İkili Çerçeveler · Ağırlıklı Öncelik (1–256) · Server Push · HTTP/3 temelinde QUIC</text>
     </svg>
   </div>
-  <figcaption><strong>HTTP/2 Çerçeveleme Uyarlaması (§2.2.6, basılı s. 114–115, PDF s. 125–126):</strong> Büyük bir video yanıtının tek TCP bağlantısında küçük nesneleri bekletmesi (HOL engellemesi), HTTP mesajlarının küçük çerçevelere bölünüp serpiştirilmesiyle ortadan kaldırılır.</figcaption>
+  <figcaption><strong>HTTP/2 Çerçeveleme:</strong> Büyük bir video yanıtının tek TCP bağlantısında küçük nesneleri bekletmesi (HOL engellemesi), HTTP mesajlarının küçük çerçevelere bölünüp serpiştirilmesiyle ortadan kaldırılır.</figcaption>
 </figure>

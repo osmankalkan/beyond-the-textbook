@@ -26,18 +26,18 @@ export const particularLesson = {
   downloadName: text('4-3-ozel-cozum-yontemleri.md', '4-3-particular-solutions.md'),
   highlights: text(
     [
-      'Belirsiz katsayılar yöntemi (§4.3.1): Tablo 4.1 denemeleri ve x^p rezonans kuralı',
-      'Trigonometrik kuvvet indirgeme ve cos βx / sin βx çiftinin zorunluluğu',
-      'D-operatörü (§4.3.2): üstel kural (Teorem 1), kaydırma (Teorem 2) ve polinom serisi',
-      'Sinüzoidal kural D² → −β² (Teorem 3) ve rezonans türev kuralı 1/φ^{(p)}(a) (Teorem 4)',
-      'Parametrelerin değişimi (§4.3.3): Wronskian sistemi ve UC dışı sağ taraflar (csc³x, ln x)'
+      'Belirsiz katsayılar',
+      'Trigonometrik indirgeme',
+      'D-operatörü kuralları',
+      'Rezonans türev kuralı',
+      'Parametrelerin değişimi'
     ],
     [
-      'Method of undetermined coefficients (§4.3.1): Table 4.1 trials and the x^p resonance rule',
-      'Trigonometric power reduction and why the full cos βx / sin βx pair is mandatory',
-      'Method of D-operators (§4.3.2): exponential rule (Theorem 1), shift (Theorem 2), and polynomial series',
-      'Sinusoidal rule D² → −β² (Theorem 3) and resonance derivative rule 1/φ^{(p)}(a) (Theorem 4)',
-      'Variation of parameters (§4.3.3): Wronskian system and non-UC forcing (csc³x, ln x)'
+      'Undetermined coefficients',
+      'Trig power reduction',
+      'D-operator rules',
+      'Resonance derivative rule',
+      'Variation of parameters'
     ]
   ),
   notesPlaceholder: text(
@@ -45,15 +45,15 @@ export const particularLesson = {
     'Is the forcing F(x) a UC function? What is the resonance multiplicity p with the characteristic roots, and which method requires less algebra?'
   ),
   sourceSummary: text(
-    '§4.3, s.153–177 (PDF s.171–195) temelinde özgün uyarlama. Örnek 4.12–4.29 arasındaki tüm yöntemler (belirsiz katsayılar, D-operatörü Teorem 1–4 ve parametrelerin değişimi) eksiksiz kapsanmaktadır.',
-    'Original adaptation of §4.3, pp.153–177 (PDF pp.171–195). Covers all methods and Examples 4.12–4.29 across undetermined coefficients, D-operator Theorems 1–4, and variation of parameters.'
+    '4.3, s.153–177 (PDF s.171–195) temelinde özgün uyarlama. Örnek 4.12–4.29 arasındaki tüm yöntemler (belirsiz katsayılar, D-operatörü Teorem 1–4 ve parametrelerin değişimi) eksiksiz kapsanmaktadır.',
+    'Original adaptation of 4.3, pp.153–177 (PDF pp.171–195). Covers all methods and Examples 4.12–4.29 across undetermined coefficients, D-operator Theorems 1–4, and variation of parameters.'
   ),
   modelLimits: text(
     'Atölye dört temsili aile kullanır: (D²+9)y=3e^{2x} (Örnek 4.12), (D²+2D)y=4x²+2x+3 (Örnek 4.16), (D²+4D+13)y=e^{-2x}sin 3x (Örnek 4.26) ve x>0 üzerinde (D²−2D+1)y=e^x ln x (Örnek 4.28 uyarlaması). Logaritmik aile yalnız x>0 bölgesinde tanımlıdır ve başlangıç noktası x₀=1’dir.',
     'The workshop models four representative families: (D²+9)y=3e^{2x} (Example 4.12), (D²+2D)y=4x²+2x+3 (Example 4.16), (D²+4D+13)y=e^{-2x}sin 3x (Example 4.26), and (D²−2D+1)y=e^x ln x on x>0 (adapted from Example 4.28). The logarithmic family is defined only for x>0 with initial point x₀=1.'
   ),
   presentation: {
-    clinicEyebrow: text('§4.3 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '§4.3 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
+    clinicEyebrow: text('4.3 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '4.3 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
     lab: text('Özel çözüm ve rezonans atölyesi', 'Particular solution and resonance workshop'),
     practice: text('Vize hazırlığı', 'Midterm preparation'),
     practiceTitle: text('Önce sağ tarafı sınıflandır, sonra rezonansı denetle, en kısa operatör yolunu uygula', 'Classify the forcing first, check resonance next, then apply the shortest operator path'),
@@ -244,7 +244,7 @@ export const particularLesson = {
       )
     },
     {
-      title: text('D-operatörü Teorem 2: üstel kaydırma kuralı (§4.3.2)', 'D-operator Theorem 2: exponential shift rule (§4.3.2)'),
+      title: text('D-operatörü Teorem 2: üstel kaydırma kuralı (4.3.2)', 'D-operator Theorem 2: exponential shift rule (4.3.2)'),
       tag: 'TEOREM 2 / THEOREM 2',
       text: text(
         'Ters operatörde üstel kaydırma teoremi [1/φ(D)][e^{ax} f(x)] aşağıdakilerden hangisine eşittir?',

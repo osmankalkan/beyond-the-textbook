@@ -1,5 +1,5 @@
 /**
- * Dirac Delta and Impulse Functions mathematical model (§6.3)
+ * Dirac Delta and Impulse Functions mathematical model (6.3)
  * Pure functions: approximations, sifting property, Laplace transforms, and beam/momentum idealizations.
  */
 

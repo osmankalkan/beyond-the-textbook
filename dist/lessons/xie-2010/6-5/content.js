@@ -23,24 +23,18 @@ export const laplaceOdeLesson = {
   labFamily: 'laplace-ode',
   highlights: text(
     [
-      'Türevlerin Laplace dönüşümü formülleri: ℒ{y\'} = sY(s) − y(0) ve ℒ{y\'\'} = s²Y(s) − sy(0) − y\'(0)',
-      'Başlangıç koşullarının homojen ve özel çözümü ayırmadan doğrudan cebirsel sürece katılması',
-      'Sıfır-girdi yanıtı (ZIR / serbest titreşim) ile Sıfır-durum yanıtı (ZSR / zorlanmış titreşim) ayrışımı',
-      'Karakteristik polinom P(s) ile transfer fonksiyonu H(s) = 1 / P(s) bağlantısı',
-      'Parçalı ve Heaviside basamak zorlamalarında aralık dikişi (stitching) ihtiyacının ortadan kalkması',
-      'Dirac delta darbelerinde hız süreksizliği ve Green impuls yanıtının elde edilişi',
-      'Gecikmeli polinomlarda Taylor açılımı yöntemi: t² H(t − a) → [(t − a) + a]² H(t − a)',
-      'Örnek 6.16–6.19 tam vize ve final adımları'
+      'Türevlerin dönüşümü',
+      'Başlangıç koşulları',
+      'Cebirsel çözüm',
+      'Transfer fonksiyonu',
+      'Sönümlü örnekler'
     ],
     [
-      'Transform of derivatives: ℒ{y\'} = sY(s) − y(0) and ℒ{y\'\'} = s²Y(s) − sy(0) − y\'(0)',
-      'Direct integration of initial conditions without separating homogeneous and particular parts',
-      'Decomposition into Zero-Input Response (ZIR) and Zero-State Response (ZSR)',
-      'Connection between characteristic polynomial P(s) and transfer function H(s) = 1 / P(s)',
-      'Elimination of piecewise interval stitching for Heaviside step inputs',
-      'Impulse response and velocity jump discontinuity under Dirac delta forcing',
-      'Taylor expansion technique for delayed polynomials: t² H(t − a) → [(t − a) + a]² H(t − a)',
-      'Complete solutions for textbook Examples 6.16 through 6.19'
+      'Derivative transforms',
+      'Initial conditions',
+      'Algebraic solution',
+      'Transfer function',
+      'Damped examples'
     ]
   ),
   notesPlaceholder: text(

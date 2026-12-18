@@ -1,10 +1,10 @@
-# §6.7 Bölüm Özeti ve Yöntem Rehberi
+# 6.7 Bölüm Özeti ve Yöntem Rehberi
 
 Laplace dönüşümü; adi diferansiyel denklemler, başlangıç değer problemleri (IVP), süreksiz basamak ve şok zorlamaları, periyodik sinyaller ve sınır değer problemleri için mühendislikteki en bütünleşik analitik yöntemdir.
 
 Wei-Chau Xie'nin kitabının 6. Bölümünde sunulan tüm teorik özellikler, dönüşüm çiftleri ve pratik çözüm algoritmaları bu özet modülünde tek bir çatı altında birleştirilmiştir.
 
-## 1. Laplace Dönüşümünün Temel Özellikleri (Tablo 6.3)
+## 1. Laplace Dönüşümünün Temel Özellikleri
 
 Laplace dönüşümünün temel operasyonel kuralları şunlardır:
 

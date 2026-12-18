@@ -1,4 +1,4 @@
-# §7.4 Matris Yöntemi: Özdeğerler, Özvektörler, Temel Matris ve Parametrelerin Değişimi
+# 7.4 Matris Yöntemi: Özdeğerler, Özvektörler, Temel Matris ve Parametrelerin Değişimi
 
 Mühendislik sistemlerinde birbirine bağlı çok değişkenli dinamikler (örneğin çok katlı binaların sismik salınımları, çok gözlü elektrik devreleri veya birbirine bağlı kimyasal reaktörler), tekil yüksek mertebeli diferansiyel denklemler yerine birinci mertebeden diferansiyel denklem sistemleri olarak ifade edilir. Bu sistemleri çözmenin en genel, sistematik ve geometrik sezgisi en güçlü yolu **Matris Yöntemi**dir (The Matrix Method).
 

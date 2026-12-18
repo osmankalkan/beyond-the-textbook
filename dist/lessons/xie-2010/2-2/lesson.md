@@ -1,6 +1,6 @@
-# §2.2 · Değişken dönüşümleri
+# 2.2 · Değişken dönüşümleri
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.2, basılı s.20–30 / PDF s.38–48. Örnek 2.4–2.12. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.2, basılı s.20–30 / PDF s.38–48. Örnek 2.4–2.12. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 

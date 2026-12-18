@@ -1,4 +1,4 @@
-/** Pure analytic families for §2.4 linear first-order and Bernoulli equations. */
+/** Pure analytic families for 2.4 linear first-order and Bernoulli equations. */
 const FAMILIES = new Set(['linear-tan', 'linear-y', 'bernoulli-33', 'bernoulli-34']);
 const MODE = {
   'linear-tan': 'y',

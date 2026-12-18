@@ -23,24 +23,18 @@ export const systemsLesson = {
   downloadName: text('7-1-diferansiyel-denklem-sistemleri.md', '7-1-systems-of-differential-equations.md'),
   highlights: text(
     [
-      'Çok değişkenli sistemlerin doğal formu: x˙ = A(t)x + f(t)',
-      'Düzlemde parçacık: dikdörtgen koordinatlarda m x¨ = F_x, m y¨ = F_y',
-      'Kutupsal koordinatlarda radyal ivme a_r = r¨ − rθ˙² ve açısal ivme a_θ = 2r˙θ˙ + rθ¨',
-      'Polar sistemin lineer olmama tuzağı: rθ˙² ve r˙θ˙ çarpımları',
-      'n katlı kesme binası: M x¨ + C x˙ + K x = F(t) ve tridiagonal K, C matrisleri',
-      'İki katlı bina için statik çözüm, doğal frekanslar ve mod şekilleri',
-      'İkinci mertebe sistemleri 2n boyutlu birinci mertebe durum uzayına dönüştürme',
-      'Sınav kontrolü: işaret, sınır koşulu, boyut ve özdeğer doğrulaması'
+      'Durum-uzayı formu',
+      'Parçacık kinematiği',
+      'Kesme binası modeli',
+      'Doğal frekans ve modlar',
+      'RK4 simülasyonu'
     ],
     [
-      'Natural form of multi-variable systems: ẋ = A(t)x + f(t)',
-      'Particle in a plane: m ẍ = F_x and m ÿ = F_y in rectangular coordinates',
-      'Polar radial acceleration a_r = r̈ − rθ̇² and angular acceleration a_θ = 2ṙθ̇ + rθ̈',
-      'The polar nonlinearity trap: products rθ̇² and ṙθ̇',
-      'n-story shear building: M ẍ + C ẋ + K x = F(t) with tridiagonal K and C',
-      'Two-story static solution, natural frequencies, and mode shapes',
-      'Converting second-order systems into a 2n-dimensional first-order state space',
-      'Exam checks: signs, boundary conditions, dimension, and eigenvalues'
+      'State-space form',
+      'Particle kinematics',
+      'Shear building model',
+      'Frequencies and modes',
+      'RK4 simulation'
     ]
   ),
   notesPlaceholder: text(
@@ -48,15 +42,15 @@ export const systemsLesson = {
     'E.g., how can I quickly check the sign of the centripetal term in polar equations and the directions of lower/upper column forces in a shear building?'
   ),
   sourceSummary: text(
-    '§7.1 Introduction, s.300–304 (PDF s.318–322, Örnek 7.1 ve 7.2) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
-    'In-depth instructional module based on §7.1 Introduction, pp. 300–304 (PDF pp. 318–322, Examples 7.1 and 7.2), with two guided derivation paths and a 22-point exam clinic.'
+    '7.1 Introduction, s.300–304 (PDF s.318–322, Örnek 7.1 ve 7.2) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
+    'In-depth instructional module based on 7.1 Introduction, pp. 300–304 (PDF pp. 318–322, Examples 7.1 and 7.2), with two guided derivation paths and a 22-point exam clinic.'
   ),
   modelLimits: text(
     'Sistem laboratuvarı iki bağımsız model sunar. Parçacık modunda kuvvet, anlık radyal/teğetsel çerçevede uygulanır ve Kartezyen durum RK4 ile integre edilir; kutupsal büyüklükler hareketten yeniden hesaplanır. Parçacık orijine yaklaşırsa, kutupsal yön tanımsız olduğu için integrasyon ilk güvenli yarıçapta durdurulur. Bina modunda iki katlı, doğrusal viskoz sönümlü kesme binası 4 durumlu RK4 ile çözülür; statik çözüm ve doğal frekanslar aynı parametrelerden analitik olarak elde edilir. Model, büyük yer değiştirmeleri, plastik davranışı ve kat burulmasını kapsamaz.',
     'The systems workbench offers two independent models. In particle mode the force is applied in the instantaneous radial/tangential frame and the Cartesian state is integrated with RK4; polar quantities are reconstructed from the motion. If the particle approaches the origin, integration stops at the first safe radius because the polar direction is undefined there. In building mode a two-story linear viscously damped shear building is solved with a four-state RK4 integrator; static response and natural frequencies are computed analytically from the same parameters. The model excludes large displacements, plastic behaviour, and floor torsion.'
   ),
   presentation: {
-    clinicEyebrow: text('§7.1 · DİFERANSİYEL DENKLEM SİSTEMLERİ · USTA KLİNİK', '§7.1 · SYSTEMS OF DIFFERENTIAL EQUATIONS · MASTER CLINIC'),
+    clinicEyebrow: text('7.1 · DİFERANSİYEL DENKLEM SİSTEMLERİ · USTA KLİNİK', '7.1 · SYSTEMS OF DIFFERENTIAL EQUATIONS · MASTER CLINIC'),
     lab: text('Parçacık ve kesme binası laboratuvarı', 'Particle & shear-building workbench'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Koordinat, matris ve durum uzayını 60 saniyede teşhis et', 'Diagnose coordinates, matrices, and state space in 60 seconds'),

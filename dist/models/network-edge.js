@@ -1,6 +1,6 @@
 /**
  * Pure analytical model for Kurose & Ross (8th Ed., 2021)
- * Section 1.2: The Network Edge (§1.2.1 Access Networks & §1.2.2 Physical Media,
+ * Section 1.2: The Network Edge (1.2.1 Access Networks & 1.2.2 Physical Media,
  * printed pp. 9–22, PDF pp. 20–33; Figures 1.3–1.9; Review Questions R4–R9).
  *
  * Zero DOM dependencies. Pure ES module.
@@ -116,7 +116,7 @@ export function evaluateAccessScenario({ techId = 'hfc', activeUsers = 10, fileM
 }
 
 /**
- * Optical Carrier (OC-n) link speed from Kurose & Ross §1.2.2 (printed p. 20):
+ * Optical Carrier (OC-n) link speed from Kurose & Ross 1.2.2 (printed p. 20):
  * R = n * 51.8 Mbps.
  */
 export function computeOpticalCarrierMbps(n = 48) {

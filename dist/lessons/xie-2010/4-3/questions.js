@@ -87,7 +87,7 @@ export const extraQuestions = [
     }
   },
   {
-    title: { tr: 'Parametrelerin değişimi: yardımcı koşul ve sistem (§4.3.3)', en: 'Variation of parameters: auxiliary system (§4.3.3)' },
+    title: { tr: 'Parametrelerin değişimi: yardımcı koşul ve sistem (4.3.3)', en: 'Variation of parameters: auxiliary system (4.3.3)' },
     tag: 'YÖNTEM / METHOD',
     text: {
       tr: 'a₂ y″ + a₁ y′ + a₀ y = F(x) denklemi için y = c₁(x)y₁(x) + c₂(x)y₂(x) parametrelerin değişimi yönteminde c₁′ ve c₂′ hangi sistemi sağlar?',

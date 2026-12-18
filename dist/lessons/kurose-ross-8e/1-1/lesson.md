@@ -1,16 +1,16 @@
-# §1.1 İnternet Nedir? (Donanım–Yazılım Anatomisi, Hizmetler ve Protokoller)
+# 1.1 İnternet Nedir? (Donanım–Yazılım Anatomisi, Hizmetler ve Protokoller)
 
-> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **§1.1 What Is the Internet?** (§1.1.1–§1.1.3), **basılı s. 2–9 (PDF s. 13–20)**; **Şekil 1.1 (basılı s. 3, PDF s. 14)** ve **Şekil 1.2 (basılı s. 7, PDF s. 18)**.
+> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **1.1 What Is the Internet?** (1.1.1–1.1.3), **basılı s. 2–9 (PDF s. 13–20)**; **Şekil 1.1 (basılı s. 3, PDF s. 14)** ve **Şekil 1.2 (basılı s. 7, PDF s. 18)**.
 
 İnternet’i tek bir cümleyle tanımlamaya çalışırsak resmin yarısını kaçırırız. Kurose & Ross bu soruyu birbirini tamamlayan **iki farklı mercekten** yanıtlar:
 
-1. **Somut Bileşenler ("Nuts-and-Bolts") Tanımı (§1.1.1):** İnternet’i oluşturan donanım ve yazılım parçaları nelerdir? (Uç sistemler, bağlantılar, paket anahtarları, ISP’ler ve TCP/IP protokolleri.)
-2. **Hizmetler ("Services") Tanımı (§1.1.2):** İnternet, dağıtık uygulamalara (Web, e-posta, akış, oyun) nasıl bir programlama altyapısı ve **soket arayüzü** sunar?
-3. **Protokol Nedir? (§1.1.3):** Uzaktaki iki sistemin birbirini anlayabilmesi için mesaj **biçimi (format)**, **sırası (order)** ve **eylemleri (actions)** nasıl tanımlanır?
+1. **Somut Bileşenler ("Nuts-and-Bolts") Tanımı (1.1.1):** İnternet’i oluşturan donanım ve yazılım parçaları nelerdir? (Uç sistemler, bağlantılar, paket anahtarları, ISP’ler ve TCP/IP protokolleri.)
+2. **Hizmetler ("Services") Tanımı (1.1.2):** İnternet, dağıtık uygulamalara (Web, e-posta, akış, oyun) nasıl bir programlama altyapısı ve **soket arayüzü** sunar?
+3. **Protokol Nedir? (1.1.3):** Uzaktaki iki sistemin birbirini anlayabilmesi için mesaj **biçimi (format)**, **sırası (order)** ve **eylemleri (actions)** nasıl tanımlanır?
 
 ---
 
-## 1. Somut Bileşenler Tanımı: İnternet’in Parçaları (§1.1.1, Şekil 1.1)
+## 1. Somut Bileşenler Tanımı: İnternet’in Parçaları
 
 İnternet, dünya genelinde milyarlarca bilişim aygıtını birbirine bağlayan bir **ağlar ağıdır** (*network of networks*). Geleneksel masaüstü bilgisayarlar, Linux iş istasyonları ve web/e-posta sunucularının yanı sıra akıllı telefonlar, tabletler, televizyonlar, oyun konsolları, otomobiller, trafik lambaları, akıllı termostatlar ve buzdolapları da artık ağa bağlıdır.
 
@@ -76,7 +76,7 @@
       <circle cx="385" cy="0" r="6" fill="#64748b"/><text x="397" y="4">Bağlantı Anahtarı / Baz İstasyonu</text>
     </g>
   </svg>
-  <figcaption><strong>Şekil 1.1 Uyarlaması (basılı s. 3, PDF s. 14):</strong> İnternet’in somut parçaları. Ev, mobil ve kurumsal ağlardaki uç sistemler (hosts); iletişim bağlantıları, erişim anahtarları ve ISP yönlendiricileri üzerinden küresel ağ çekirdeğine ve veri merkezlerine bağlanır.</figcaption>
+  <figcaption><strong>Şekil 1.1:</strong> İnternet’in somut parçaları. Ev, mobil ve kurumsal ağlardaki uç sistemler (hosts); iletişim bağlantıları, erişim anahtarları ve ISP yönlendiricileri üzerinden küresel ağ çekirdeğine ve veri merkezlerine bağlanır.</figcaption>
 </figure>
 
 ---
@@ -131,7 +131,7 @@ Burada \(K\) oluşturulan toplam paket sayısını, \(L\) dolu bir paketin topla
     <text x="620" y="70" text-anchor="middle" font-size="10" fill="#047857">Yeniden Birleştirme (Depo)</text>
     <text x="360" y="166" text-anchor="middle" font-size="10.5" fill="var(--muted-ink,#52634c)">Erişim ağlarında genellikle Bağlantı Katmanı Anahtarı (Link-layer switch), ağ çekirdeğinde ise Yönlendirici (Router) görev yapar.</text>
   </svg>
-  <figcaption><strong>Paket Anahtarlama ve Ulaşım Analojisi (basılı s. 4, PDF s. 15):</strong> Paketler kargo kamyonlarına, iletişim bağlantıları otoyollara, paket anahtarları kavşaklara ve uç sistemler fabrika/depo binalarına karşılık gelir.</figcaption>
+  <figcaption><strong>Paket Anahtarlama ve Ulaşım Analojisi:</strong> Paketler kargo kamyonlarına, iletişim bağlantıları otoyollara, paket anahtarları kavşaklara ve uç sistemler fabrika/depo binalarına karşılık gelir.</figcaption>
 </figure>
 
 Günümüz İnternet’inde en yaygın iki **paket anahtarı** türü vardır:
@@ -167,12 +167,12 @@ Farklı üreticilerin donanım ve yazılımlarının birbiriyle sorunsuz konuşa
     <text x="535" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">IEEE 802 LAN Standartları Komitesi</text>
     <text x="535" y="138" text-anchor="middle" font-size="10" fill="#6d28d9">Ethernet (802.3) ve Kablosuz WiFi (802.11)</text>
   </svg>
-  <figcaption><strong>ISP Hiyerarşisi ve Standartlar (basılı s. 5, PDF s. 16):</strong> Her ISP bağımsız yönetilir ama ortak IP protokolünü ve RFC/IEEE standartlarını uyguladığı için farklı üreticilerin cihazları küresel ölçekte birlikte çalışır.</figcaption>
+  <figcaption><strong>ISP Hiyerarşisi ve Standartlar:</strong> Her ISP bağımsız yönetilir ama ortak IP protokolünü ve RFC/IEEE standartlarını uyguladığı için farklı üreticilerin cihazları küresel ölçekte birlikte çalışır.</figcaption>
 </figure>
 
 ---
 
-## 4. Hizmetler Tanımı ve Soket Arayüzü (§1.1.2)
+## 4. Hizmetler Tanımı ve Soket Arayüzü
 
 İnternet’i ikinci bir bakış açısıyla **dağıtık uygulamalara hizmet sağlayan bir altyapı** olarak tanımlayabiliriz. Web, e-posta, anlık mesajlaşma, canlı trafik haritaları, video akışı ve çok oyunculu oyunlar birden fazla uç sistem arasında veri alışverişi yaptığı için **dağıtık uygulama (distributed application)** adını alır.
 
@@ -211,12 +211,12 @@ Peki bir uç sistemde çalışan program (Java, C, Python vb.), başka bir uç s
     <text x="617" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">Soket Arayüzü</text>
     <text x="617" y="127" text-anchor="middle" font-size="8.5" fill="#fef3c7">Teslimat Kapısı</text>
   </svg>
-  <figcaption><strong>Hizmetler Tanımı ve Soket Arayüzü (basılı s. 5–6, PDF s. 16–17):</strong> Dağıtık uygulamalar yalnızca uç sistemlerde çalışır ve İnternet altyapısına posta kurallarına benzeyen soket arayüzü üzerinden veri teslim eder.</figcaption>
+  <figcaption><strong>Hizmetler Tanımı ve Soket Arayüzü:</strong> Dağıtık uygulamalar yalnızca uç sistemlerde çalışır ve İnternet altyapısına posta kurallarına benzeyen soket arayüzü üzerinden veri teslim eder.</figcaption>
 </figure>
 
 ---
 
-## 5. Protokol Nedir? (§1.1.3, Şekil 1.2)
+## 5. Protokol Nedir?
 
 İnternet’te iki veya daha fazla uzak bileşenin katıldığı her etkileşimi bir **protokol** yönetir. Kurose & Ross’un kanonik tanımı üç temel sütun üzerine kuruludur (**basılı s. 9, PDF s. 20**):
 
@@ -270,7 +270,7 @@ Peki bir uç sistemde çalışan program (Java, C, Python vb.), başka bir uç s
     <text x="439" y="256" text-anchor="middle" font-size="9.5" fill="var(--muted-ink,#52634c)">Zaman ↓</text>
     <text x="644" y="256" text-anchor="middle" font-size="9.5" fill="var(--muted-ink,#52634c)">Zaman ↓</text>
   </svg>
-  <figcaption><strong>Şekil 1.2 Uyarlaması (basılı s. 7, PDF s. 18):</strong> Bir insan protokolü ile TCP/HTTP bilgisayar ağı protokolünün birebir paralelliği. Her iki etkileşimde de önce bağlantı/selamlaşma (1. gidiş-dönüş), ardından istek ve veri teslimi (2. gidiş-dönüş) sırayla gerçekleşir.</figcaption>
+  <figcaption><strong>Şekil 1.2:</strong> Bir insan protokolü ile TCP/HTTP bilgisayar ağı protokolünün birebir paralelliği. Her iki etkileşimde de önce bağlantı/selamlaşma (1. gidiş-dönüş), ardından istek ve veri teslimi (2. gidiş-dönüş) sırayla gerçekleşir.</figcaption>
 </figure>
 
 Bu iki gidiş-dönüşlü (*round-trip*) protokol etkileşiminin toplam gecikmesini (gidiş-dönüş süresi \(\mathrm{RTT}\), dosya boyutu \(L_{\mathrm{file}}\) ve bağlantı hızı \(R\) cinsinden) ilk yaklaşımla şöyle yazabiliriz:

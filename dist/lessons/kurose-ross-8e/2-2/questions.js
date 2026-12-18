@@ -8,7 +8,7 @@ const cacheTag = T('Önbellek & HTTP/2', 'Caching & HTTP/2');
 export const questions = [
   choice(
     concept,
-    T('Sayfa nesnesi sayısı (§2.2.1)', 'Counting Web page objects (§2.2.1)'),
+    T('Sayfa nesnesi sayısı (2.2.1)', 'Counting Web page objects (2.2.1)'),
     T('Bir Web sayfası 1 temel HTML dosyası, 1 harici CSS stil dosyası, 1 JavaScript kodu ve 4 adet JPEG resim içeriyor. HTTP açısından bu Web sayfası toplam kaç "nesneden (object)" oluşur?',
       'A Web page contains 1 base HTML file, 1 external CSS stylesheet, 1 JavaScript file, and 4 JPEG images. In HTTP terminology, how many "objects" compose this page?'),
     T(['7 nesne', '1 nesne (yalnız HTML)', '4 nesne (yalnız resimler)', '3 nesne'],
@@ -61,8 +61,8 @@ export const questions = [
        'Only if the server returns 304 Not Modified.']),
     0,
     [
-      T('§2.2.2 (basılı s. 101): Kalıcı bağlantıda sunucu ilk yanıtı gönderdikten sonra bağlantıyı açık bırakır.',
-        'In §2.2.2 (printed p. 101), the server keeps the TCP connection open after sending a response.'),
+      T('2.2.2 (basılı s. 101): Kalıcı bağlantıda sunucu ilk yanıtı gönderdikten sonra bağlantıyı açık bırakır.',
+        'In 2.2.2 (printed p. 101), the server keeps the TCP connection open after sending a response.'),
       T('Aynı sunucu ve aynı istemci arasındaki sonraki sayfaların istekleri ve yanıtları da aynı soketten akar.',
         'Subsequent requests and responses between the same client and server share that open socket until idle timeout.')
     ],
@@ -109,15 +109,15 @@ export const questions = [
     [
       T('İstek doğrudan kök sunucuya değil araya giren bir önbelleğe gittiğinde hedef sunucu adı nereden okunur?',
         'When a request passes through an institutional Web proxy cache, how does the proxy learn the origin server name?'),
-      T('§2.2.3 (basılı s. 102–103): POST form girdilerini entity body’de, GET ise `/animalsearch?monkeys&bananas` gibi URL içinde yollar.',
-        'Per §2.2.3 (printed pp. 102–103), POST places form values in the entity body, while GET appends them as query strings in the URL.')
+      T('2.2.3 (basılı s. 102–103): POST form girdilerini entity body’de, GET ise `/animalsearch?monkeys&bananas` gibi URL içinde yollar.',
+        'Per 2.2.3 (printed pp. 102–103), POST places form values in the entity body, while GET appends them as query strings in the URL.')
     ],
     T('Host: başlığını Web önbellek vekilleri kullanır; POST form verisini entity body’de, GET formu ise URL sorgu dizesinde taşır.',
       'Proxy caches rely on the Host: header; POST puts form inputs in the entity body, whereas GET appends them to the URL.')
   ),
   choice(
     concept,
-    T('Çerezlerin dört bileşeni (§2.2.4, Şekil 2.10)', 'Four components of HTTP cookies (§2.2.4, Figure 2.10)'),
+    T('Çerezlerin dört bileşeni (2.2.4, Şekil 2.10)', 'Four components of HTTP cookies (2.2.4, Figure 2.10)'),
     T('Bir kullanıcı ilk kez girdiği e-ticaret sitesinde yanıt içinde `Set-cookie: 8412` başlığını alıyor. Site bir hafta sonra bu kullanıcıyı nasıl tanır?',
       'On a first visit to an e-commerce site, a browser receives `Set-cookie: 8412` in the HTTP response. How does the site recognize that user one week later?'),
     T(['Tarayıcı yerel çerez dosyasına `8412` kaydını yazar; bir hafta sonraki istekte `Cookie: 8412` başlığını gönderir ve sunucu arka uç veri tabanında `8412` ile eşleştirir.',
@@ -140,7 +140,7 @@ export const questions = [
   ),
   choice(
     cacheTag,
-    T('Koşullu GET (Conditional GET) ve 304 Not Modified (§2.2.5)', 'Conditional GET & 304 Not Modified (§2.2.5)'),
+    T('Koşullu GET (Conditional GET) ve 304 Not Modified (2.2.5)', 'Conditional GET & 304 Not Modified (2.2.5)'),
     T('Bir Web önbelleği diskindeki nesnenin hâlâ güncel olup olmadığını kök sunucuya sormak istediğinde hangi başlık satırını gönderir ve nesne değişmemişse hangi yanıtı alır?',
       'To verify whether a cached object is still up to date at the origin server, which request header does a Web cache send and what response does it receive if unchanged?'),
     T(['`If-modified-since:` başlığı ile GET yollar; dosya değişmemişse gövdesi boş olan `304 Not Modified` yanıtı alır.',

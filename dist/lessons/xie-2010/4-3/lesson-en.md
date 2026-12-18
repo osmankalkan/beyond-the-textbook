@@ -1,18 +1,18 @@
-# §4.3 · Particular Solutions: Undetermined Coefficients, D-Operator, and Variation of Parameters
+# 4.3 · Particular Solutions: Undetermined Coefficients, D-Operator, and Variation of Parameters
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §4.3, print pp. 153–177 / PDF pp. 171–195. Examples 4.12–4.29. This is an adapted study text.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 4.3, print pp. 153–177 / PDF pp. 171–195. Examples 4.12–4.29. This is an adapted study text.
 
 ## What you will learn in this section
 
 - Why the general solution of a forced linear system splits naturally into \(y(x) = y_C(x) + y_P(x)\).
-- **Method of Undetermined Coefficients (§4.3.1):** Identifying the derivative family of \(F(x)\), setting up Table 4.1 candidate templates, reducing trigonometric powers, and applying the \(x^p\) multiplication rule in resonance (Examples 4.12–4.18).
-- **\(D\)-Operator Method (§4.3.2):** Replacing tedious systems of equations with the algebraic inverse operator \(\frac{1}{\phi(D)}F(x)\): Theorem 1 (exponential rule), Theorem 2 (exponential shift and polynomial series), Theorem 3 (sinusoidal \(D^2\to -\beta^2\) rule), and Theorem 4 (resonance derivative rule) (Examples 4.19–4.26).
-- **Method of Variation of Parameters (§4.3.3):** Solving equations with non-elementary or non-finite derivative right-hand sides like \(\ln x, \tan x, \sec x, \csc x\) or variable coefficients using the Wronskian determinant (Examples 4.27–4.29).
+- **Method of Undetermined Coefficients (4.3.1):** Identifying the derivative family of \(F(x)\), setting up Table 4.1 candidate templates, reducing trigonometric powers, and applying the \(x^p\) multiplication rule in resonance (Examples 4.12–4.18).
+- **\(D\)-Operator Method (4.3.2):** Replacing tedious systems of equations with the algebraic inverse operator \(\frac{1}{\phi(D)}F(x)\): Theorem 1 (exponential rule), Theorem 2 (exponential shift and polynomial series), Theorem 3 (sinusoidal \(D^2\to -\beta^2\) rule), and Theorem 4 (resonance derivative rule) (Examples 4.19–4.26).
+- **Method of Variation of Parameters (4.3.3):** Solving equations with non-elementary or non-finite derivative right-hand sides like \(\ln x, \tan x, \sec x, \csc x\) or variable coefficients using the Wronskian determinant (Examples 4.27–4.29).
 
 ## Decision map: The intuition behind the 3 methods
 
 Think of a linear differential equation like a car suspension:
-- **Left-hand side (\(\phi(D)y = 0\)):** Represents the internal structure of the system (mass, spring stiffness, damping). Its solution, the **complementary solution \(y_C(x)\)**, describes how the system oscillates or dies out naturally when no external force acts on it (§4.2).
+- **Left-hand side (\(\phi(D)y = 0\)):** Represents the internal structure of the system (mass, spring stiffness, damping). Its solution, the **complementary solution \(y_C(x)\)**, describes how the system oscillates or dies out naturally when no external force acts on it (4.2).
 - **Right-hand side (\(F(x)\)):** Represents the external forcing function (road bumps, motor vibration, wind). Its solution, the **particular solution \(y_P(x)\)**, describes the forced motion compelled by this external input.
 - **General solution:** The total behavior is simply the superposition of the two: \(y(x) = y_C(x) + y_P(x)\).
 
@@ -20,16 +20,16 @@ Looking at the forcing function \(F(x)\), we select the most direct method using
 
 | Forcing function \(F(x)\) type | Recommended method | Mental model and rule |
 | --- | --- | --- |
-| Polynomial, exponential, \(\cos\beta x, \sin\beta x\) | Undetermined coefficients (§4.3.1) or \(D\)-operator (§4.3.2) | Derivatives remain in the same family; use Table 4.1. If in resonance, multiply by \(x^p\). |
+| Polynomial, exponential, \(\cos\beta x, \sin\beta x\) | Undetermined coefficients (4.3.1) or \(D\)-operator (4.3.2) | Derivatives remain in the same family; use Table 4.1. If in resonance, multiply by \(x^p\). |
 | Pure exponential \(e^{ax}\) or shifted polynomial \(e^{ax}P_m(x)\) | \(D\)-operator (Theorems 1, 2) | If \(\phi(a)\neq 0\), write \(\frac{e^{ax}}{\phi(a)}\) in one step; truncate series at \(D^m\). |
 | Sinusoidal waves \(\sin\beta x, \cos\beta x\) | \(D\)-operator (Theorems 3, 4) | Replace \(D^2\to -\beta^2\); rationalize a remaining \(p+qD\) denominator with conjugate. |
-| \(\ln x, \tan x, \sec x, \csc x\) or variable coefficients | Variation of parameters (§4.3.3) | Derivative family is infinite, guessing fails! Integrate directly with the Wronskian. |
+| \(\ln x, \tan x, \sec x, \csc x\) or variable coefficients | Variation of parameters (4.3.3) | Derivative family is infinite, guessing fails! Integrate directly with the Wronskian. |
 
 > **Golden rule.** Undetermined coefficients and \(D\)-operator shortcuts apply exclusively to **constant-coefficient** equations with **well-behaved functions** whose derivatives close in a finite family. Variation of parameters works on **every linear equation** whose homogeneous solutions are known; however, because its integrals can be demanding, operator methods are much faster when applicable.
 
 ---
 
-## 1. Method of undetermined coefficients (§4.3.1) · "Guess and equate"
+## 1. Method of undetermined coefficients · "Guess and equate"
 
 Let us write the constant-coefficient linear ODE in operator form:
 
@@ -103,7 +103,7 @@ $$ y_P(x) = x(A\sinh 2x + B\cosh 2x) + x^2(Ex^2 + Fx + G) = \frac{1}{32}x\cosh 2
 
 ---
 
-## 2. D-operator method (§4.3.2) · "The art of algebraic shortcuts"
+## 2. D-operator method · "The art of algebraic shortcuts"
 
 Taking derivatives repeatedly and solving simultaneous equations can be tedious and error-prone. The \(D\)-operator method treats the differential equation as an algebraic relation and solves for \(y_P\) via the inverse operator:
 
@@ -159,7 +159,7 @@ $$ \frac{1}{D^2+9}e^{i3x} = \frac{x}{6i}e^{i3x} = -\frac{ix}{6}(\cos 3x + i\sin 
 
 ---
 
-## 3. Method of variation of parameters (§4.3.3) · "The universal master key"
+## 3. Method of variation of parameters · "The universal master key"
 
 When the forcing function is \(\ln x, \tan x, \sec x, \csc x\), its derivatives generate infinite new forms and candidate guessing is impossible. In this situation, the universal method of **variation of parameters** is applied.
 

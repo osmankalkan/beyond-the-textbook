@@ -2,9 +2,9 @@
 
 In engineering, coupled mechanical oscillators, electrical networks, and structural vibrations are governed by **systems of linear differential equations** coupling multiple dependent variables through their rates of change. Throughout Chapter 7, we formulated three foundational analytical strategies to solve these systems:
 
-1. **The Method of Operator (§7.2):** Reduction to higher-order scalar differential equations via the differential \(D = d/dt\) operator and Cramer's rule.
-2. **The Method of Laplace Transform (§7.3):** Converting time-domain differential operators directly into linear algebraic systems in the complex frequency \(s\)-plane.
-3. **The Matrix Method (§7.4):** First-order state-space vector-matrix formulation \(\mathbf{\dot{x}} = \mathbf{A}\mathbf{x} + \mathbf{f}(t)\), eigenvalue spectrum, generalized eigenvector chains, and fundamental matrix inversion.
+1. **The Method of Operator (7.2):** Reduction to higher-order scalar differential equations via the differential \(D = d/dt\) operator and Cramer's rule.
+2. **The Method of Laplace Transform (7.3):** Converting time-domain differential operators directly into linear algebraic systems in the complex frequency \(s\)-plane.
+3. **The Matrix Method (7.4):** First-order state-space vector-matrix formulation \(\mathbf{\dot{x}} = \mathbf{A}\mathbf{x} + \mathbf{f}(t)\), eigenvalue spectrum, generalized eigenvector chains, and fundamental matrix inversion.
 
 > **MENTAL MODEL (60-Second Method Selection Compass):** When encountering a new differential system on exams or in engineering practice, ask the following three questions within the first 60 seconds:
 > 1. **Is the problem an Initial Value Problem (IVP) and does the forcing contain discontinuities (steps, impulses)?** If yes, the **Method of Laplace Transform** is undeniably optimal; it absorbs initial conditions directly and eliminates boundary stitching.
@@ -108,7 +108,7 @@ $$\mathbf{x}(t) = \mathbf{X}(t)\mathbf{X}^{-1}(t_0)\mathbf{x}_0 + \mathbf{X}(t)\
 
 The synthesis table below charts method selection across key engineering criteria:
 
-| Evaluation Criterion | §7.2 Operator Method | §7.3 Laplace Transform | §7.4 Matrix Method |
+| Evaluation Criterion | 7.2 Operator Method | 7.3 Laplace Transform | 7.4 Matrix Method |
 | :--- | :--- | :--- | :--- |
 | **Mathematical Engine** | Differential operator \(D = d/dt\) and Cramer's rule | Complex frequency transform \(\mathcal{L}\) | Eigenvalues, eigenvectors, and state space |
 | **Optimal Domain** | Small (2×2) systems without initial conditions | Initial value problems (IVP) and discontinuous forcing | High-dimensional (MDOF) systems, modal analysis |

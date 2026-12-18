@@ -137,8 +137,8 @@ test('Lesson markup, app wiring and UI labels expose the reference drawer',()=>{
       assert.ok(ui(lang,key),`missing ${lang}.${key}`);
       assert.notEqual(ui(lang,key),ui(lang==='tr'?'en':'tr',key),`${key} is not localized`);
     }
-    assert.match(ui(lang,'mathReferenceEyebrow','3.1'),/§3\.1/);
-    assert.match(ui(lang,'mathReferenceIntro','3.1'),/§3\.1/);
+    assert.match(ui(lang,'mathReferenceEyebrow','3.1'),/3\.1/);
+    assert.match(ui(lang,'mathReferenceIntro','3.1'),/3\.1/);
   }
   for(const book of BOOKS){
     for(const lesson of book.lessons){

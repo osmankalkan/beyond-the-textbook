@@ -1,6 +1,6 @@
 /**
  * Pure analytical model for Kurose & Ross (8th Ed., 2021)
- * Section 2.3: Electronic Mail in the Internet (§2.3.1–§2.3.3,
+ * Section 2.3: Electronic Mail in the Internet (2.3.1–2.3.3,
  * printed pp. 116–122, PDF pp. 127–133; Figures 2.14–2.16;
  * Review Questions R15–R17; Problems P15–P17).
  *

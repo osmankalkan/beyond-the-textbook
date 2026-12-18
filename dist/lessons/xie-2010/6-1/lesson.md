@@ -1,4 +1,4 @@
-# §6.1 Laplace Dönüşümü: Tanım, Özellikler ve Temel Dönüşüm Tablosu
+# 6.1 Laplace Dönüşümü: Tanım, Özellikler ve Temel Dönüşüm Tablosu
 
 Diferansiyel denklemler mühendislikte hareket, elektrik akımı, ısı ve dalga yayılımı gibi dinamik süreçleri zaman bölgesinde (\(t\)) modeller. Ancak sabit katsayılı türev terimleri, süreksiz zorlamalar veya darbe kuvvetleri söz konusu olduğunda klasik integrasyon ve tamamlayıcı-özel çözüm ayrışımı hantal hale gelebilir.
 
@@ -28,7 +28,7 @@ Buradaki \(s_0\) değerine **üstel mertebe** (veya **yakınsama apsisi**) denir
 
 ---
 
-## 2. Temel Fonksiyonların Dönüşümleri (Örnek 6.1)
+## 2. Temel Fonksiyonların Dönüşümleri
 
 ### 2.1 Sabit Fonksiyon: \(f(t) = 1\)
 

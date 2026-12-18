@@ -1,4 +1,4 @@
-# §6.6 Laplace Dönüşümünün Mühendislik Uygulamaları
+# 6.6 Laplace Dönüşümünün Mühendislik Uygulamaları
 
 Laplace dönüşümü; yapı dinamiği, mekanik titreşimler, elektrik devreleri ve sürekli ortamlar mekaniğindeki karmaşık zorlamaları analiz etmek için ideal bir çerçevedir. Parçalı sürekli darbeler, ani şok yükleri, periyodik dalga formları ve tekil noktasal kuvvetler, Laplace uzayında doğrudan rasyonel cebirsel ifadelere dönüşür.
 

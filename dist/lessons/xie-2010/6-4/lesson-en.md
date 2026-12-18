@@ -1,4 +1,4 @@
-# §6.4 The Inverse Laplace Transform
+# 6.4 The Inverse Laplace Transform
 
 In solving differential equations by the Laplace transform, the final and most algebraically demanding step is returning from the frequency domain function \(F(s)\) to the time domain solution \(f(t) = \mathcal{L}^{-1}\{F(s)\}\).
 

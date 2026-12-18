@@ -17,8 +17,12 @@ html:lang(tr) :is(.stripe,.shelf-link)>[lang=en],html:lang(en) :is(.stripe,.shel
 #sidebar-nav{display:flex;gap:0;flex-wrap:wrap;padding-top:4px}
 #sidebar-nav a{border-radius:0;display:flex;gap:8px;align-items:center;padding:8px 12px;color:var(--ink);font:700 12px/1.3 var(--mono);border:1px solid transparent}
 #sidebar-nav a.active{border-color:var(--ink);background:#d6e1cd}#sidebar-nav a:hover{background:#e4dfce}#sidebar-nav img{width:24px;image-rendering:pixelated}#sidebar-nav small,#sidebar-nav .nav-dot{display:none}
-.view{margin-top:21px}.view:not(#view-lesson){padding:clamp(13px,2vw,28px)}.reading-layout{grid-template-columns:minmax(0,1fr) minmax(220px,27%);gap:20px;align-items:start}
-#lesson-content.prose{max-width:none;width:100%;border:1px solid #8e897b;border-radius:0;margin:2px 0 0;background:#fff9ea;color:#39353a;padding:clamp(18px,3vw,44px);font-size:15px;line-height:1.75}
+.view{margin-top:21px}.view:not(#view-lesson){padding:clamp(13px,2vw,28px)}.reading-layout{grid-template-columns:minmax(0,1fr) minmax(220px,27%);gap:20px;align-items:start}.reading-window{min-width:0}
+#lesson-content.prose{max-width:none;width:100%;border:1px solid #8e897b;border-radius:0;margin:2px 0 0;background:#fff9ea;color:#39353a;padding:clamp(18px,3vw,44px);font-size:15px;line-height:1.75;overflow-wrap:break-word}
+#lesson-content.prose pre{max-width:100%;overflow-x:auto;padding:12px 14px;background:#f3ecda;border:1px solid #c9bfaa;font:13px/1.55 var(--mono);margin:14px 0}
+#lesson-content.prose pre code{background:none;padding:0;border:0;font-size:inherit;white-space:pre}
+#lesson-content.prose .table-wrap{max-width:100%;overflow-x:auto}
+#lesson-content.prose svg{max-width:100%;height:auto}
 #lesson-content :is(h1,h2,h3){font-family:Georgia,serif;font-weight:normal;color:#342d35}#lesson-content h1{font-size:clamp(24px,2.5vw,36px)}#lesson-content li{font-size:14px}.prose .formula{background:#e7ebd9;border:1px solid #b4b7a4;border-radius:0}
 .reading-aside{display:block;top:15px;padding:16px;color:#514c46;background:#f6dfa3}.reading-aside .eyebrow{color:var(--ink);font:bold 13px var(--mono);margin:0;padding-bottom:10px;border-bottom:3px double}.reading-aside #lesson-highlights,.reading-aside .source-note{display:block}.reading-aside #lesson-highlights p{border-bottom:1px dashed #b29b74;font-size:13px}
 .panel,.exercise,.math-reference-trigger,.button,.notes-panel textarea,.exercise-card,.segmented,.segmented button,.study-pill,.sep-lab{border-radius:0}.button,.math-reference-trigger{border:1px solid var(--ink);box-shadow:2px 2px var(--ink)}.primary{background:var(--ink);color:var(--paper)}.secondary{background:var(--paper);color:var(--ink)}
@@ -228,3 +232,59 @@ html[data-view="library"] :is(.desk-head, .page-footer) { display: none; }
 .shelf-chapter-disclosure::before { content: '+'; }
 .shelf-chapter[open] .shelf-chapter-disclosure::before { content: '−'; }
 .shelf-chapter .shelf-contents { margin: 0; border: 0; border-top: 1px solid var(--ink); }
+
+.lesson-source-disclosure {
+  margin: -4px 0 14px;
+}
+.lesson-source-disclosure summary,
+.source-note-disclosure summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  list-style: none;
+  cursor: pointer;
+  font: 700 11px/1.3 var(--mono);
+  color: #6b6458;
+  padding: 2px 7px;
+  border: 1px solid #c9bfaa;
+  background: #f6f0df;
+}
+.lesson-source-disclosure summary::-webkit-details-marker,
+.source-note-disclosure summary::-webkit-details-marker { display: none; }
+.lesson-source-disclosure summary::before,
+.source-note-disclosure summary::before {
+  content: '▸';
+  font-size: 9px;
+}
+.lesson-source-disclosure[open] summary::before,
+.source-note-disclosure[open] summary::before { content: '▾'; }
+.lesson-source-disclosure summary:hover,
+.source-note-disclosure summary:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.lesson-source-body {
+  margin-top: 8px;
+  padding: 8px 11px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #554f46;
+  background: #f5efdc;
+  border-left: 2px solid #9d937e;
+}
+.lesson-source-body p { margin: 0; font-size: 12px; }
+.reading-aside .source-note {
+  padding: 0;
+  border: 0;
+  background: none;
+  margin: 10px 0;
+}
+.source-note-body {
+  margin-top: 6px;
+  padding: 7px 9px;
+  font-size: 11px;
+  line-height: 1.45;
+  color: #514c46;
+  background: #fff6dc;
+  border: 1px dashed #b29b74;
+}

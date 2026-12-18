@@ -1,6 +1,6 @@
-# §4.1 · General linear ordinary differential equations
+# 4.1 · General linear ordinary differential equations
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §4.1, printed pp.140–142 / PDF pp.158–160. Example 4.1. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 4.1, printed pp.140–142 / PDF pp.158–160. Example 4.1. This is an original English study adaptation.
 
 ## What you will learn
 

@@ -1,5 +1,5 @@
 /**
- * Chapter 7 Summary & Decision Engine Model (§7.5)
+ * Chapter 7 Summary & Decision Engine Model (7.5)
  * Catalog of Chapter 7 methods (Operator, Laplace, Matrix),
  * 10 diagnostic challenge cards, and classification evaluation engine.
  */
@@ -7,7 +7,7 @@
 export const SYSTEMS_METHODS = [
   {
     id: 'operator-elimination',
-    badge: '§7.2',
+    badge: '7.2',
     category: 'operator',
     name: {
       tr: '1. Operatörle Yok Etme ve Karakteristik Derece N',
@@ -17,7 +17,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'operator-cramer',
-    badge: '§7.2',
+    badge: '7.2',
     category: 'operator',
     name: {
       tr: '2. Operatörlü Cramer Kuralı ve Ters Operatör',
@@ -27,7 +27,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'operator-undetermined',
-    badge: '§7.2',
+    badge: '7.2',
     category: 'operator',
     name: {
       tr: '3. Operatörde Üstel Kaydırma ve Rezonans',
@@ -37,7 +37,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'laplace-algebraic',
-    badge: '§7.3',
+    badge: '7.3',
     category: 'laplace',
     name: {
       tr: '4. Laplace ile Doğrudan Cebirsel Sistem',
@@ -47,7 +47,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'laplace-piecewise',
-    badge: '§7.3',
+    badge: '7.3',
     category: 'laplace',
     name: {
       tr: '5. Laplace ile Heaviside Basamak ve Darbe Tepkisi',
@@ -57,7 +57,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'laplace-impulse',
-    badge: '§7.3',
+    badge: '7.3',
     category: 'laplace',
     name: {
       tr: '6. Laplace ile Dirac Delta Şok Tepkisi',
@@ -67,7 +67,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'matrix-distinct',
-    badge: '§7.4',
+    badge: '7.4',
     category: 'matrix',
     name: {
       tr: '7. Matris Yöntemi: Farklı Gerçel Özdeğerler',
@@ -77,7 +77,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'matrix-complex',
-    badge: '§7.4',
+    badge: '7.4',
     category: 'matrix',
     name: {
       tr: '8. Matris Yöntemi: Karmaşık Eşlenik ve Odak Faz Portresi',
@@ -87,7 +87,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'matrix-defective',
-    badge: '§7.4',
+    badge: '7.4',
     category: 'matrix',
     name: {
       tr: '9. Matris Yöntemi: Katlı Dejenere Kök ve Genelleştirilmiş Zincir',
@@ -97,7 +97,7 @@ export const SYSTEMS_METHODS = [
   },
   {
     id: 'matrix-variation',
-    badge: '§7.4',
+    badge: '7.4',
     category: 'matrix',
     name: {
       tr: '10. Matris Yöntemi: Temel Matris ve Parametrelerin Değişimi',

@@ -1,13 +1,13 @@
-# §4.5 · Özet: doğrusal denklemlerde yöntem seçimi ve Euler indirgemesi
+# 4.5 · Özet: doğrusal denklemlerde yöntem seçimi ve Euler indirgemesi
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §§4.4–4.5, basılı s.178–187 / PDF s.196–205 (Örnek 4.30–4.31 ve Bölüm 4 Özeti). Bu, özgün Türkçe çalışma ve sentez uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 4.4–4.5, basılı s.178–187 / PDF s.196–205 (Örnek 4.30–4.31 ve Bölüm 4 Özeti). Bu, özgün Türkçe çalışma ve sentez uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 
 - Bölüm 4’ün bütün doğrusal diferansiyel denklem yöntemlerini **katsayı türü → karakteristik kökler → sağ taraf \(F(x)\) yapısı** sırasıyla tek bir karar ağacında birleştirmeyi.
 - Tamamlayıcı çözüm \(y_C(x)\) için ayrık gerçek, hiperbolik (\(\cosh,\sinh\)), karmaşık eşlenik ve \(p\)-katlı köklerin taban fonksiyonlarını hatasız kurmayı.
-- Özel çözüm \(y_P(x)\) ararken **Belirsiz Katsayılar (§4.3.1)**, **D-Operatörü Kısayolları (§4.3.2, Teorem 1–4)** ve **Parametrelerin Değişimi (§4.3.3)** arasında en kısa yolu 60 saniyede seçmeyi.
-- Değişken katsayılı **Cauchy–Euler (eş-boyutlu) denklemleri (§4.4)** \(x=e^z\) (\(z=\ln x\)) dönüşümü ve \(x^k D^k = \mathcal{D}(\mathcal{D}-1)\cdots(\mathcal{D}-k+1)\) operatör özdeşliğiyle sabit katsayılı denkleme indirgemeyi (Örnek 4.30 ve Örnek 4.31).
+- Özel çözüm \(y_P(x)\) ararken **Belirsiz Katsayılar (4.3.1)**, **D-Operatörü Kısayolları (4.3.2, Teorem 1–4)** ve **Parametrelerin Değişimi (4.3.3)** arasında en kısa yolu 60 saniyede seçmeyi.
+- Değişken katsayılı **Cauchy–Euler (eş-boyutlu) denklemleri (4.4)** \(x=e^z\) (\(z=\ln x\)) dönüşümü ve \(x^k D^k = \mathcal{D}(\mathcal{D}-1)\cdots(\mathcal{D}-k+1)\) operatör özdeşliğiyle sabit katsayılı denkleme indirgemeyi (Örnek 4.30 ve Örnek 4.31).
 
 ## Bölüm 4 Bütünsel Karar Haritası
 
@@ -15,7 +15,7 @@ Bir \(n\). mertebe doğrusal diferansiyel denklem gördüğünde kalemi oynatmad
 
 | Aşama | Teşhis Sorusu | Yapı / Koşul | Seçilecek En Hızlı Yöntem |
 | --- | --- | --- | --- |
-| **1. Katsayılar** | Katsayılar sabit mi, değişken mi? | Sabit: \(a_k = c_k\)<br>Eş-boyutlu: \(a_k x^k D^k y\) | Sabitse doğrudan \(\varphi(D)y=F(x)\) yaz.<br>Cauchy–Euler ise \(x=e^z, z=\ln x\) ile sabit katsayıya indirge (§4.4). |
+| **1. Katsayılar** | Katsayılar sabit mi, değişken mi? | Sabit: \(a_k = c_k\)<br>Eş-boyutlu: \(a_k x^k D^k y\) | Sabitse doğrudan \(\varphi(D)y=F(x)\) yaz.<br>Cauchy–Euler ise \(x=e^z, z=\ln x\) ile sabit katsayıya indirge (4.4). |
 | **2. Homojen Kökler** | \(\varphi(\lambda)=0\) kökleri nasıl? | Ayrık: \(\lambda_1\neq\lambda_2\)<br>Simetrik: \(\lambda=\pm\beta\)<br>Karmaşık: \(\alpha\pm\mathrm{i}\beta\)<br>\(p\)-katlı: \((\lambda-a)^p=0\) | \(e^{\lambda_i x}\)<br>\(\cosh\beta x, \sinh\beta x\)<br>\(e^{\alpha x}(A\cos\beta x+B\sin\beta x)\)<br>\((C_0+C_1 x+\cdots+C_{p-1}x^{p-1})e^{ax}\) |
 | **3. Sağ Taraf \(F(x)\)** | \(F(x)\) Tablo 4.1 ailesinde mi? | \(e^{\alpha x}P_k(x)\{\cos\beta x,\sin\beta x\}\)<br>veya bunların toplamı | **Evet:** D-Operatörü (Teorem 1–4) veya Belirsiz Katsayılar.<br>**Hayır** (\(\tan x, \sec x, \ln x, \frac{e^{2x}}{(e^x+1)^2}\)): **Parametrelerin Değişimi** zorunlu! |
 | **4. En Hızlı \(y_P\)** | Hangi operatör kuralı işi tek satıra indirir? | Saf üstel \(e^{ax}\) (\(\varphi(a)\neq 0\))<br>Saf üstel \(e^{ax}\) (\(\varphi(a)=0\))<br>Sinüzoidal \(\sin\beta x, \cos\beta x\)<br>Çarpım \(e^{ax}f(x)\) | **Teorem 1:** \(e^{ax}/\varphi(a)\)<br>**Teorem 4:** \(x^p e^{ax}/\varphi^{(p)}(a)\)<br>**Teorem 3:** \(D^2\to -\beta^2\)<br>**Teorem 2:** \(e^{ax}\frac{1}{\varphi(D+a)}f(x)\) |
@@ -26,13 +26,13 @@ Sabit katsayılı \(n\). mertebe doğrusal diferansiyel denklem \(D=\frac{\mathr
 
 $$ \varphi(D)y = (a_n D^n + a_{n-1}D^{n-1} + \cdots + a_1 D + a_0)y = F(x) $$
 
-Doğrusallık ve süperpozisyon ilkesi (§4.1) gereği genel çözüm her zaman iki parçanın toplamıdır:
+Doğrusallık ve süperpozisyon ilkesi (4.1) gereği genel çözüm her zaman iki parçanın toplamıdır:
 
 $$ y(x) = y_C(x) + y_P(x) $$
 
 Burada **tamamlayıcı çözüm** \(y_C(x)\), homojen \(\varphi(D)y_C = 0\) denklemini çözer ve denklemin mertebesi olan **\(n\) tane keyfi sabitin tamamını** (\(C_1,\dots,C_n\)) içinde barındırır. **Özel çözüm** \(y_P(x)\) ise \(\varphi(D)y_P = F(x)\) eşitliğini sağlayan ve **hiçbir keyfi sabit içermeyen** herhangi bir çözümdür.
 
-### Karakteristik kök atlası (§4.2)
+### Karakteristik kök atlası (4.2)
 
 Homojen denklemde \(y=e^{\lambda x}\) denemesi \(\varphi(\lambda)=0\) karakteristik denklemini verir. Köklerin yapısına göre \(y_C(x)\) tabanı dört kuralda toplanır:
 
@@ -54,9 +54,9 @@ Sağ taraf \(F(x) = F_1(x) + F_2(x) + \cdots + F_m(x)\) bir toplam olduğunda, s
 
 | Yöntem | Ne zaman uygulanabilir? | En güçlü olduğu durum | En zayıf / tehlikeli olduğu durum |
 | --- | --- | --- | --- |
-| **Belirsiz Katsayılar (§4.3.1)** | Sabit katsayı + \(F(x)=e^{\alpha x}P_k(x)\{\cos\beta x,\sin\beta x\}\) | Düşük dereceli polinomlar (\(k\le 1\)) ve rezonanssız basit toplamlar | \(x^p\) rezonans çarpanı geldiğinde yüksek türevlerin çarpım kuralı açılımı çok uzar |
-| **D-Operatörü Kısayolları (§4.3.2)** | Sabit katsayı + üstel, polinom, sinüzoidal ve bunların çarpımları | Saf üstel (Teorem 1 & 4), saf sinüzoidal (Teorem 3) ve \(e^{ax}P_k(x)\) çarpımları (Teorem 2) | Paydada kalan \((D-a)\) çarpanlarını rasyonelleştirirken işaret hatası yapmak |
-| **Parametrelerin Değişimi (§4.3.3)** | **Her zaman!** (Değişken katsayılar ve Tablo 4.1 dışı tüm \(F(x)\) fonksiyonları dahil) | \(F(x) = \tan x, \sec x, \ln x, e^{2x}/(e^x+1)^2\) gibi sonlu türev ailesi olmayan zorlamalar | \(n\ge 3\) mertebede Wronski determinantları ve kısmi integraller yüksek işlem yükü getirir |
+| **Belirsiz Katsayılar (4.3.1)** | Sabit katsayı + \(F(x)=e^{\alpha x}P_k(x)\{\cos\beta x,\sin\beta x\}\) | Düşük dereceli polinomlar (\(k\le 1\)) ve rezonanssız basit toplamlar | \(x^p\) rezonans çarpanı geldiğinde yüksek türevlerin çarpım kuralı açılımı çok uzar |
+| **D-Operatörü Kısayolları (4.3.2)** | Sabit katsayı + üstel, polinom, sinüzoidal ve bunların çarpımları | Saf üstel (Teorem 1 & 4), saf sinüzoidal (Teorem 3) ve \(e^{ax}P_k(x)\) çarpımları (Teorem 2) | Paydada kalan \((D-a)\) çarpanlarını rasyonelleştirirken işaret hatası yapmak |
+| **Parametrelerin Değişimi (4.3.3)** | **Her zaman!** (Değişken katsayılar ve Tablo 4.1 dışı tüm \(F(x)\) fonksiyonları dahil) | \(F(x) = \tan x, \sec x, \ln x, e^{2x}/(e^x+1)^2\) gibi sonlu türev ailesi olmayan zorlamalar | \(n\ge 3\) mertebede Wronski determinantları ve kısmi integraller yüksek işlem yükü getirir |
 
 ### Belirsiz katsayılar ve \(x^p\) rezonans kuralı (Tablo 4.1)
 
@@ -66,7 +66,7 @@ Eğer \(F(x) = e^{\alpha x}[P_k(x)\cos\beta x + Q_k(x)\sin\beta x]\) biçimindey
 
 $$ y_P(x) = x^p e^{\alpha x}\bigl[(A_k x^k + \cdots + A_0)\cos\beta x + (B_k x^k + \cdots + B_0)\sin\beta x\bigr] $$
 
-## 3. Beş araçlı D-operatörü oyun kitabı (§4.3.2)
+## 3. Beş araçlı D-operatörü oyun kitabı
 
 Ters operatör \(y_P = \frac{1}{\varphi(D)}F(x)\) gösterimi, doğrusal denklemleri cebirsel kesirler gibi çözmemizi sağlar. Beş temel kural şunlardır:
 
@@ -89,7 +89,7 @@ Paydada kalan \(a + bD\) ifadesi \((a - bD)\) eşleniğiyle çarpılarak \(a^2 -
 
 $$ \frac{1}{\varphi(D)}e^{ax} = \frac{x^p e^{ax}}{\varphi^{(p)}(a)}, \qquad \varphi(a)=\cdots=\varphi^{(p-1)}(a)=0,\ \varphi^{(p)}(a)\neq 0 $$
 
-## 4. Parametrelerin değişimi (§4.3.3) özet şablonu
+## 4. Parametrelerin değişimi özet şablonu
 
 Sağ taraf \(F(x)\) Tablo 4.1 dışında olduğunda (örneğin \(\frac{e^{2x}}{(e^x+1)^2}\), \(\sec x\), \(\ln x\)) veya katsayılar değişken olduğunda, bilinen homojen taban \(y_C(x) = C_1 y_1(x) + \cdots + C_n y_n(x)\) içindeki sabitler \(c_i(x)\) fonksiyonlarına dönüştürülür: \(y_P(x) = c_1(x)y_1(x) + \cdots + c_n(x)y_n(x)\).
 
@@ -99,7 +99,7 @@ $$ c_1'(x)y_1(x) + c_2'(x)y_2(x) = 0,\qquad c_1'(x)y_1'(x) + c_2'(x)y_2'(x) = \f
 
 > **Kritik uyarı:** Denklemin baş katsayısı \(a_2(x) \neq 1\) ise sağ taraftaki \(F(x)\) terimini \(a_2(x)\) baş katsayısına bölmeyi asla unutma!
 
-## 5. Cauchy–Euler (eş-boyutlu) doğrusal denklemler (§4.4)
+## 5. Cauchy–Euler (eş-boyutlu) doğrusal denklemler
 
 Değişken katsayılı doğrusal diferansiyel denklemler genel olarak kapalı formda çözülemez. Ancak mühendislikte (küresel/silindirik simetrili elastisite, ısı iletimi ve potansiyel teorisinde) çok sık karşılaşılan **Cauchy–Euler denklemi** (veya **eş-boyutlu denklem**), tek bir değişken dönüşümüyle sabit katsayılı denkleme indirgenebilir:
 
@@ -177,7 +177,7 @@ $$ y(x) = \bigl[C_0 + C_1\ln x + C_2(\ln x)^2\bigr]x + \frac{1}{16}x^5 $$
 
 Aşağıdaki atölyede Bölüm 4’ün 10 temel yöntemini temsil eden 10 teşhis kartı yer alır:
 - **Teşhis Meydan Okuması sekmesi:** Her karttaki denklemin mertebesini, katsayı yapısını ve sağ tarafını inceleyip 10 yöntem arasından **en hızlı ve doğru** olanı seç. Simülatör ilk hamleni, indirgenmiş biçimi ve sınav tuzağını anında gösterir.
-- **Karar Matrisi sekmesi:** Yöntemleri *Homojen Kökler (§4.2)*, *D-Operatörü Kısayolları (§4.3.2)* ve *Genel / Cauchy–Euler (§4.3.1, §4.3.3, §4.4)* kategorilerine göre filtreleyerek kanonik formüllerini karşılaştır.
+- **Karar Matrisi sekmesi:** Yöntemleri *Homojen Kökler (4.2)*, *D-Operatörü Kısayolları (4.3.2)* ve *Genel / Cauchy–Euler (4.3.1, 4.3.3, 4.4)* kategorilerine göre filtreleyerek kanonik formüllerini karşılaştır.
 
 ## Sınav kontrol listesi
 

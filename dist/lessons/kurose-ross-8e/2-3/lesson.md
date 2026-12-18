@@ -1,12 +1,12 @@
-# §2.3 İnternet’te Elektronik Posta (SMTP, RFC 5322, IMAP ve Webmail)
+# 2.3 İnternet’te Elektronik Posta (SMTP, RFC 5322, IMAP ve Webmail)
 
-> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **§2.3 Electronic Mail in the Internet** (§2.3.1–§2.3.3), **basılı s. 116–122 (PDF s. 127–133)**; **Şekil 2.14–2.16**; **Tekrar Soruları R15–R17 (s. 166–167)** ve **Problemler P15–P17 (s. 171–172)**.
+> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **2.3 Electronic Mail in the Internet** (2.3.1–2.3.3), **basılı s. 116–122 (PDF s. 127–133)**; **Şekil 2.14–2.16**; **Tekrar Soruları R15–R17 (s. 166–167)** ve **Problemler P15–P17 (s. 171–172)**.
 
 Arkadaşınızla telefonla konuşurken ikinizin de aynı anda hatta olması gerekir; ama e-posta **asenkron** bir ortamdır — siz gece yarısı yazıp gönderirsiniz, alıcı ertesi gün kahvesini içerken okur. **Peki alıcının bilgisayarı o gece kapalıysa e-posta nerede bekler? Ve gönderici posta sunucusu ile alıcı posta kutusu neden aynı protokolü kullanamaz?**
 
 ---
 
-## 1. İnternet E-posta Sisteminin Üç Temel Bileşeni (§2.3, Şekil 2.14)
+## 1. İnternet E-posta Sisteminin Üç Temel Bileşeni
 
 E-posta altyapısı üç ana parçadan oluşur:
 1. **Kullanıcı Aracıları (User Agents):** İletileri yazma, okuma, yanıtlama ve yönlendirme arayüzleri (Microsoft Outlook, Apple Mail, tarayıcı tabanlı Gmail, mobil Gmail uygulaması).
@@ -42,12 +42,12 @@ E-posta altyapısı üç ana parçadan oluşur:
       <text x="524" y="134" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">SMTP</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.14 Uyarlaması (basılı s. 117, PDF s. 128):</strong> İnternet e-posta sisteminin üç bileşeni: kullanıcı aracıları, posta sunucuları (kuyruk + posta kutuları) ve sunucular arası SMTP.</figcaption>
+  <figcaption><strong>Şekil 2.14:</strong> İnternet e-posta sisteminin üç bileşeni: kullanıcı aracıları, posta sunucuları (kuyruk + posta kutuları) ve sunucular arası SMTP.</figcaption>
 </figure>
 
 ---
 
-## 2. SMTP (RFC 5321): 7-bit ASCII, Doğrudan TCP ve El Sıkışma (§2.3.1, Şekil 2.15)
+## 2. SMTP (RFC 5321): 7-bit ASCII, Doğrudan TCP ve El Sıkışma
 
 HTTP’den daha eski olan **SMTP (1982)**, günümüzde hâlâ iki dikkat çekici miras kuralına sahiptir:
 - **Ara Sunucu Yok (Direct TCP):** Alice Hong Kong’da, Bob St. Louis’de olsa bile Alice’in posta sunucusu ara bir posta sunucusuna uğramadan doğrudan Bob’un posta sunucusuna **TCP Port 25** bağlantısı açar. Bob’un sunucusu kapalıysa ileti ara sunucuda değil, Alice’in kendi posta sunucusundaki kuyrukta bekler.
@@ -91,10 +91,10 @@ Burada \(k\) aynı kalıcı TCP bağlantısı üzerinden art arda gönderilen il
       <text x="360" y="174" text-anchor="middle" font-size="9.5" fill="#181a14">Alice UA (1) → Alice Sunucu (2) → Doğrudan TCP ile Bob Sunucu (3–5) → Bob UA (6)</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.15 Uyarlaması (basılı s. 119, PDF s. 130):</strong> Alice’ten Bob’a e-posta teslimi. Ara sunucu kullanılmaz; Alice’in sunucusu doğrudan Bob’un sunucusuna TCP açar.</figcaption>
+  <figcaption><strong>Şekil 2.15:</strong> Alice’ten Bob’a e-posta teslimi. Ara sunucu kullanılmaz; Alice’in sunucusu doğrudan Bob’un sunucusuna TCP açar.</figcaption>
 </figure>
 
-### SMTP Komut Diyaloğu ve HTTP ile Farkı (§2.3.1, Problem P16)
+### SMTP Komut Diyaloğu ve HTTP ile Farkı (2.3.1, Problem P16)
 
 Telnet ile `telnet hamburger.edu 25` bağlanıldığında sunucu `220` ile açar; istemci sırasıyla **`HELO`**, **`MAIL FROM:`**, **`RCPT TO:`**, **`DATA`** (sunucu `354` döndürür) komutlarını gönderir ve ileti gövdesini tek başına nokta içeren **`CRLF.CRLF`** satırıyla sonlandırır (`QUIT` → `221`).
 
@@ -102,7 +102,7 @@ Telnet ile `telnet hamburger.edu 25` bağlanıldığında sunucu `220` ile açar
 
 ---
 
-## 3. RFC 5322 Posta Biçimi vs SMTP Komutları (§2.3.2, Problem P15 & P17)
+## 3. RFC 5322 Posta Biçimi vs SMTP Komutları
 
 Sınavların klasik tuzağı **SMTP el sıkışma komutları** ile **RFC 5322 mesaj başlıklarını** karıştırmaktır:
 - **`MAIL FROM:` ve `RCPT TO:` (RFC 5321):** Posta zarfının dışındaki adreslerdir; SMTP sunucuları yönlendirme için bunları kullanır.
@@ -127,12 +127,12 @@ Sınavların klasik tuzağı **SMTP el sıkışma komutları** ile **RFC 5322 me
       <text x="536" y="135" text-anchor="middle" font-size="9.5" fill="#181a14">&lt;boş satır CRLF&gt; + 7-bit ASCII Gövde</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil: SMTP Zarfı (RFC 5321) vs Mesaj Başlıkları (RFC 5322, basılı s. 121):</strong> İsimler benzese de <code>MAIL FROM:</code> el sıkışma komutu, <code>From:</code> ise mesajın içindeki başlık satırıdır (Problem P15).</figcaption>
+  <figcaption><strong>Şekil: SMTP Zarfı (RFC 5321) vs Mesaj Başlıkları (RFC 5322):</strong> İsimler benzese de <code>MAIL FROM:</code> el sıkışma komutu, <code>From:</code> ise mesajın içindeki başlık satırıdır (Problem P15).</figcaption>
 </figure>
 
 ---
 
-## 4. Posta Erişim Protokolleri: Push vs Pull — IMAP ve HTTP (§2.3.3, Şekil 2.16)
+## 4. Posta Erişim Protokolleri: Push vs Pull — IMAP ve HTTP
 
 Bob’un posta sunucusu sürekli açık olmalıdır ki gece gelen postaları yakalasın; Bob ise telefonunu veya bilgisayarını istediği zaman açar. **Peki Bob’un kullanıcı aracısı neden kutusundaki e-postaları SMTP ile çekemez?**
 - Çünkü **SMTP bir itme (push) protokolüdür**; mesaj almak ise bir **çekme (pull)** işlemidir!
@@ -171,12 +171,12 @@ Bob’un posta sunucusu sürekli açık olmalıdır ki gece gelen postaları yak
       <text x="545" y="112" text-anchor="middle" font-size="8.5" fill="#181a14">(Pull)</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.16 Uyarlaması (basılı s. 122, PDF s. 133):</strong> E-posta protokolleri ve iletişim uçları. İki aşamalı aktarım (Alice UA → Alice Sunucusu → Bob Sunucusu), Bob’un sunucusu kapalıyken yeniden deneme olanağı sağlar; son adımda ise Bob çekme (pull) protokolü olarak HTTP veya IMAP kullanır.</figcaption>
+  <figcaption><strong>Şekil 2.16:</strong> E-posta protokolleri ve iletişim uçları. İki aşamalı aktarım (Alice UA → Alice Sunucusu → Bob Sunucusu), Bob’un sunucusu kapalıyken yeniden deneme olanağı sağlar; son adımda ise Bob çekme (pull) protokolü olarak HTTP veya IMAP kullanır.</figcaption>
 </figure>
 
 ---
 
-> **SINAV ÖZETİ — §2.3’te 4 Altın Kural:**
+> **SINAV ÖZETİ — 2.3’te 4 Altın Kural:**
 > 1. **SMTP = Push (Port 25), HTTP/IMAP = Pull:** Alıcının e-posta okuması için SMTP kullanılamaz.
 > 2. **Doğrudan TCP Bağlantısı:** Gönderici sunucu ara posta sunucularına değil, doğrudan alıcı posta sunucusuna TCP açar.
 > 3. **7-bit ASCII Kısıtı:** SMTP gövdesi yalnızca 7-bit ASCII taşır; ikili ekler Base64 (~%33,3 büyüme) ile kodlanır ve ileti `CRLF.CRLF` ile biter.

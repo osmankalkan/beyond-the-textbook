@@ -23,24 +23,18 @@ export const diracLesson = {
   labFamily: 'dirac',
   highlights: text(
     [
-      'Sonlu darbe f_ε(t) ve ε → 0 sınırında Dirac deltası idealizasyonu',
-      'Toplam itki I ve birim alan integrali: ∫ δ(t − a) dt = 1',
-      'Süzme (sifting / örnekleme) özelliği: ∫ g(t) δ(t − a) dt = g(a)',
-      'Laplace dönüşümü: ℒ{δ(t − a)} = e^{-as} ve ℒ{δ(t)} = 1',
-      'Modüle darbe kuralı: ℒ{f(t) δ(t − a)} = e^{-as} f(a)',
-      'Tek taraflı Laplace tuzağı: t < 0 için ℒ{δ(t − a)} = 0',
-      'Heaviside ilişkisi: dH(t − a)/dt = δ(t − a)',
-      'Mühendislik uygulamaları: Noktasal kiriş yükleri ve çarpışma itkisi'
+      'Sonlu darbe ve delta',
+      'Eleme özelliği',
+      'Delta dönüşümü',
+      'Çoklu darbe analizi',
+      'Anlık itki tepkisi'
     ],
     [
-      'Finite pulse f_ε(t) and Dirac delta idealization as ε → 0',
-      'Total impulse I and unit area integral: ∫ δ(t − a) dt = 1',
-      'Sifting (sampling) property: ∫ g(t) δ(t − a) dt = g(a)',
-      'Laplace transform: ℒ{δ(t − a)} = e^{-as} and ℒ{δ(t)} = 1',
-      'Modulated impulse rule: ℒ{f(t) δ(t − a)} = e^{-as} f(a)',
-      'Unilateral transform trap: ℒ{δ(t − a)} = 0 for t < 0',
-      'Heaviside relationship: dH(t − a)/dt = δ(t − a)',
-      'Engineering applications: Beam point loads and collision dynamics'
+      'Dirac delta pulse',
+      'Sifting property',
+      'Delta transform',
+      'Multi-impulse analysis',
+      'Impulse response'
     ]
   ),
   notesPlaceholder: text(

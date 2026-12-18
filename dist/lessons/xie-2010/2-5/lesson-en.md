@@ -1,6 +1,6 @@
-# §2.5 · Equations solvable for the dependent or independent variable
+# 2.5 · Equations solvable for the dependent or independent variable
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.5, printed pp.61–67 / PDF pp.79–85. Examples 2.35–2.39. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.5, printed pp.61–67 / PDF pp.79–85. Examples 2.35–2.39. This is an original English study adaptation.
 
 ## What you will learn
 

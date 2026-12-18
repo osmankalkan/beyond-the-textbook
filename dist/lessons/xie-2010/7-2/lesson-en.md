@@ -1,4 +1,4 @@
-# §7.2 The Method of Operator: Characteristic Determinants, Constant Elimination, and Cramer’s Rule
+# 7.2 The Method of Operator: Characteristic Determinants, Constant Elimination, and Cramer’s Rule
 
 One of the most effective and mathematically elegant approaches for solving systems of linear ordinary differential equations is the **differential operator** \(D \equiv d/dt\) method. In this framework, constant-coefficient derivatives are written as polynomials in \(D\), converting the differential system into a compact operator matrix. Evaluating the determinant of this matrix decouples the system into an identical scalar characteristic equation for each unknown. However, this algebraic convenience carries a fundamental constraint: differential operators do not commute with functions; in non-homogeneous systems, operators must always act from the left.
 

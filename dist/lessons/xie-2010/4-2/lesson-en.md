@@ -1,6 +1,6 @@
-# §4.2 · Complementary solutions and characteristic equation
+# 4.2 · Complementary solutions and characteristic equation
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §4.2, printed pp.143–152 / PDF pp.161–170. Examples 4.2–4.11. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 4.2, printed pp.143–152 / PDF pp.161–170. Examples 4.2–4.11. This is an original English study adaptation.
 
 ## What you will learn
 

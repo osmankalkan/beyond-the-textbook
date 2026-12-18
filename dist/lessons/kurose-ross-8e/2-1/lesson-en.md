@@ -1,6 +1,6 @@
-# §2.1 Principles of network applications
+# 2.1 Principles of network applications
 
-> Kurose & Ross, 8. ed., §2.1, pp. 82–95 (PDF 93–106).
+> Kurose & Ross, 8. ed., 2.1, pp. 82–95 (PDF 93–106).
 
 A file-sharing system and a live audio application use the same network. The file must arrive intact. A late audio chunk may be useless at playback time. **Which transport service does each application need?**
 
@@ -38,7 +38,7 @@ It defines message types, syntax, field meanings, and rules for sending and repl
 
 ## What changes with the architecture?
 
-As a preview of §2.5, let \(F\) be the file size in Mbit, \(N\) the recipient count, \(u_s\) source upload, \(u\) upload per peer, and \(d\) the slowest download. Rates are in Mbit/s. In client–server, the source uploads every copy. In either design the slowest receiver needs at least \(F/d\) seconds.
+As a preview of 2.5, let \(F\) be the file size in Mbit, \(N\) the recipient count, \(u_s\) source upload, \(u\) upload per peer, and \(d\) the slowest download. Rates are in Mbit/s. In client–server, the source uploads every copy. In either design the slowest receiver needs at least \(F/d\) seconds.
 
 $$ T_c \ge \max(NF/u_s, F/d) $$
 

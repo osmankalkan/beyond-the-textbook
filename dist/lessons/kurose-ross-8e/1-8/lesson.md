@@ -1,14 +1,14 @@
-# §1.8 Ünite özeti: Bağlantıyı uçtan uca oku
+# 1.8 Ünite özeti: Bağlantıyı uçtan uca oku
 
-> Kurose ve Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, §1.8, basılı s. 64–65 (PDF 75–76). Bu kapanış çalışması §1.1–§1.7 konularını bir örnekte birleştirir.
+> Kurose ve Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, 1.8, basılı s. 64–65 (PDF 75–76). Bu kapanış çalışması 1.1–1.7 konularını bir örnekte birleştirir.
 
 Kampüsteki bir istemci uzak bir sunucuya üç kısa mesaj gönderiyor. **Yönetici neyi iyileştirmeli: erişim hattını mı, omurgayı mı, sunucunun konumunu mu?** Yanıt, ilk mesajın varışını mı, son mesajı mı, yoksa sürekli aktarım hızını mı iyileştirmek istediğine bağlı.
 
 <figure class="lesson-figure">
-  <svg viewBox="0 0 420 126" role="img" aria-label="Kampüs örneğinde iki seri bağlantı. Özgün şema, §1.8." font-family="system-ui, sans-serif" font-size="13">
+  <svg viewBox="0 0 420 126" role="img" aria-label="Kampüs örneğinde iki seri bağlantı. Özgün şema, 1.8." font-family="system-ui, sans-serif" font-size="13">
     <path d="M72 67 L349 67" stroke="#526b60" stroke-width="2" fill="none"/><rect x="15" y="50" width="90" height="34" rx="6" fill="#315d50"/><text x="60.0" y="72" text-anchor="middle" fill="#fff">İstemci</text><rect x="159" y="50" width="102" height="34" rx="6" fill="#315d50"/><text x="210.0" y="72" text-anchor="middle" fill="#fff">Yönlendirici</text><rect x="315" y="50" width="90" height="34" rx="6" fill="#855239"/><text x="360.0" y="72" text-anchor="middle" fill="#fff">Sunucu</text><text x="132" y="36" text-anchor="middle" fill="#34584b">10 Mbit/s</text><text x="288" y="36" text-anchor="middle" fill="#34584b">2 Mbit/s</text><text x="132" y="106" text-anchor="middle" fill="#34584b">2 km</text><text x="288" y="106" text-anchor="middle" fill="#34584b">400 km</text>
   </svg>
-  <figcaption>Kampüs örneğinde iki seri bağlantı. Özgün şema, §1.8.</figcaption>
+  <figcaption>Kampüs örneğinde iki seri bağlantı. Özgün şema, 1.8.</figcaption>
 </figure>
 
 ## Önce yol ve veri birimi

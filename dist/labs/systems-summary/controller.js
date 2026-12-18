@@ -26,7 +26,7 @@ export function mount(root, initial = {}) {
       <section class="sep-lab sum-workbench systems-summary-workbench">
         <header class="cx-header">
           <p class="eyebrow">${esc(tr('BÖLÜM 7 ÖZET VE KARAR MOTORU', 'CHAPTER 7 SUMMARY & DECISION ENGINE'))}</p>
-          <h2>${esc(tr('§7.5 Doğrusal Sistemler Karar Matrisi ve Teşhis Laboratuvarı', '§7.5 Linear Systems Decision Matrix & Diagnostic Workbench'))}</h2>
+          <h2>${esc(tr('7.5 Doğrusal Sistemler Karar Matrisi ve Teşhis Laboratuvarı', '7.5 Linear Systems Decision Matrix & Diagnostic Workbench'))}</h2>
           <p>${esc(tr(
             'Operatör, Laplace dönüşümü ve matris yöntemlerini 10 temsilci sınav kartı üzerinde karşılaştırın; 60 saniyede en kısa çözüm yolunu belirleyin.',
             'Compare Operator, Laplace transform, and Matrix methods across 10 representative exam cards; fix the optimal reduction path in 60 seconds.'
@@ -156,9 +156,9 @@ export function mount(root, initial = {}) {
             <thead>
               <tr>
                 <th>${esc(tr('Kriter / Boyut', 'Criterion / Dimension'))}</th>
-                <th>${esc(tr('§7.2 Operatör Yöntemi', '§7.2 Operator Method'))}</th>
-                <th>${esc(tr('§7.3 Laplace Dönüşümü', '§7.3 Laplace Transform'))}</th>
-                <th>${esc(tr('§7.4 Matris Yöntemi', '§7.4 Matrix Method'))}</th>
+                <th>${esc(tr('7.2 Operatör Yöntemi', '7.2 Operator Method'))}</th>
+                <th>${esc(tr('7.3 Laplace Dönüşümü', '7.3 Laplace Transform'))}</th>
+                <th>${esc(tr('7.4 Matris Yöntemi', '7.4 Matrix Method'))}</th>
               </tr>
             </thead>
             <tbody>

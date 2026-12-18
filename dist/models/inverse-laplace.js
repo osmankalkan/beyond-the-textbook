@@ -1,5 +1,5 @@
 /**
- * Inverse Laplace Transform mathematical model (§6.4)
+ * Inverse Laplace Transform mathematical model (6.4)
  * Pure functions: partial fractions, convolution integrals, shifting theorems, and exact inversions.
  */
 

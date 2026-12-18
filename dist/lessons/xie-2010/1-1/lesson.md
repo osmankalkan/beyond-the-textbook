@@ -1,6 +1,6 @@
-# §1.1 · Motive edici örnekler
+# 1.1 · Motive edici örnekler
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §1.1, basılı s.1–6 / PDF s.19–24. Bu metin, altı örneğin fiziksel mantığını açıklayan özgün Türkçe çalışma uyarlamasıdır; birebir çeviri değildir. Altıncı örneğin koşulları basılı s.6'da, §1.2 başlamadan önce yer alır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 1.1, basılı s.1–6 / PDF s.19–24. Bu metin, altı örneğin fiziksel mantığını açıklayan özgün Türkçe çalışma uyarlamasıdır; birebir çeviri değildir. Altıncı örneğin koşulları basılı s.6'da, 1.2 başlamadan önce yer alır.
 
 ## Bu konuyu bitirince
 
@@ -132,7 +132,7 @@ Hareketi belirlemek için yalnızca başlangıç bilgisi yetmez; köprünün uç
 
 Her örnek için bilinmeyeni, bağımsız değişkeni, fiziksel dengeyi ve bir varsayımı kendi cümlenle yaz. Laboratuvardaki iki grafikte bir parametreyi değiştirmeden önce sonuç tahmini yap. Ardından altı kavrama sorusunu çöz.
 
-Bu sürüm yalnızca §1.1'i ekler. §1.2 “Genel Kavramlar ve Tanımlar”, bu konu incelendikten sonra ele alınacaktır.
+Bu sürüm yalnızca 1.1'i ekler. 1.2 “Genel Kavramlar ve Tanımlar”, bu konu incelendikten sonra ele alınacaktır.
 
 
 ---

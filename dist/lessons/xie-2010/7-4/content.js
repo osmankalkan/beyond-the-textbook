@@ -23,28 +23,18 @@ export const matrixSystemsLesson = {
   downloadName: text('7-4-matris-yontemi.md', '7-4-the-matrix-method.md'),
   highlights: text(
     [
-      'Birinci mertebe diferansiyel sistemlerin standart ẋ = A x + f(t) durum-uzayı matris formuna aktarılması',
-      'Karakteristik denklen det(A − λ I) = 0 ve özvektör (A − λ I) v = 0 cebirsel temel yapısı',
-      'Farklı gerçel köklerde faz düzlemindeki değişmez doğrusal özvektör ışınları ve eyer noktası kararsızlığı (Örnek 7.14)',
-      'Karmaşık eşlenik özdeğerlerde Euler bağıntısı ile sinüs-kosinüs ayrışması ve sarmal odak (spiral sink) dinamikleri (Örnek 7.15)',
-      'Kusurlu matrislerde (geometrik katlılık < cebirsel katlılık) (A − λ I) v₂ = v₁ genelleştirilmiş özvektör zinciri (Örnek 7.18)',
-      'Temel matris X(t) = [x₁(t), x₂(t)] tanımı ve sağladığı matris diferansiyel denklemi Ẋ(t) = A X(t)',
-      'Temel matris evirtimi ve parametrelerin değişimi formülü x_P(t) = X(t) ∫ X⁻¹(t) f(t) dt',
-      'Belirsiz katsayıların çözemediği sec t zorlamasının varyasyon yöntemiyle entegrasyonu ve ln|cos t| çözümleri (Örnek 7.19)',
-      'Çok serbestlik dereceli yapılarda (M ẍ + K x = 0) modal dönüşüm x = Φ q ile denklemlerin bağımsız tekil osilatörlere ayrışması',
-      'Tüm analitik matris çözümlerinin diferansiyel denklem kalıntıları (E₁(t), E₂(t) ≡ 0) ve RK4 integratörüyle doğrulanması'
+      'Özdeğer ve özvektörler',
+      'Eyer noktası ve sarmal',
+      'Kusurlu matris zinciri',
+      'Temel matris ve varyasyon',
+      'Modal dönüşüm'
     ],
     [
-      'Transforming first-order differential systems into standard state-space matrix form ẋ = A x + f(t)',
-      'Algebraic foundations of the characteristic equation det(A − λ I) = 0 and eigenvector condition (A − λ I) v = 0',
-      'Distinct real eigenvalues yielding invariant straight-line eigenvector rays and saddle point instability (Example 7.14)',
-      'Complex conjugate eigenvalues resolving into sinusoidal damped spiral sinks via Euler’s identity (Example 7.15)',
-      'Defective matrices (geometric < algebraic multiplicity) resolved via generalized eigenvector chains (A − λ I) v₂ = v₁ (Example 7.18)',
-      'Definition of the fundamental matrix X(t) = [x₁(t), x₂(t)] and its governing matrix equation Ẋ(t) = A X(t)',
-      'Fundamental matrix inversion and variation of parameters formula x_P(t) = X(t) ∫ X⁻¹(t) f(t) dt',
-      'Integration of non-standard secant forcing unmanageable by undetermined coefficients into exact ln|cos t| solutions (Example 7.19)',
-      'Modal coordinate transformation x = Φ q decoupling multi-DOF structural systems (M ẍ + K x = 0) into independent 1-DOF oscillators',
-      'Machine-precision verification of matrix solutions via ODE residuals (E₁(t), E₂(t) ≡ 0) and RK4 numerical simulation'
+      'Eigenvalues & vectors',
+      'Saddle & spiral nodes',
+      'Defective Jordan chain',
+      'Fundamental matrix',
+      'Modal decoupling'
     ]
   ),
   notesPlaceholder: text(
@@ -52,15 +42,15 @@ export const matrixSystemsLesson = {
     'E.g., why do eigenvectors form invariant straight lines in the phase plane, and why must defective matrices incorporate generalized eigenvectors alongside t e^(λt)?'
   ),
   sourceSummary: text(
-    '§7.4 The Matrix Method for Systems of Linear Differential Equations, s.325–347 (PDF s.343–365, Örnek 7.14, 7.15, 7.18 ve 7.19) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
-    'In-depth instructional module based on §7.4 The Matrix Method for Systems of Linear Differential Equations, pp. 325–347 (PDF pp. 343–365, Examples 7.14, 7.15, 7.18, and 7.19), with two guided derivation paths and a 22-point exam clinic.'
+    '7.4 The Matrix Method for Systems of Linear Differential Equations, s.325–347 (PDF s.343–365, Örnek 7.14, 7.15, 7.18 ve 7.19) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
+    'In-depth instructional module based on 7.4 The Matrix Method for Systems of Linear Differential Equations, pp. 325–347 (PDF pp. 343–365, Examples 7.14, 7.15, 7.18, and 7.19), with two guided derivation paths and a 22-point exam clinic.'
   ),
   modelLimits: text(
     'Matris sistemleri laboratuvarı, ders kitabındaki Örnek 7.14 (farklı gerçel kökler ve eyer noktası), Örnek 7.15 (karmaşık eşlenik kökler ve sönümlü sarmal odak), Örnek 7.18 (kusurlu katlı kök ve genelleştirilmiş özvektör zinciri), Örnek 7.19 (sec t standart dışı zorlaması ve temel matris evirtimi) ve 2 serbestlik dereceli kesme çerçevesi modal ayrışma senaryolarını analitik ve sayısal olarak inceler. Faz düzleminde özvektör doğruları şeffaf ışınlar olarak çizdirilir; başlangıç noktasından türeyen yörünge anlık türev teğetiyle takip edilir. Bağımsız 4. mertebe Runge-Kutta (RK4) integratörü analitik yörüngeyle yan yana karşılaştırılır.',
     'The matrix systems workbench analytically and numerically evaluates textbook Examples 7.14 (distinct real roots & saddle point), 7.15 (complex conjugate roots & damped spiral sink), 7.18 (defective repeated roots & generalized eigenvector chain), 7.19 (non-standard secant forcing via fundamental matrix inversion), and 2-DOF shear building modal decoupling. Eigenvector directions are displayed as transparent rays in the phase portrait; state trajectories follow tangent velocity vectors. An independent Runge-Kutta 4th-order (RK4) numerical integrator runs concurrently to verify analytical precision.'
   ),
   presentation: {
-    clinicEyebrow: text('§7.4 · MATRİS YÖNTEMİ · USTA KLİNİK', '§7.4 · THE MATRIX METHOD · MASTER CLINIC'),
+    clinicEyebrow: text('7.4 · MATRİS YÖNTEMİ · USTA KLİNİK', '7.4 · THE MATRIX METHOD · MASTER CLINIC'),
     lab: text('Matris sistemleri, özdeğerler ve faz portresi laboratuvarı', 'Matrix systems, eigenvalues & phase portrait workbench'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Özdeğer spektrumunu, temel matris evirtimini ve faz portresini 60 saniyede kur', 'Formulate eigenvalue spectra, fundamental matrix inversion, and phase portraits in 60 seconds'),

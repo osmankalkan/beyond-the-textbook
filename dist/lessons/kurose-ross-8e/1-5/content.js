@@ -25,15 +25,15 @@ export const protocolLayersLesson = {
   ),
   notesPlaceholder: T('Örneğin: Yönlendiriciden geçerken hangi adresler değişir?', 'For example: Which addresses change at the router?'),
   sourceSummary: T(
-    'Kurose & Ross, Computer Networking: A Top-Down Approach (8. baskı, Pearson, 2021), §1.5.1–§1.5.2, s. 47–54 (PDF 58–65). Diyagramlar ve alıştırmalar bu ders için hazırlandı.',
-    'Kurose & Ross, Computer Networking: A Top-Down Approach (8th ed., Pearson, 2021), §1.5.1–§1.5.2, pp. 47–54 (PDF 58–65). Diagrams and exercises were authored for this lesson.'
+    'Kurose & Ross, Computer Networking: A Top-Down Approach (8. baskı, Pearson, 2021), 1.5.1–1.5.2, s. 47–54 (PDF 58–65). Diyagramlar ve alıştırmalar bu ders için hazırlandı.',
+    'Kurose & Ross, Computer Networking: A Top-Down Approach (8th ed., Pearson, 2021), 1.5.1–1.5.2, pp. 47–54 (PDF 58–65). Diagrams and exercises were authored for this lesson.'
   ),
   modelLimits: T(
     'Lab örnek başlık boyutlarıyla bir uygulama mesajını tek IP datagramında, etiketsiz iki Ethernet bağlantısından geçirir. Çıkış rotası ve Ethernet komşuları önceden bilinir.',
     'The lab uses fixed header sizes to carry one application message in a single IP datagram across two untagged Ethernet links. The route and Ethernet neighbors are known in advance.'
   ),
   presentation: {
-    clinicEyebrow: T('§1.5 · PROTOKOL KATMANLARI', '§1.5 · PROTOCOL LAYERS'),
+    clinicEyebrow: T('1.5 · PROTOKOL KATMANLARI', '1.5 · PROTOCOL LAYERS'),
     lab: T('Kapsülleme labı', 'Encapsulation lab'),
     practice: T('Çözümler ve sorular', 'Worked cases and questions'),
     practiceTitle: T('Katmanı seç, başlıkları izle, baytları doğrula.', 'Identify the layer, trace the headers, and check the bytes.'),

@@ -1,16 +1,16 @@
-/** Pure diagnostic catalog and evaluation model for §2.7 method selection synthesis. */
+/** Pure diagnostic catalog and evaluation model for 2.7 method selection synthesis. */
 
 export const METHODS = [
-  { id: 'separable', name: { tr: 'Değişkenleri Ayırma', en: 'Separation of Variables' }, section: '2.1', badge: '§2.1', formula: "y' = f(x)g(y)" },
-  { id: 'homogeneous', name: { tr: 'Homojen Denklem', en: 'Homogeneous Equation' }, section: '2.2', badge: '§2.2', formula: "y' = f(y/x)" },
-  { id: 'linear', name: { tr: 'Birinci Mertebe Doğrusal', en: 'First-Order Linear' }, section: '2.4', badge: '§2.4', formula: "y' + P(x)y = Q(x)" },
-  { id: 'bernoulli', name: { tr: 'Bernoulli Denklemi', en: 'Bernoulli Equation' }, section: '2.4', badge: '§2.4', formula: "y' + P(x)y = Q(x)yⁿ" },
-  { id: 'exact', name: { tr: 'Tam Diferansiyel', en: 'Exact Equation' }, section: '2.3', badge: '§2.3', formula: 'M dx + N dy = 0, M_y = N_x' },
-  { id: 'integrating-factor', name: { tr: 'İntegral Çarpanı', en: 'Integrating Factor' }, section: '2.3', badge: '§2.3', formula: 'μ(x) veya μ(y)' },
-  { id: 'solvable-x', name: { tr: 'x veya y İçin Çözülebilen', en: 'Solvable for x or y' }, section: '2.5', badge: '§2.5', formula: 'x = g(y, p) veya y = f(x, p)' },
-  { id: 'clairaut', name: { tr: 'Clairaut Denklemi', en: 'Clairaut Equation' }, section: '2.5', badge: '§2.5', formula: 'y = xp + f(p)' },
-  { id: 'immediate', name: { tr: 'Hemen İntegrallenebilen', en: 'Directly Integrable' }, section: '2.6', badge: '§2.6', formula: 'y^{(n)} = f(x)' },
-  { id: 'missing-x', name: { tr: 'Mertebe İndirgeme (x/y yok)', en: 'Order Reduction (missing x/y)' }, section: '2.6', badge: '§2.6', formula: "y'' = u du/dy veya u = y^{(k)}" }
+  { id: 'separable', name: { tr: 'Değişkenleri Ayırma', en: 'Separation of Variables' }, section: '2.1', badge: '2.1', formula: "y' = f(x)g(y)" },
+  { id: 'homogeneous', name: { tr: 'Homojen Denklem', en: 'Homogeneous Equation' }, section: '2.2', badge: '2.2', formula: "y' = f(y/x)" },
+  { id: 'linear', name: { tr: 'Birinci Mertebe Doğrusal', en: 'First-Order Linear' }, section: '2.4', badge: '2.4', formula: "y' + P(x)y = Q(x)" },
+  { id: 'bernoulli', name: { tr: 'Bernoulli Denklemi', en: 'Bernoulli Equation' }, section: '2.4', badge: '2.4', formula: "y' + P(x)y = Q(x)yⁿ" },
+  { id: 'exact', name: { tr: 'Tam Diferansiyel', en: 'Exact Equation' }, section: '2.3', badge: '2.3', formula: 'M dx + N dy = 0, M_y = N_x' },
+  { id: 'integrating-factor', name: { tr: 'İntegral Çarpanı', en: 'Integrating Factor' }, section: '2.3', badge: '2.3', formula: 'μ(x) veya μ(y)' },
+  { id: 'solvable-x', name: { tr: 'x veya y İçin Çözülebilen', en: 'Solvable for x or y' }, section: '2.5', badge: '2.5', formula: 'x = g(y, p) veya y = f(x, p)' },
+  { id: 'clairaut', name: { tr: 'Clairaut Denklemi', en: 'Clairaut Equation' }, section: '2.5', badge: '2.5', formula: 'y = xp + f(p)' },
+  { id: 'immediate', name: { tr: 'Hemen İntegrallenebilen', en: 'Directly Integrable' }, section: '2.6', badge: '2.6', formula: 'y^{(n)} = f(x)' },
+  { id: 'missing-x', name: { tr: 'Mertebe İndirgeme (x/y yok)', en: 'Order Reduction (missing x/y)' }, section: '2.6', badge: '2.6', formula: "y'' = u du/dy veya u = y^{(k)}" }
 ];
 
 export const CHALLENGE_CARDS = [

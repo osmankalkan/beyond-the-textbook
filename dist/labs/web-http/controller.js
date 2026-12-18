@@ -269,7 +269,7 @@ export function mount(root, initialCtx) {
         ['non-persistent-parallel', isEn ? 'Non-Persistent Parallel (TCP × M)' : 'Kalıcısız Paralel (TCP × M)'],
         ['persistent-sequential', isEn ? 'HTTP/1.1 Persistent Sequential' : 'HTTP/1.1 Kalıcı Sıralı'],
         ['persistent-pipelined', isEn ? 'HTTP/1.1 Persistent Pipelined (Default)' : 'HTTP/1.1 Kalıcı Boru Hattı (Varsayılan)'],
-        ['http2-multiplexed', isEn ? 'HTTP/2 Frame Interleaving (§2.2.6)' : 'HTTP/2 Çerçeve Serpiştirme (§2.2.6)']
+        ['http2-multiplexed', isEn ? 'HTTP/2 Frame Interleaving (2.2.6)' : 'HTTP/2 Çerçeve Serpiştirme (2.2.6)']
       ];
 
       bodyHtml = `

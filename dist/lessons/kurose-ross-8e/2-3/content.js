@@ -30,18 +30,18 @@ export const electronicMailLesson = {
   downloadName: T('2-3-elektronik-posta.md', '2-3-electronic-mail.md'),
   highlights: T(
     [
-      'Kullanıcı aracıları, giden kuyruklar ve posta kutuları (Şekil 2.14)',
-      'Ara sunucusuz doğrudan TCP Port 25 SMTP el sıkışması (Şekil 2.15)',
-      '7-bit ASCII kısıtı, Base64 (~%33,3 büyüme) ve CRLF.CRLF vs Content-Length (P16)',
-      'SMTP zarf komutları (MAIL FROM:) vs RFC 5322 başlıkları (From:) & P17 izleme',
-      'Push (SMTP) vs Pull (IMAP RFC 3501 / HTTP Webmail) erişim protokolleri (Şekil 2.16)'
+      'Posta sunucuları ve kuyruklar',
+      'Doğrudan TCP Port 25 SMTP',
+      '7-bit ASCII ve Base64 kodlama',
+      'Zarf komutları vs mesaj başlığı',
+      'Push (SMTP) vs Pull (IMAP / Web)'
     ],
     [
-      'User agents, outgoing message queues, and mailboxes (Fig. 2.14)',
-      'Direct TCP Port 25 SMTP relay without intermediate servers (Fig. 2.15)',
-      '7-bit ASCII restriction, Base64 (~33.3% growth), and CRLF.CRLF vs. Content-Length (P16)',
-      'SMTP envelope commands (MAIL FROM:) vs. RFC 5322 headers (From:) & P17 trace',
-      'Push (SMTP) vs. Pull (IMAP RFC 3501 / HTTP Webmail) access protocols (Fig. 2.16)'
+      'Mail servers and queues',
+      'Direct TCP Port 25 SMTP',
+      '7-bit ASCII and Base64 encoding',
+      'Envelope commands vs. headers',
+      'Push (SMTP) vs. Pull (IMAP / Web)'
     ]
   ),
   studySupport: {

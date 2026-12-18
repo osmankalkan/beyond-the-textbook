@@ -38,7 +38,7 @@ export function rk4Step(f,t,y,h) {
   return y+h*(a+2*b+2*c+d)/6;
 }
 
-// §1.1: SI units; linear drag R = beta*v, flat ground and still air.
+// 1.1: SI units; linear drag R = beta*v, flat ground and still air.
 export function projectileState(t, {speed, angle, mass, drag, gravity = 9.81}) {
   if (![t,speed,angle,mass,drag,gravity].every(Number.isFinite) || t < 0 || speed < 0 || angle < 0 || angle > 90 || mass <= 0 || drag < 0 || gravity <= 0) throw new RangeError('Invalid projectile parameters');
   const radians=angle*Math.PI/180, vx0=speed*Math.cos(radians), vy0=speed*Math.sin(radians), rate=drag/mass;
@@ -72,5 +72,5 @@ export function mixingTankState(t,{volume,initial,inflow,outflow,inlet}) {
   return {volume:currentVolume,concentration,pollutant:currentVolume*concentration,rate:inflow===0?0:inflow*(inlet-concentration)/currentVolume};
 }
 
-// §1.2 domain functions are isolated; preserve a stable public model facade.
+// 1.2 domain functions are isolated; preserve a stable public model facade.
 export {lineFamily,lineInitialConstant,fallingBody,fallingBoundaryVelocity,regularInitialSolution,regularExistenceBound,singularInitialCase,singularBranch,delayedBranch,odeCandidate,heatCandidate} from './models/concepts.js';

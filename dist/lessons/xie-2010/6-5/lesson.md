@@ -1,4 +1,4 @@
-# §6.5 Diferansiyel Denklemlerin Laplace Dönüşümü ile Çözümü
+# 6.5 Diferansiyel Denklemlerin Laplace Dönüşümü ile Çözümü
 
 Laplace dönüşümünün mühendislik ve fizikteki en güçlü uygulama alanı, başlangıç değer problemlerini (IVP) doğrudan çözebilme kabiliyetidir. Klasik yöntemlerde önce homojen genel çözüm bulunur, ardından belirsiz katsayılar veya parametrelerin değişimi ile özel integral hesaplanır ve nihayet başlangıç koşulları yerleştirilerek bir doğrusal denklem sistemi çözülür. Laplace dönüşümü ise bu üç adımı tek bir cebirsel işlem havuzunda birleştirir.
 

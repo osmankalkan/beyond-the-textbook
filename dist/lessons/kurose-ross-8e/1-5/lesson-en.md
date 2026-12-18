@@ -1,6 +1,6 @@
-# §1.5 Protocol layers and their service models
+# 1.5 Protocol layers and their service models
 
-> James F. Kurose and Keith W. Ross, *Computer Networking: A Top-Down Approach*, 8th ed., §1.5.1–§1.5.2, printed pp. 47–54 (PDF pp. 58–65).
+> James F. Kurose and Keith W. Ross, *Computer Networking: A Top-Down Approach*, 8th ed., 1.5.1–1.5.2, printed pp. 47–54 (PDF pp. 58–65).
 
 A browser sends a web request through an Ethernet switch and a router. **Does the router treat the IP destination, Ethernet destination, and application data the same way?** Ask which information is relevant end to end and which is needed for a single link. The lab reduces the exchange to a sample application message.
 
@@ -9,10 +9,10 @@ A browser sends a web request through an Ethernet switch and a router. **Does th
 A **protocol** defines the format and order of messages exchanged by peers and how they respond. A **service** is what a lower layer provides to the component above it. An application asks TCP for a reliable, ordered byte stream. The TCP peers implement that service with sequence numbers, acknowledgments, and retransmissions. TCP itself uses IP’s datagram delivery service.
 
 <figure class="lesson-figure">
-  <svg viewBox="0 0 420 147" role="img" aria-label="Vertical lines are service interfaces. The dashed line is the protocol between peers. Original diagram, §1.5.1." font-family="system-ui, sans-serif" font-size="14">
+  <svg viewBox="0 0 420 147" role="img" aria-label="Vertical lines are service interfaces. The dashed line is the protocol between peers. Original diagram, 1.5.1." font-family="system-ui, sans-serif" font-size="14">
     <path d="M103 54 L103 95" fill="none" stroke="#527165" stroke-width="2"/><path d="M317 54 L317 95" fill="none" stroke="#527165" stroke-width="2"/><path d="M166 111 L254 111" fill="none" stroke="#527165" stroke-width="2" stroke-dasharray="4 4"/><rect x="40" y="22" width="126" height="32" rx="5" fill="#315d50"/><text x="103.0" y="43" fill="#fff" text-anchor="middle">Application A</text><rect x="40" y="95" width="126" height="32" rx="5" fill="#855239"/><text x="103.0" y="116" fill="#fff" text-anchor="middle">TCP A</text><rect x="254" y="22" width="126" height="32" rx="5" fill="#315d50"/><text x="317.0" y="43" fill="#fff" text-anchor="middle">Application B</text><rect x="254" y="95" width="126" height="32" rx="5" fill="#855239"/><text x="317.0" y="116" fill="#fff" text-anchor="middle">TCP B</text><text x="153" y="76" fill="#29483f" text-anchor="middle">Service</text><text x="210" y="98" fill="#29483f" text-anchor="middle">Protocol</text>
   </svg>
-  <figcaption>Vertical lines are service interfaces. The dashed line is the protocol between peers. Original diagram, §1.5.1.</figcaption>
+  <figcaption>Vertical lines are service interfaces. The dashed line is the protocol between peers. Original diagram, 1.5.1.</figcaption>
 </figure>
 
 This separation lets the application keep the same transport interface when a link changes from Ethernet to Wi‑Fi. Layering simplifies implementations, at the cost of headers and sometimes duplicated work. A wireless link may retry locally. TCP handles end-to-end delivery.

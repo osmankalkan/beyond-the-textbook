@@ -1,8 +1,8 @@
-# §1.4 Transmission Delay, Propagation Delay, and Store-and-Forward Packet Switching
+# 1.4 Transmission Delay, Propagation Delay, and Store-and-Forward Packet Switching
 
 When we send a message from a client to a server over the Internet, it feels as though the data arrives "instantaneously" and "all in one piece." In reality, an application-layer message is segmented into smaller chunks of data called **packets**, and each packet travels across a sequence of **communication links** and **packet switches** (routers and link-layer switches) between the source and destination.
 
-Synthesizing **§1.3.1 (Packet Switching, pp. 23–26)** and **§1.4 (Delay, Loss, and Throughput in Packet-Switched Networks, pp. 35–46)** of Kurose and Ross’s *Computer Networking: A Top-Down Approach* (8th Edition), this lesson answers five fundamental questions:
+Synthesizing **1.3.1 (Packet Switching, pp. 23–26)** and **1.4 (Delay, Loss, and Throughput in Packet-Switched Networks, pp. 35–46)** of Kurose and Ross’s *Computer Networking: A Top-Down Approach* (8th Edition), this lesson answers five fundamental questions:
 
 1. What is the physical difference between **transmission delay (\(d_{\mathrm{trans}} = L/R\))** and **propagation delay (\(d_{\mathrm{prop}} = d/v\))**, and why does upgrading bandwidth (\(R\)) never make a single bit move faster along a cable?
 2. What does it mean for a router to operate in **store-and-forward** mode, and how does that rule shape end-to-end latency?
@@ -82,7 +82,7 @@ $$ d_{\mathrm{nodal}} = d_{\mathrm{proc}} + d_{\mathrm{queue}} + d_{\mathrm{tran
     <text x="595" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text,#1e293b)">4. Propagation (d/v)</text>
     <text x="595" y="205" text-anchor="middle" font-size="10" fill="var(--muted-ink,#52634c)">Wave travel across wire</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.16 (printed p. 36, PDF p. 47):</strong> The four physical stages of total nodal delay at Router A. Transmission delay (L/R) is the time to serialize all bits out of the interface, whereas propagation delay (d/v) is the time for an emitted bit to travel across the link to Router B.</figcaption>
+  <figcaption><strong>Figure 1.16:</strong> The four physical stages of total nodal delay at Router A. Transmission delay (L/R) is the time to serialize all bits out of the interface, whereas propagation delay (d/v) is the time for an emitted bit to travel across the link to Router B.</figcaption>
 </figure>
 
 > **MENTAL MODEL:** **Transmission delay (\(L/R\))** is the time it takes for a group of \(L\) people to pass single-file through a turnstile and step onto a walkway; it depends on the turnstile rate (\(R\)) and the group size (\(L\)). **Propagation delay (\(d/v\))** is the time it takes for **one person** who has already passed the turnstile to walk \(d\) kilometers down the corridor to the next gate; it depends only on corridor length (\(d\)) and walking speed (\(v\)).
@@ -163,7 +163,7 @@ What if cars traveled at \(v = 1000\text{ km/h} \implies d_{\mathrm{prop}} = 6\)
     <polygon points="596,60 604,55 604,65" fill="#059669"/>
     <text x="646" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">100 km →</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.17 (printed p. 38, PDF p. 49):</strong> The caravan analogy. The time required for a tollbooth to push the caravan onto the highway corresponds to transmission delay (L/R = 2 min), whereas the time for a car to drive the 100 km highway segment corresponds to propagation delay (d/v = 60 min).</figcaption>
+  <figcaption><strong>Figure 1.17:</strong> The caravan analogy. The time required for a tollbooth to push the caravan onto the highway corresponds to transmission delay (L/R = 2 min), whereas the time for a car to drive the 100 km highway segment corresponds to propagation delay (d/v = 60 min).</figcaption>
 </figure>
 
 > **PRACTICAL CHECK:** When a sender starts transmitting at \(t = 0\), the last bit leaves the sender at \(t = d_{\mathrm{trans}}\), whereas the first bit reaches the receiver at \(t = d_{\mathrm{prop}}\).
@@ -211,14 +211,14 @@ Increasing bandwidth \(R\) does not make bits propagate faster; **it makes each 
     </g>
     <text x="360" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">Same propagation speed v and same d_prop = d/v, but 500× more bits fit in the same wire segment (BDP = R · d_prop)</text>
   </svg>
-  <figcaption><strong>Pipe Capacity (BDP) and Physical Bit Width (Problems P25–P27, printed p. 74):</strong> Increasing transmission rate R leaves signal propagation speed v unchanged; because bits are injected closer together in time, each bit occupies a shorter physical distance (w_bit = v/R) and the link holds more in-flight bits (BDP = R · d_prop).</figcaption>
+  <figcaption><strong>Pipe Capacity (BDP) and Physical Bit Width (Problems P25–P27):</strong> Increasing transmission rate R leaves signal propagation speed v unchanged; because bits are injected closer together in time, each bit occupies a shorter physical distance (w_bit = v/R) and the link holds more in-flight bits (BDP = R · d_prop).</figcaption>
 </figure>
 
 ---
 
 ## 4. Store-and-Forward Packet Switching and Pipelining
 
-Most packet switches use **store-and-forward transmission** at the inputs to the links (**§1.3.1, Figure 1.11, printed pp. 23–24, PDF pp. 34–35**).
+Most packet switches use **store-and-forward transmission** at the inputs to the links (**1.3.1, Figure 1.11, printed pp. 23–24, PDF pp. 34–35**).
 
 ### 4.1 What Is the Store-and-Forward Rule?
 
@@ -263,7 +263,7 @@ A store-and-forward packet switch **must receive and buffer the entire packet** 
     <path d="M598 84 L626 84 L634 94 L590 94 Z" fill="#64748b"/>
     <text x="612" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="var(--text,#1e293b)">Destination</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.11 (printed p. 24, PDF p. 35):</strong> Store-and-forward packet switching. The source has transmitted part of Packet 1 and its leading bits have reached the router; however, the router must buffer those bits and wait for the last bit of Packet 1 before it can begin transmitting onto the outbound link.</figcaption>
+  <figcaption><strong>Figure 1.11:</strong> Store-and-forward packet switching. The source has transmitted part of Packet 1 and its leading bits have reached the router; however, the router must buffer those bits and wait for the last bit of Packet 1 before it can begin transmitting onto the outbound link.</figcaption>
 </figure>
 
 ### 4.2 Single-Packet End-to-End Delay Across \(N\) Links
@@ -308,7 +308,7 @@ The physical interpretation of this formula is crystal clear:
 
 ---
 
-## 5. Message Segmentation (Figure 1.27 & Problem P31)
+## 5. Message Segmentation
 
 Why do packet-switched networks segment a large application message (\(F\) bits) into \(P\) smaller packets of \(L = F/P\) bits rather than sending one giant message? Let us compare using **Figure 1.27 (printed p. 75, PDF p. 86)** and **Problem P31** (\(F = 10^6\), \(N = 3\), \(R = 5 \times 10^6\), \(d_{\mathrm{prop}} = 0\)):
 
@@ -359,14 +359,14 @@ $$ \frac{T_{\mathrm{seg}}}{T_{\mathrm{single}}} = \frac{N + P - 1}{N \cdot P} = 
     <rect x="625" y="152" width="44" height="30" rx="4" fill="#334155"/><rect x="629" y="156" width="36" height="22" rx="2" fill="#94a3b8"/>
     <text x="647" y="204" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--text,#1e293b)">Destination</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.27 (printed p. 75, PDF p. 86, Problem P31):</strong> (a) Without segmentation, each switch waits for the entire message before forwarding. (b) Segmenting the message into packets enables pipelining: Switch 2 forwards P1 to the destination while Switch 1 forwards P2 to Switch 2 and the source sends P3 to Switch 1.</figcaption>
+  <figcaption><strong>Figure 1.27:</strong> (a) Without segmentation, each switch waits for the entire message before forwarding. (b) Segmenting the message into packets enables pipelining: Switch 2 forwards P1 to the destination while Switch 1 forwards P2 to Switch 2 and the source sends P3 to Switch 1.</figcaption>
 </figure>
 
 ---
 
 ## 6. Bottleneck Link, Throughput, and Queue Buildup
 
-In real networks, links along a path rarely have identical rates (**§1.4.4, Figures 1.19–1.20, printed pp. 44–46**). Across \(N\) links with rates \(R_1, R_2, \ldots, R_N\) and no competing cross-traffic, end-to-end **throughput** equals the transmission rate of the slowest link (**the bottleneck link**):
+In real networks, links along a path rarely have identical rates (**1.4.4, Figures 1.19–1.20, printed pp. 44–46**). Across \(N\) links with rates \(R_1, R_2, \ldots, R_N\) and no competing cross-traffic, end-to-end **throughput** equals the transmission rate of the slowest link (**the bottleneck link**):
 
 $$ R_{\mathrm{throughput}} = \min\{R_1, R_2, \ldots, R_N\} $$
 
@@ -417,7 +417,7 @@ $$ d_{\mathrm{queue},p} = (p - 1)\left(\frac{L}{R_2} - \frac{L}{R_1}\right), \qq
     <rect x="646" y="70" width="42" height="28" rx="4" fill="#334155"/><rect x="650" y="74" width="34" height="20" rx="2" fill="#94a3b8"/>
     <text x="667" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text,#1e293b)">Host E</text>
   </svg>
-  <figcaption><strong>Adapted from Figures 1.12 &amp; 1.19 (printed pp. 25 and 44, PDF pp. 36 and 55):</strong> When packets arrive from high-speed links (100 Mbps) faster than the bottleneck output link (15 Mbps) can drain them, a queue builds up in the router’s output buffer. End-to-end throughput cannot exceed min{R₁, R₂}.</figcaption>
+  <figcaption><strong>Figures 1.12 &amp; 1.19:</strong> When packets arrive from high-speed links (100 Mbps) faster than the bottleneck output link (15 Mbps) can drain them, a queue builds up in the router’s output buffer. End-to-end throughput cannot exceed min{R₁, R₂}.</figcaption>
 </figure>
 
 > **INDEPENDENT VERIFICATION:** When you select the **"Bottleneck & Queue (R₁ > R₂)"** preset in the laboratory (\(R_1 = 6 \times 10^6 \implies d_{\mathrm{trans},1} = 2\text{ ms}\), \(R_2 = 2 \times 10^6 \implies d_{\mathrm{trans},2} = 6\text{ ms}\)), you can directly observe in both the space-time diagram and the discrete event log that Packets 1, 2, 3, and 4 experience queuing delays of \(0\text{ ms}\), \(4\text{ ms}\), \(8\text{ ms}\), and \(12\text{ ms}\) at Router 1.
@@ -428,6 +428,6 @@ Let \(a\) be the mean arrival rate (packets/s), \(L\) the packet size (bits), an
 
 $$ I = \frac{La}{R} $$
 
-If \(I>1\) persists, an unlimited queue grows. A real output buffer can drop an arrival when it fills up. A short burst can fill it even when \(I<1\). For example, if eight packets arrive together and an idle output can immediately take one into service and hold four waiting, three are dropped. The timing of arrivals matters. In §1.3 you can step through the burst queue.
+If \(I>1\) persists, an unlimited queue grows. A real output buffer can drop an arrival when it fills up. A short burst can fill it even when \(I<1\). For example, if eight packets arrive together and an idle output can immediately take one into service and hold four waiting, three are dropped. The timing of arrivals matters. In 1.3 you can step through the burst queue.
 
 Each row of a **traceroute** measurement gives a round-trip time for a response from that point along the path. For example, consecutive rows with 12 ms and 18 ms do not give a one-way link delay of 6 ms. Return paths, queues, and processing can differ. A missing response on one row also does not by itself establish that later destinations are unreachable.

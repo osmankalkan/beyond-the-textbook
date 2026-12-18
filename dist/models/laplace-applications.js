@@ -1,5 +1,5 @@
 /**
- * Applications of the Laplace Transform mathematical model (§6.6)
+ * Applications of the Laplace Transform mathematical model (6.6)
  * SDOF mechanical vibration, RLC circuits with periodic inputs, and beams on elastic foundation.
  */
 

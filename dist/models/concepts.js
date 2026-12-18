@@ -1,4 +1,4 @@
-/** Pure functions for §1.2; no parsing, DOM, localization or learner storage. */
+/** Pure functions for 1.2; no parsing, DOM, localization or learner storage. */
 const finite=(...values)=>{if(!values.every(Number.isFinite))throw new RangeError('Parameters must be finite');};
 
 export function lineFamily(x,constant){finite(x,constant);return 3*x+constant;}

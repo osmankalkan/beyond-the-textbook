@@ -1,4 +1,4 @@
-# §6.3 Dirac Delta ve Darbe Fonksiyonları
+# 6.3 Dirac Delta ve Darbe Fonksiyonları
 
 Mühendislik sistemlerinde çok kısa sürede etkiyen devasa kuvvetler veya kirişler üzerindeki noktasal tekil yükler sıklıkla karşımıza çıkar. Örneğin, rijit bir duvara \(v_0\) hızıyla çarpan \(m\) kütleli elastik bir top çok kısa bir \(\epsilon\) temas süresi boyunca duvardan ters yönde şiddetli bir temas kuvveti \(f(t)\) hisseder. Kuvvet eğrisi altındaki alan toplam itki \(I\) olarak adlandırılır:
 

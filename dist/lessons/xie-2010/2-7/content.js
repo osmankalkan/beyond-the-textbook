@@ -23,18 +23,18 @@ export const summaryLesson = {
   downloadName: text('2-7-ozet-yontem-secme-sanati.md', '2-7-summary-art-of-choosing-methods.md'),
   highlights: text(
     [
-      'Tüm Chapter 2 yöntemlerinin karşılaştırmalı karar matrisi',
-      'Dört soruluk hızlı tarama algoritması (60 saniye kuralı)',
-      'İndirgeme zinciri: homojen, Bernoulli, tamlık ve mertebe düşürme',
-      'On kritik teşhis meydan okuması',
-      'Bölüm sonu vize/final kliniği: dört usta soru'
+      'Yöntem karar matrisi',
+      '60 sn hızlı tarama',
+      'İndirgeme zinciri',
+      '10 teşhis kartı',
+      'Bölüm sonu kliniği'
     ],
     [
-      'Comparative decision matrix across all Chapter 2 methods',
-      'Four-question rapid triage algorithm (60-second rule)',
-      'Reduction chain: homogeneous, Bernoulli, exactness, order reduction',
-      'Ten critical diagnostic challenges',
-      'Capstone midterm/final clinic: four master problems'
+      'Method decision matrix',
+      '60-sec rapid triage',
+      'Reduction chain',
+      '10 diagnostic cards',
+      'Capstone exam clinic'
     ]
   ),
   notesPlaceholder: text(
@@ -42,15 +42,15 @@ export const summaryLesson = {
     'When facing a new equation, which three questions must I ask in the first 30 seconds to fix the method?'
   ),
   sourceSummary: text(
-    '§2.7, s.74–86 (PDF s.92–96) temelinde özgün sentez uyarlaması. Bölüm 2’nin tüm analitik tekniklerini karar ağacı ve teşhis atölyesiyle pekiştirir.',
-    'Original capstone synthesis based on §2.7, pp. 74–86 (PDF pp. 92–96). Reinforces all Chapter 2 analytical techniques via an interactive decision tree and diagnostic workbench.'
+    '2.7, s.74–86 (PDF s.92–96) temelinde özgün sentez uyarlaması. Bölüm 2’nin tüm analitik tekniklerini karar ağacı ve teşhis atölyesiyle pekiştirir.',
+    'Original capstone synthesis based on 2.7, pp. 74–86 (PDF pp. 92–96). Reinforces all Chapter 2 analytical techniques via an interactive decision tree and diagnostic workbench.'
   ),
   modelLimits: text(
     'On teşhis denklemi Chapter 2’nin on temel yöntemini temsil eder. Teşhis simülatörü kullanıcının ilk hamlesini, indirgenmiş biçimini ve dikkat edilmesi gereken tuzakları doğrudan denetler; karar matrisi yöntemler arası geçiş yollarını gösterir.',
     'Ten diagnostic ODEs represent the ten foundational methods of Chapter 2. The diagnostic simulator evaluates the user’s first move, canonical reduced form, and critical traps; the decision matrix charts inter-method reduction paths.'
   ),
   presentation: {
-    clinicEyebrow: text('§2.7 · VİZE/FİNAL BÖLÜM KAPANIŞI · USTA KLİNİK', '§2.7 · MIDTERM/FINAL CAPSTONE · MASTER CLINIC'),
+    clinicEyebrow: text('2.7 · VİZE/FİNAL BÖLÜM KAPANIŞI · USTA KLİNİK', '2.7 · MIDTERM/FINAL CAPSTONE · MASTER CLINIC'),
     lab: text('Yöntem seçme ve teşhis simülatörü', 'Method selection and diagnostic simulator'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Doğru yöntemi 60 saniyede seç ve en kısa yoldan çöz', 'Pick the right method in 60 seconds and solve via the shortest path'),

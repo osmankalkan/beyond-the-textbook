@@ -13,7 +13,7 @@ const ex = exp(x);
 const half = f(one, two);
 const phiOperator = par(x2 + pow(D, two) + plus + fn('sin', x) + D + plus + ex);
 
-/** Display metadata for the §4.1 operator workshop. */
+/** Display metadata for the 4.1 operator workshop. */
 export const operatorFamilies = {
   'constant-distinct': {
     name: 'L = D² − 3D + 2',

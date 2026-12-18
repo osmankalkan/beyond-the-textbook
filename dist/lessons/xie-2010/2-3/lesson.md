@@ -1,6 +1,6 @@
-# §2.3 · Tam diferansiyel denklemler ve integrasyon çarpanları
+# 2.3 · Tam diferansiyel denklemler ve integrasyon çarpanları
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.3, basılı s.31–54 / PDF s.49–72. Örnek 2.13–2.29. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.3, basılı s.31–54 / PDF s.49–72. Örnek 2.13–2.29. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 

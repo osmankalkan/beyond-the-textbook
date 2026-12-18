@@ -347,7 +347,7 @@ export const systemsStudy = {
     'Particle in a plane and a multi-story building: from physical model to matrix, from matrix to state space.'
   ),
   intro: T(
-    '§7.1 iki motive edici örnekle başlar: düzlemde hareket eden parçacık ve n katlı kesme binası. Birinci örnek koordinat seçiminin denklemleri nasıl değiştirdiğini, ikincisi ise çok serbestlik dereceli sistemlerin neden matris formunda yazıldığını gösterir. Her iki örnekte de ortak hedef, ikinci mertebe denklemleri birinci mertebe durum uzayına dönüştürmektir.',
+    '7.1 iki motive edici örnekle başlar: düzlemde hareket eden parçacık ve n katlı kesme binası. Birinci örnek koordinat seçiminin denklemleri nasıl değiştirdiğini, ikincisi ise çok serbestlik dereceli sistemlerin neden matris formunda yazıldığını gösterir. Her iki örnekte de ortak hedef, ikinci mertebe denklemleri birinci mertebe durum uzayına dönüştürmektir.',
     'Section 7.1 opens with two motivating examples: a particle moving in a plane and an n-story shear building. The first shows how the choice of coordinates changes the equations; the second shows why multi-degree-of-freedom systems are written in matrix form. In both, the common goal is to convert second-order equations into first-order state space.'
   ),
   paths: [

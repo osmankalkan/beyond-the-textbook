@@ -1,4 +1,4 @@
-/** Pure analytic families for §2.3 exact equations and integrating factors. x0=1 is fixed. */
+/** Pure analytic families for 2.3 exact equations and integrating factors. x0=1 is fixed. */
 const FAMILIES = new Set(['exact', 'factor-x', 'factor-y', 'inspection']);
 
 const DATA = {

@@ -1,4 +1,4 @@
-/** Pure analytic families for §2.2 transformation of variables. x0>0 is fixed. */
+/** Pure analytic families for 2.2 transformation of variables. x0>0 is fixed. */
 const FAMILIES = new Set(['circle', 'ellipse', 'sum', 'radical']);
 
 function finite(...values) {

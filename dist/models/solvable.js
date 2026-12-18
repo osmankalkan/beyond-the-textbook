@@ -1,4 +1,4 @@
-/** Pure analytic families for §2.5 equations solvable for x or y. */
+/** Pure analytic families for 2.5 equations solvable for x or y. */
 const FAMILIES = new Set(['clairaut-square', 'clairaut-inverse', 'solvable-x-238', 'solvable-y-236']);
 const MODE = {
   'clairaut-square': 'y',
@@ -13,7 +13,7 @@ function check(kind, value) {
   if (!Number.isFinite(value)) throw new RangeError('Parameter C must be finite');
 }
 
-/** The family parameter is C itself for §2.5. */
+/** The family parameter is C itself for 2.5. */
 export function solvableConstant(kind, c) {
   check(kind, c);
   return c;

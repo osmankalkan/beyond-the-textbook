@@ -3,7 +3,7 @@ const text = (tr, en) => ({tr, en});
 export const internetAnatomyExtraQuestions = [
   {
     title: text('Paket anahtarları: Erişim ağı vs Ağ çekirdeği', 'Packet switches: Access network vs. Network core'),
-    tag: text('KAVRAM · §1.1.1', 'CONCEPT · §1.1.1'),
+    tag: text('KAVRAM · 1.1.1', 'CONCEPT · 1.1.1'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'Günümüz İnternet’inde en yaygın iki paket anahtarı (packet switch) türü ve tipik kullanım yerleri hangi seçenekte doğru eşleştirilmiştir?',
@@ -25,8 +25,8 @@ export const internetAnatomyExtraQuestions = [
     ),
     answer: 0,
     feedback: text(
-      'Doğru! Kurose & Ross §1.1.1 (basılı s. 4): Bağlantı katmanı anahtarları tipik olarak erişim ağlarında, yönlendiriciler ise ağ çekirdeğinde kullanılır.',
-      'Correct! Per Kurose & Ross §1.1.1 (printed p. 4), link-layer switches are typically used in access networks, whereas routers are typically used in the network core.'
+      'Doğru! Kurose & Ross 1.1.1 (basılı s. 4): Bağlantı katmanı anahtarları tipik olarak erişim ağlarında, yönlendiriciler ise ağ çekirdeğinde kullanılır.',
+      'Correct! Per Kurose & Ross 1.1.1 (printed p. 4), link-layer switches are typically used in access networks, whereas routers are typically used in the network core.'
     ),
     hints: text(
       [
@@ -44,12 +44,12 @@ export const internetAnatomyExtraQuestions = [
     )
   },
   {
-    title: text('Ulaşım analojisi eşleştirmesi (§1.1.1)', 'Transportation analogy mapping (§1.1.1)'),
-    tag: text('ANALOJİ · §1.1.1', 'ANALOGY · §1.1.1'),
+    title: text('Ulaşım analojisi eşleştirmesi (1.1.1)', 'Transportation analogy mapping (1.1.1)'),
+    tag: text('ANALOJİ · 1.1.1', 'ANALOGY · 1.1.1'),
     difficulty: text('Temel', 'Core'),
     text: text(
-      'Kurose & Ross’un §1.1.1’deki kargo taşımacılığı analojisinde: (1) paketler, (2) iletişim bağlantıları, (3) paket anahtarları ve (4) uç sistemler sırasıyla hangilerine karşılık gelir?',
-      'In Kurose & Ross’s §1.1.1 cargo transportation analogy, what do (1) packets, (2) communication links, (3) packet switches, and (4) end systems correspond to, respectively?'
+      'Kurose & Ross’un 1.1.1’deki kargo taşımacılığı analojisinde: (1) paketler, (2) iletişim bağlantıları, (3) paket anahtarları ve (4) uç sistemler sırasıyla hangilerine karşılık gelir?',
+      'In Kurose & Ross’s 1.1.1 cargo transportation analogy, what do (1) packets, (2) communication links, (3) packet switches, and (4) end systems correspond to, respectively?'
     ),
     choices: text(
       [
@@ -87,7 +87,7 @@ export const internetAnatomyExtraQuestions = [
   },
   {
     title: text('Standart kuruluşları: IETF RFC vs IEEE 802', 'Standards bodies: IETF RFC vs. IEEE 802'),
-    tag: text('STANDARTLAR · §1.1.1 · R3', 'STANDARDS · §1.1.1 · R3'),
+    tag: text('STANDARTLAR · 1.1.1 · R3', 'STANDARDS · 1.1.1 · R3'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'Aşağıdaki standart ve kuruluş eşleştirmelerinden hangisi DOĞRUDUR?',
@@ -128,8 +128,8 @@ export const internetAnatomyExtraQuestions = [
     )
   },
   {
-    title: text('Soket arayüzü ve posta hizmeti analojisi (§1.1.2)', 'Socket interface and the postal service analogy (§1.1.2)'),
-    tag: text('HİZMETLER · §1.1.2', 'SERVICES · §1.1.2'),
+    title: text('Soket arayüzü ve posta hizmeti analojisi (1.1.2)', 'Socket interface and the postal service analogy (1.1.2)'),
+    tag: text('HİZMETLER · 1.1.2', 'SERVICES · 1.1.2'),
     difficulty: text('Temel', 'Core'),
     text: text(
       'Bir uç sistemde çalışan Python veya Java programının, başka bir uç sistemdeki programa veri göndermesi için İnternet altyapısına uyması gereken kurallar bütününe ne ad verilir?',
@@ -260,8 +260,8 @@ export const internetAnatomyExtraQuestions = [
     )
   },
   {
-    title: text('Protokol tanımı: Eksik unsur hangisidir? (§1.1.3)', 'Protocol definition: Which element is missing? (§1.1.3)'),
-    tag: text('PROTOKOL · §1.1.3', 'PROTOCOL · §1.1.3'),
+    title: text('Protokol tanımı: Eksik unsur hangisidir? (1.1.3)', 'Protocol definition: Which element is missing? (1.1.3)'),
+    tag: text('PROTOKOL · 1.1.3', 'PROTOCOL · 1.1.3'),
     difficulty: text('Orta', 'Intermediate'),
     text: text(
       'Bir mühendis yeni bir ağ protokolü tasarlarken yalnızca mesajların (1) biçimini (format) ve (2) gönderim sırasını (order) yazıyor; ancak bir mesaj alındığında veya yanıt gelmediğinde ne yapılacağını belirtmiyor. Kurose & Ross’un tanımına göre hangi kritik öğe eksiktir?',
@@ -288,11 +288,11 @@ export const internetAnatomyExtraQuestions = [
     ),
     hints: text(
       [
-        '§1.1.3 kutu içindeki tanımı hatırla: Biçim, sıra ve ...',
+        '1.1.3 kutu içindeki tanımı hatırla: Biçim, sıra ve ...',
         'Zaman aşımı (yanıt gelmemesi) durumunda vazgeçme veya yeniden gönderme bir "eylem"dir.'
       ],
       [
-        'Recall the boxed definition in §1.1.3: format, order, and ...',
+        'Recall the boxed definition in 1.1.3: format, order, and ...',
         'Aborting or retransmitting on a timeout is an "action" triggered by an event.'
       ]
     ),
@@ -333,11 +333,11 @@ export const internetAnatomyExtraQuestions = [
   },
   {
     title: text('Sınıf içi soru-cevap protokolü ve birlikte çalışabilirlik', 'Classroom Q&A protocol and interoperability'),
-    tag: text('SENTEZ · §1.1.3', 'SYNTHESIS · §1.1.3'),
+    tag: text('SENTEZ · 1.1.3', 'SYNTHESIS · 1.1.3'),
     difficulty: text('Orta', 'Intermediate'),
     text: text(
-      'Kurose & Ross §1.1.3’te verilen ikinci insan protokolü örneğinde (derste parmak kaldırıp soru sorma), öğrencinin elini kaldırması ve öğretmenin gülümseyerek "Evet..." demesi sırasıyla neyi temsil eder?',
-      'In Kurose & Ross’s second human protocol analogy in §1.1.3 (raising a hand in a college lecture), what do the student raising a hand and the teacher smiling and saying "Yes..." represent?'
+      'Kurose & Ross 1.1.3’te verilen ikinci insan protokolü örneğinde (derste parmak kaldırıp soru sorma), öğrencinin elini kaldırması ve öğretmenin gülümseyerek "Evet..." demesi sırasıyla neyi temsil eder?',
+      'In Kurose & Ross’s second human protocol analogy in 1.1.3 (raising a hand in a college lecture), what do the student raising a hand and the teacher smiling and saying "Yes..." represent?'
     ),
     choices: text(
       [

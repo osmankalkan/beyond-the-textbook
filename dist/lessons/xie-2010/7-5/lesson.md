@@ -2,9 +2,9 @@
 
 Mühendislikte kuple mekanik osilatörler, elektrik devre ağları ve yapısal titreşimler, birden fazla bağımlı değişkenin türevleriyle birbirine bağlandığı **doğrusal diferansiyel denklem sistemleri** ile modellenir. Bölüm 7 boyunca bu sistemleri çözmek için üç temel analitik strateji geliştirdik:
 
-1. **Operatör Yöntemi (§7.2):** Diferansiyel \(D = d/dt\) operatörü ve Cramer kuralı ile skaler yüksek mertebeli denklemlere indirgeme.
-2. **Laplace Dönüşümü Yöntemi (§7.3):** Zaman bölgesindeki türevleri \(s\) frekans düzleminde doğrudan doğrusal cebirsel denklem sistemlerine dönüştürme.
-3. **Matris Yöntemi (§7.4):** Durum uzayında \(\mathbf{\dot{x}} = \mathbf{A}\mathbf{x} + \mathbf{f}(t)\) birinci mertebe vektör-matris formülasyonu, özdeğer spektrumu, genelleştirilmiş özvektör zincirleri ve temel matris evirtimi.
+1. **Operatör Yöntemi (7.2):** Diferansiyel \(D = d/dt\) operatörü ve Cramer kuralı ile skaler yüksek mertebeli denklemlere indirgeme.
+2. **Laplace Dönüşümü Yöntemi (7.3):** Zaman bölgesindeki türevleri \(s\) frekans düzleminde doğrudan doğrusal cebirsel denklem sistemlerine dönüştürme.
+3. **Matris Yöntemi (7.4):** Durum uzayında \(\mathbf{\dot{x}} = \mathbf{A}\mathbf{x} + \mathbf{f}(t)\) birinci mertebe vektör-matris formülasyonu, özdeğer spektrumu, genelleştirilmiş özvektör zincirleri ve temel matris evirtimi.
 
 > **ZİHİN MODELİ (60 Saniyelik Yöntem Seçim Pusulası):** Bir sınavda veya mühendislik probleminde yeni bir diferansiyel sistemle karşılaştığınızda ilk 60 saniyede şu üç soruyu sorun:
 > 1. **Problem bir Başlangıç Değer Problemi (IVP) midir ve zorlama süreksizlik (basamak, darbe) içeriyor mu?** Evet ise tartışmasız **Laplace Dönüşümü Yöntemi** en hızlı yoldur; başlangıç koşullarını doğrudan soğurur ve aralık dikişlerini yok eder.
@@ -108,7 +108,7 @@ $$\mathbf{x}(t) = \mathbf{X}(t)\mathbf{X}^{-1}(t_0)\mathbf{x}_0 + \mathbf{X}(t)\
 
 Aşağıdaki sentez tablosu, bir mühendislik probleminde hangi yöntemin ne zaman tercih edilmesi gerektiğini özetler:
 
-| Değerlendirme Kriteri | §7.2 Operatör Yöntemi | §7.3 Laplace Dönüşümü | §7.4 Matris Yöntemi |
+| Değerlendirme Kriteri | 7.2 Operatör Yöntemi | 7.3 Laplace Dönüşümü | 7.4 Matris Yöntemi |
 | :--- | :--- | :--- | :--- |
 | **Temel Matematiksel Araç** | Türev operatörü \(D = d/dt\) ve Cramer kuralı | Karmaşık frekans dönüşümü \(\mathcal{L}\) | Özdeğerler, özvektörler ve durum uzayı |
 | **En Güçlü Olduğu Alan** | Küçük (2×2), başlangıç koşulsuz genel çözümler | Başlangıç değer problemleri (IVP) ve süreksiz zorlamalar | Çok serbestlik dereceli (MDOF) sistemler, modal analiz |

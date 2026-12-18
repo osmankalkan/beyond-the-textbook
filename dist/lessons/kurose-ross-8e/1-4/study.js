@@ -328,18 +328,18 @@ export const packetDelayStudy = {
     'Journey of a bit: Transmission delay (L/R), propagation delay (d/v), and store-and-forward pipelining.'
   ),
   intro: T(
-    'Bilgisayar ağlarına yeni başlayanların en sık karıştırdığı iki kavram iletim gecikmesi (L/R) ile yayılma gecikmesidir (d/v). §1.3.1 ve §1.4.1–§1.4.4 bölümlerini birleştiren bu rehberde, önce iki gecikmenin fiziksel farkını ve Bant Genişliği–Gecikme Çarpımını (BDP), ardından store-and-forward yönlendiricilerde çok paketli boru hattı (pipelining) ve darboğaz kuyruklarını adım adım türeteceğiz.',
-    'The two concepts most frequently confused by newcomers to computer networking are transmission delay (L/R) and propagation delay (d/v). Combining §1.3.1 and §1.4.1–§1.4.4, this guide derives the physical distinction between the two delays and the Bandwidth-Delay Product (BDP), followed by multi-packet store-and-forward pipelining and bottleneck queuing.'
+    'Bilgisayar ağlarına yeni başlayanların en sık karıştırdığı iki kavram iletim gecikmesi (L/R) ile yayılma gecikmesidir (d/v). 1.3.1 ve 1.4.1–1.4.4 bölümlerini birleştiren bu rehberde, önce iki gecikmenin fiziksel farkını ve Bant Genişliği–Gecikme Çarpımını (BDP), ardından store-and-forward yönlendiricilerde çok paketli boru hattı (pipelining) ve darboğaz kuyruklarını adım adım türeteceğiz.',
+    'The two concepts most frequently confused by newcomers to computer networking are transmission delay (L/R) and propagation delay (d/v). Combining 1.3.1 and 1.4.1–1.4.4, this guide derives the physical distinction between the two delays and the Bandwidth-Delay Product (BDP), followed by multi-packet store-and-forward pipelining and bottleneck queuing.'
   ),
   paths: [
     {
-      title: T('Yol 1 · İletim (L/R) vs Yayılma (d/v) ve BDP (§1.4.1)', 'Path 1 · Transmission (L/R) vs Propagation (d/v) and BDP (§1.4.1)'),
+      title: T('Yol 1 · İletim (L/R) vs Yayılma (d/v) ve BDP (1.4.1)', 'Path 1 · Transmission (L/R) vs Propagation (d/v) and BDP (1.4.1)'),
       prompt: T('Bağlantı hızını (R) 10 katına çıkarmak, kablodaki bir bitin karşı uca varış süresini hızlandırır mı?', 'Does increasing link transmission rate (R) tenfold make a single bit travel faster across the wire?'),
       steps: pathDelayComponents,
       reflection: T('Bir bağlantıda d_prop > d_trans olması ile d_prop < d_trans olması arasında, gönderici son biti gönderdiği anda kablodaki görünüm açısından nasıl bir fark vardır?', 'When the sender finishes pushing the last bit, how does the physical snapshot of the wire differ between d_prop > d_trans and d_prop < d_trans?')
     },
     {
-      title: T('Yol 2 · Store-and-Forward, Boru Hattı ve Darboğaz (§1.3.1 & §1.4.3)', 'Path 2 · Store-and-Forward, Pipelining, and Bottlenecks (§1.3.1 & §1.4.3)'),
+      title: T('Yol 2 · Store-and-Forward, Boru Hattı ve Darboğaz (1.3.1 & 1.4.3)', 'Path 2 · Store-and-Forward, Pipelining, and Bottlenecks (1.3.1 & 1.4.3)'),
       prompt: T('Yönlendirici paketin tamamını almadan iletime başlamıyorsa, büyük bir dosyayı küçük paketlere bölmek toplam süreyi neden kısaltır?', 'If a router waits for the entire packet before forwarding, why does breaking a large file into smaller packets reduce total transfer time?'),
       steps: pathStoreAndForward,
       reflection: T('Birinci bağlantı 100 Mbps, ikinci bağlantı 10 Mbps ise arka arkaya gönderilen paketlere yönlendiricide ne olur? Uçtan uca hızı hangi bağlantı belirler?', 'If Link 1 is 100 Mbps and Link 2 is 10 Mbps, what happens at the router when packets are sent back-to-back, and which link determines end-to-end throughput?')

@@ -10,7 +10,7 @@ const eqHfcExample = sub(v('R'), v('user')) + o('=') + f(n(400), n(20)) + o('=')
 const eqGeoExample = sub(v('d'), v('prop')) + o('=') + f(n(2) + o('·') + n(36000) + o('·') + pow(n(10), n(3)), n(3) + o('·') + pow(n(10), n(8))) + o('=') + n('0.24') + o('≈') + n(240);
 
 export const networkEdgeStudy = {
-  eyebrow: text('§1.2 REHBERLİ ÇALIŞMA · ERİŞİM AĞLARI VE FİZİKSEL ORTAMLAR', '§1.2 GUIDED STUDY · ACCESS NETWORKS & PHYSICAL MEDIA'),
+  eyebrow: text('1.2 REHBERLİ ÇALIŞMA · ERİŞİM AĞLARI VE FİZİKSEL ORTAMLAR', '1.2 GUIDED STUDY · ACCESS NETWORKS & PHYSICAL MEDIA'),
   title: text('Paylaşımlı–adanmış erişim farkını ve fiziksel ortam sınırlarını adım adım keşfet.', 'Explore shared vs. dedicated access and physical media limits step by step.'),
   intro: text(
     'Önce tahminini gerekçelendir, ardından DSL, HFC, FTTH PON, Ethernet, WiFi ve uydu kanallarının çalışma ilkelerini adım adım doğrula.',
@@ -53,7 +53,7 @@ export const networkEdgeStudy = {
         },
         {
           text: text('Hayır; ~280 ms gecikme 36.000 km’lik yörünge mesafesinden ve ışık hızından (d/c) kaynaklanır, yalnız LEO gibi daha alçak yörüngelerle azaltılabilir.', 'No; the ~280 ms delay comes from the 36,000 km orbital distance divided by the speed of light (2h/c), and can only be reduced by lowering orbit altitude (e.g., LEO).'),
-          feedback: text('Doğru! §1.2.2 (basılı s. 21): GEO uydularda 280 ms gecikme mesafeden gelir; LEO uyduları Dünya’ya çok daha yakın yörüngede döndüğü için yayılma gecikmesini dramatik biçimde düşürür.', 'Correct! Per §1.2.2 (printed p. 21), GEO’s ~280 ms delay is dictated by orbital distance; LEO satellites orbit much closer to Earth, drastically lowering propagation delay.')
+          feedback: text('Doğru! 1.2.2 (basılı s. 21): GEO uydularda 280 ms gecikme mesafeden gelir; LEO uyduları Dünya’ya çok daha yakın yörüngede döndüğü için yayılma gecikmesini dramatik biçimde düşürür.', 'Correct! Per 1.2.2 (printed p. 21), GEO’s ~280 ms delay is dictated by orbital distance; LEO satellites orbit much closer to Earth, drastically lowering propagation delay.')
         },
         {
           text: text('GEO uydular kılavuzlu fiber kablo kullandığı için gecikmeleri yoktur.', 'GEO satellites use guided fiber cables, so they have no delay.'),
@@ -104,8 +104,8 @@ export const networkEdgeStudy = {
     {
       title: text('Fiber optik neden omurgada lider? GEO uydu neden ~280 ms gecikir?', 'Why does fiber dominate the backbone? Why does a GEO satellite incur ~280 ms delay?'),
       prompt: text(
-        '§1.2.2’deki kılavuzlu (UTP, koaksiyel, fiber OC-n) ve kılavuzsuz (karasal radyo, GEO/LEO uydu) ortamları fiziksel yasalarla karşılaştır.',
-        'Compare guided (UTP, coax, OC-n fiber) and unguided (terrestrial radio, GEO/LEO satellite) media in §1.2.2 from first principles.'
+        '1.2.2’deki kılavuzlu (UTP, koaksiyel, fiber OC-n) ve kılavuzsuz (karasal radyo, GEO/LEO uydu) ortamları fiziksel yasalarla karşılaştır.',
+        'Compare guided (UTP, coax, OC-n fiber) and unguided (terrestrial radio, GEO/LEO satellite) media in 1.2.2 from first principles.'
       ),
       steps: [
         {
@@ -248,7 +248,7 @@ export const networkEdgeClinic = {
       ]
     },
     {
-      badge: text('VAKA 04 · §1.2.2 · OC-n FİBER VE GEO UYDU GECİKMESİ', 'CASE 04 · §1.2.2 · OC-n FIBER & GEO SATELLITE DELAY'),
+      badge: text('VAKA 04 · 1.2.2 · OC-n FİBER VE GEO UYDU GECİKMESİ', 'CASE 04 · 1.2.2 · OC-n FIBER & GEO SATELLITE DELAY'),
       title: text('OC-48 fiber hızı ve 36.000 km GEO uydu yayılma gecikmesi hesabı', 'Computing OC-48 fiber rate and 36,000 km GEO satellite propagation delay'),
       statement: text(
         '(a) OC-48 optik taşıyıcı bağlantısının hızını Mbps cinsinden bulunuz. (b) Yeryüzünden h = 36.000 km yükseklikteki jeosenkron (GEO) bir uyduya gidip dönen dikey radyo sinyalinin minimum tek yönlü yayılma gecikmesini (c = 3×10⁸ m/sn) hesaplayınız.',

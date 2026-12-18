@@ -23,24 +23,18 @@ export const inverseLaplaceLesson = {
   labFamily: 'inverse-laplace',
   highlights: text(
     [
-      'Ters Laplace operatörünün doğrusallığı: ℒ⁻¹{c₁F₁ + c₂F₂} = c₁f₁ + c₂f₂',
-      'Birinci kaydırma tersi: ℒ⁻¹{F(s − a)} = e^{at} f(t)',
-      'İkinci kaydırma tersi: ℒ⁻¹{e^{-as} F(s)} = f(t − a) H(t − a)',
-      'Konvolüsyon İntegrali Teoremi: ℒ⁻¹{F(s)G(s)} = (f ∗ g)(t) = ∫₀ᵗ f(u) g(t − u) du',
-      'Basit kesirlere ayırma (Partial Fractions): Ayrık, katlı ve kuadratik kutuplar',
-      'Heaviside kapatma (cover-up) yöntemi ile kalıntı (residue) hesabı',
-      'Tam kareye tamamlama ile sönümlü sinüs ve kosinüs modlarının eldesi',
-      'Örnek 6.11–6.15 tam vize ve final çözümleri'
+      'Ters Laplace tanımı',
+      'Kısmi kesirler',
+      'Tam kare tamamlama',
+      'Konvolüsyon teoremi',
+      'Dönüşüm tablosu'
     ],
     [
-      'Linearity of the inverse Laplace operator: ℒ⁻¹{c₁F₁ + c₂F₂} = c₁f₁ + c₂f₂',
-      'First shifting inverse: ℒ⁻¹{F(s − a)} = e^{at} f(t)',
-      'Second shifting inverse: ℒ⁻¹{e^{-as} F(s)} = f(t − a) H(t − a)',
-      'Convolution Integral Theorem: ℒ⁻¹{F(s)G(s)} = (f ∗ g)(t) = ∫₀ᵗ f(u) g(t − u) du',
-      'Partial fraction decomposition: Distinct, repeated, and quadratic poles',
-      'Heaviside cover-up method for direct residue evaluation',
-      'Completing the square for damped sinusoidal oscillatory modes',
-      'Full midterm/final solutions to Examples 6.11–6.15'
+      'Inverse Laplace',
+      'Partial fractions',
+      'Completing the square',
+      'Convolution theorem',
+      'Transform table'
     ]
   ),
   notesPlaceholder: text(

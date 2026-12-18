@@ -1,14 +1,14 @@
-# §1.8 Chapter review: Follow the full path
+# 1.8 Chapter review: Follow the full path
 
-> Kurose and Ross, *Computer Networking: A Top-Down Approach*, 8th ed., §1.8, printed pp. 64–65 (PDF 75–76). This review combines topics from §1.1–§1.7 in one example.
+> Kurose and Ross, *Computer Networking: A Top-Down Approach*, 8th ed., 1.8, printed pp. 64–65 (PDF 75–76). This review combines topics from 1.1–1.7 in one example.
 
 A campus client sends three short messages to a remote server. **Should an operator improve the access link, the backbone, or the server’s location?** The answer depends on whether the goal is earlier first arrival, earlier completion, or a higher sustained transfer rate.
 
 <figure class="lesson-figure">
-  <svg viewBox="0 0 420 126" role="img" aria-label="Two serial links in the campus example. Original diagram, §1.8." font-family="system-ui, sans-serif" font-size="13">
+  <svg viewBox="0 0 420 126" role="img" aria-label="Two serial links in the campus example. Original diagram, 1.8." font-family="system-ui, sans-serif" font-size="13">
     <path d="M72 67 L349 67" stroke="#526b60" stroke-width="2" fill="none"/><rect x="15" y="50" width="90" height="34" rx="6" fill="#315d50"/><text x="60.0" y="72" text-anchor="middle" fill="#fff">Client</text><rect x="159" y="50" width="102" height="34" rx="6" fill="#315d50"/><text x="210.0" y="72" text-anchor="middle" fill="#fff">Router</text><rect x="315" y="50" width="90" height="34" rx="6" fill="#855239"/><text x="360.0" y="72" text-anchor="middle" fill="#fff">Server</text><text x="132" y="36" text-anchor="middle" fill="#34584b">10 Mbit/s</text><text x="288" y="36" text-anchor="middle" fill="#34584b">2 Mbit/s</text><text x="132" y="106" text-anchor="middle" fill="#34584b">2 km</text><text x="288" y="106" text-anchor="middle" fill="#34584b">400 km</text>
   </svg>
-  <figcaption>Two serial links in the campus example. Original diagram, §1.8.</figcaption>
+  <figcaption>Two serial links in the campus example. Original diagram, 1.8.</figcaption>
 </figure>
 
 ## Start with the path and the data unit

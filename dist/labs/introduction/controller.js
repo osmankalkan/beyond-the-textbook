@@ -1,7 +1,7 @@
 import {escapeHtml as escape} from '../../core/html.js';
 import {projectileState, projectileFlightTime, mixingTankState} from '../../models.js';
 
-/** Owns only the §1.1 lab. All numerical work stays in pure model functions. */
+/** Owns only the 1.1 lab. All numerical work stays in pure model functions. */
 export async function mount(root, initialContext) {
   const formulaMap = await initialContext.loadMath();
   if (initialContext.signal.aborted) return {update(){},destroy(){}};

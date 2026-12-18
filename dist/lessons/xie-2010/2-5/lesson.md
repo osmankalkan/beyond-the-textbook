@@ -1,6 +1,6 @@
-# §2.5 · Bağımlı veya bağımsız değişken için çözülebilen denklemler
+# 2.5 · Bağımlı veya bağımsız değişken için çözülebilen denklemler
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.5, basılı s.61–67 / PDF s.79–85. Örnek 2.35–2.39. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.5, basılı s.61–67 / PDF s.79–85. Örnek 2.35–2.39. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 

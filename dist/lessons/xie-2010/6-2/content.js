@@ -23,18 +23,18 @@ export const heavisideLesson = {
   downloadName: text('6-2-heaviside-basamak-fonksiyonu.md', '6-2-the-heaviside-step-function.md'),
   highlights: text(
     [
-      'Heaviside basamak fonksiyonunun tanımı: t < a için 0, t > a için 1',
-      'Basamağın Laplace dönüşümü: L{H(t − a)} = e^{-as} / s (s > 0)',
-      'İkinci Kaydırma Teoremi (Zaman Gecikmesi): L{f(t − a)H(t − a)} = e^{-as} F(s)',
-      'Parçalı ve darbeli fonksiyonların pencereme tekniği ile tek satırda yazılması',
-      'Argüman eşleşmeme tuzakları ve Taylor açılımı ile öteleme (Örnek 6.7–6.9)'
+      'Heaviside basamak',
+      'Parçalı fonksiyonlar',
+      '2. kaydırma teoremi',
+      'Gecikmeli darbe',
+      'Süreksiz zorlama'
     ],
     [
-      'Heaviside unit step definition: 0 for t < a, 1 for t > a',
-      'Laplace transform of the step: L{H(t − a)} = e^{-as} / s (s > 0)',
-      'Second Shifting Theorem (Time Delay): L{f(t − a)H(t − a)} = e^{-as} F(s)',
-      'Expressing piecewise and pulsed inputs in a single line via windowing',
-      'Argument mismatch traps and Taylor shifting strategies (Examples 6.7–6.9)'
+      'Heaviside step',
+      'Piecewise functions',
+      '2nd shifting theorem',
+      'Delayed pulses',
+      'Discontinuous forcing'
     ]
   ),
   notesPlaceholder: text(
@@ -42,15 +42,15 @@ export const heavisideLesson = {
     'How should I align the argument of f(t) into powers of (t - a) in f(t)H(t - a) to isolate the e^{-as} factor?'
   ),
   sourceSummary: text(
-    '§6.2 The Heaviside Step Function, s.249–254 (PDF s.268–272, Örnek 6.6–6.9) temelinde hazırlanmış kapsamlı konu anlatımı ve sınav kliniği.',
-    'Comprehensive instructional module and exam clinic based on §6.2 The Heaviside Step Function, pp. 249–254 (PDF pp. 268–272, Examples 6.6–6.9).'
+    '6.2 The Heaviside Step Function, s.249–254 (PDF s.268–272, Örnek 6.6–6.9) temelinde hazırlanmış kapsamlı konu anlatımı ve sınav kliniği.',
+    'Comprehensive instructional module and exam clinic based on 6.2 The Heaviside Step Function, pp. 249–254 (PDF pp. 268–272, Examples 6.6–6.9).'
   ),
   modelLimits: text(
     'Heaviside laboratuvarı 7 temel basamaklı fonksiyon ailesini (gecikmeli basamak, pencere darbesi, gecikmeli rampa, gecikmeli üstel, gecikmeli sinüs, eşleşmeyen üstel ve merdiven) simüle eder. Zaman bölgesi grafiği anahtarlama anını ve sönüm çekirdeğini, frekans spektrumu ise e^{-as} sönümlü F(s) eğrisini gösterir.',
     'The Heaviside workbench simulates 7 elementary switched families (delayed step, pulse window, delayed ramp, delayed exp, delayed sine, unmatched exp, and staircase). The time-domain plot illustrates the switching onset and kernel, while the s-spectrum displays the e^{-as}-modulated F(s) curve.'
   ),
   presentation: {
-    clinicEyebrow: text('§6.2 · HEAVISIDE BASAMAK FONKSİYONU · USTA KLİNİK', '§6.2 · HEAVISIDE STEP FUNCTION · MASTER CLINIC'),
+    clinicEyebrow: text('6.2 · HEAVISIDE BASAMAK FONKSİYONU · USTA KLİNİK', '6.2 · HEAVISIDE STEP FUNCTION · MASTER CLINIC'),
     lab: text('Heaviside zaman gecikmesi ve darbe simülatörü', 'Heaviside time delay & pulse simulator'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Gecikmeyi, penceremeyi ve Taylor kaydırmasını 60 saniyede teşhis et', 'Diagnose delay onset, windowing, and Taylor shift in 60 seconds'),

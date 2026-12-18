@@ -1,16 +1,16 @@
-# §1.2 Ağ Kenarı: Erişim Ağları ve Fiziksel Ortamlar
+# 1.2 Ağ Kenarı: Erişim Ağları ve Fiziksel Ortamlar
 
-> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **§1.2 The Network Edge** (§1.2.1 Access Networks, §1.2.2 Physical Media), **basılı s. 9–22 (PDF s. 20–33)**; **Şekil 1.3–1.9** ve **Tekrar Soruları R4–R9 (basılı s. 66, PDF s. 77)**.
+> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **1.2 The Network Edge** (1.2.1 Access Networks, 1.2.2 Physical Media), **basılı s. 9–22 (PDF s. 20–33)**; **Şekil 1.3–1.9** ve **Tekrar Soruları R4–R9 (basılı s. 66, PDF s. 77)**.
 
 Ağın **kenarında (network edge)** bulunan uç sistemler (istemciler, sunucular ve veri merkezleri) küresel İnternet çekirdeğine **erişim ağları (access networks)** aracılığıyla bağlanır. Bir erişim ağı, bir uç sistemi hedefe giden yoldaki **ilk yönlendiriciye (kenar yönlendirici / edge router)** fiziksel olarak bağlayan ağdır.
 
 Bu derste iki temel mühendislik sorusunu görsel olarak kavrayacağız:
-1. **Erişim Ağları (§1.2.1):** Ev, kurum ve mobil cihazlar ilk yönlendiriciye nasıl bağlanır? Hangi teknolojiler **adanmış (dedicated)**, hangileri **paylaşımlı (shared)** hat kullanır?
-2. **Fiziksel Ortamlar (§1.2.2):** Bitleri taşıyan elektromanyetik dalgalar veya ışık darbeleri hangi **kılavuzlu (guided)** ve **kılavuzsuz (unguided)** ortamlardan geçer?
+1. **Erişim Ağları (1.2.1):** Ev, kurum ve mobil cihazlar ilk yönlendiriciye nasıl bağlanır? Hangi teknolojiler **adanmış (dedicated)**, hangileri **paylaşımlı (shared)** hat kullanır?
+2. **Fiziksel Ortamlar (1.2.2):** Bitleri taşıyan elektromanyetik dalgalar veya ışık darbeleri hangi **kılavuzlu (guided)** ve **kılavuzsuz (unguided)** ortamlardan geçer?
 
 ---
 
-## 1. Ev Erişimi I: DSL ve Frekans Bölmeli Çoklama (§1.2.1, Şekil 1.5)
+## 1. Ev Erişimi I: DSL ve Frekans Bölmeli Çoklama
 
 **DSL (Digital Subscriber Line)**, evlerdeki mevcut telefon bakır hattını kullanarak doğrudan yerel telefon santralindeki (Central Office, **CO**) **DSLAM** (*Digital Subscriber Line Access Multiplexer*) cihazına bağlanır.
 
@@ -43,12 +43,12 @@ Bu derste iki temel mühendislik sorusunu görsel olarak kavrayacağız:
     <polygon points="630,88 621,83 621,93" fill="#0f766e"/>
     <rect x="632" y="66" width="72" height="44" rx="8" fill="#1e293b"/><text x="668" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">İnternet</text>
   </svg>
-  <figcaption><strong>Şekil 1.5 Uyarlaması (basılı s. 13, PDF s. 24):</strong> DSL erişim mimarisi. Evdeki ayırıcı (splitter) ses ve veri sinyallerini ayırır; her ev santraldeki DSLAM’a kendi adanmış bükümlü bakır telefon hattıyla bağlanır.</figcaption>
+  <figcaption><strong>Şekil 1.5:</strong> DSL erişim mimarisi. Evdeki ayırıcı (splitter) ses ve veri sinyallerini ayırır; her ev santraldeki DSLAM’a kendi adanmış bükümlü bakır telefon hattıyla bağlanır.</figcaption>
 </figure>
 
 ---
 
-## 2. Ev Erişimi II: HFC Kablo Ağı — Paylaşımlı Yayın Ortamı (§1.2.1, Şekil 1.6)
+## 2. Ev Erişimi II: HFC Kablo Ağı — Paylaşımlı Yayın Ortamı
 
 Kablo internet erişimi, kablo TV altyapısını kullanır. Kablo merkezinden (*cable head end*) mahalle düğümlerine (*fiber node*) kadar **fiber optik**, mahalle düğümünden 500–5.000 eve kadar ise **koaksiyel kablo** uzandığı için **HFC (Hybrid Fiber Coax)** adını alır. Kablo merkezindeki **CMTS** (*Cable Modem Termination System*), DSL’deki DSLAM ile benzer dönüşümü yapar (DOCSIS 2.0: 40/30 Mbps; DOCSIS 3.0: 1,2 Gbps / 100 Mbps’ye kadar).
 
@@ -83,12 +83,12 @@ $$ R_{\mathrm{user}} = \frac{R_{\mathrm{down}}}{N_{\mathrm{active}}} $$
     <rect x="20" y="160" width="682" height="22" rx="5" fill="#fef3c7" stroke="#f59e0b"/>
     <text x="361" y="175" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">Downstream: CMTS tek göndericidir (çarpışma yok) · Upstream: Evler ortak kanalı paylaşır (çoklu erişim protokolü şart)</text>
   </svg>
-  <figcaption><strong>Şekil 1.6 Uyarlaması (basılı s. 14, PDF s. 25):</strong> Hibrit Fiber-Koaksiyel (HFC) erişim ağı. Evler aynı koaksiyel yayın ortamını paylaştığı için eşzamanlı indirmelerde hız kullanıcılar arasında bölünür.</figcaption>
+  <figcaption><strong>Şekil 1.6:</strong> Hibrit Fiber-Koaksiyel (HFC) erişim ağı. Evler aynı koaksiyel yayın ortamını paylaştığı için eşzamanlı indirmelerde hız kullanıcılar arasında bölünür.</figcaption>
 </figure>
 
 ---
 
-## 3. FTTH (Eve Kadar Fiber — PON) ve Kurumsal Ethernet LAN (§1.2.1, Şekil 1.7–1.8)
+## 3. FTTH (Eve Kadar Fiber — PON) ve Kurumsal Ethernet LAN
 
 **FTTH (Fiber to the Home)** santralden eve kadar optik fiber uzatarak gigabit/sn düzeyinde erişim sağlar. En yaygın dağıtım mimarisi **PON (Passive Optical Network)**’dir:
 - Her evdeki **ONT** (*Optical Network Terminator*) mahalledeki **optik ayırıcıya** (*optical splitter*, tipik olarak 100’den az ev) bağlanır; oradan tek paylaşımlı fiberle santraldeki **OLT** (*Optical Line Terminator*) cihazına ulaşır.
@@ -128,12 +128,12 @@ $$ R_{\mathrm{user}} = \frac{R_{\mathrm{down}}}{N_{\mathrm{active}}} $$
     <text x="654" y="98" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">Kurumsal</text>
     <text x="654" y="112" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">Yönl. → ISP</text>
   </svg>
-  <figcaption><strong>Şekil 1.7 &amp; 1.8 Uyarlaması (basılı s. 16–17, PDF s. 27–28):</strong> Solda FTTH Pasif Optik Ağ (ONT → Optik Ayırıcı → OLT), sağda kurumsal Ethernet LAN (bükümlü bakır tel ile 100 Mbps–10 Gbps anahtarlamalı erişim).</figcaption>
+  <figcaption><strong>Şekil 1.7 &amp; 1.8:</strong> Solda FTTH Pasif Optik Ağ (ONT → Optik Ayırıcı → OLT), sağda kurumsal Ethernet LAN (bükümlü bakır tel ile 100 Mbps–10 Gbps anahtarlamalı erişim).</figcaption>
 </figure>
 
 ---
 
-## 4. Tipik Ev Ağı ve Kablosuz Erişim: WiFi (802.11) vs 4G/5G (§1.2.1, Şekil 1.9)
+## 4. Tipik Ev Ağı ve Kablosuz Erişim: WiFi vs 4G/5G
 
 Modern ev ağları genişbant erişimi (Kablo/DSL/FTTH modem) ile yerel **WiFi (IEEE 802.11)** erişim noktasını ve kablolu Ethernet’i tek çatı altında birleştirir:
 - **Kablosuz LAN (WiFi — 802.11):** Erişim noktasından **birkaç on metre** menzil içinde 100 Mbps’nin üzerinde paylaşımlı hız sunar.
@@ -162,12 +162,12 @@ Modern ev ağları genişbant erişimi (Kablo/DSL/FTTH modem) ile yerel **WiFi (
     <rect x="622" y="72" width="66" height="44" rx="6" fill="#0f766e"/><text x="655" y="98" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">Baz İst.</text>
     <text x="603" y="142" text-anchor="middle" font-size="9.5" fill="var(--muted-ink,#52634c)">4G: ~60 Mbps · 5G: çok daha yüksek</text>
   </svg>
-  <figcaption><strong>Şekil 1.9 Uyarlaması (basılı s. 18, PDF s. 29):</strong> Tipik ev ağı kablo/DSL modemi, yönlendirici ve WiFi erişim noktasını birleştirir; mobil cihazlar ise dışarıda onlarca km menzilli 4G/5G hücresel baz istasyonlarına bağlanır.</figcaption>
+  <figcaption><strong>Şekil 1.9:</strong> Tipik ev ağı kablo/DSL modemi, yönlendirici ve WiFi erişim noktasını birleştirir; mobil cihazlar ise dışarıda onlarca km menzilli 4G/5G hücresel baz istasyonlarına bağlanır.</figcaption>
 </figure>
 
 ---
 
-## 5. Fiziksel Ortamlar: Kılavuzlu vs Kılavuzsuz Ortamlar (§1.2.2)
+## 5. Fiziksel Ortamlar: Kılavuzlu vs Kılavuzsuz Ortamlar
 
 Bir bit kaynaktan hedefe giderken bir dizi verici–alıcı çiftinden geçer ve her adımda fiziksel bir ortam üzerinde elektromanyetik dalga veya ışık darbesi olarak yayılır. Fiziksel ortamlar iki ana sınıfa ayrılır:
 
@@ -206,7 +206,7 @@ $$ d_{\mathrm{prop,sat}} \approx \frac{2 h}{c} $$
     <rect x="380" y="132" width="310" height="34" rx="6" fill="#e0f2fe" stroke="#0284c7"/>
     <text x="392" y="153" font-size="10.5" font-weight="700" fill="#0369a1">LEO Uydu: Alçak yörünge (~550 km) · Çok düşük gecikme</text>
   </svg>
-  <figcaption><strong>Fiziksel Ortamlar Karşılaştırması (§1.2.2, basılı s. 18–21, PDF s. 29–32):</strong> Kablo maliyeti çoğu zaman kurulum işçiliğinin yanında küçüktür; bu yüzden binalara sıklıkla bakır, koaksiyel ve fiber birlikte döşenir.</figcaption>
+  <figcaption><strong>Fiziksel Ortamlar Karşılaştırması:</strong> Kablo maliyeti çoğu zaman kurulum işçiliğinin yanında küçüktür; bu yüzden binalara sıklıkla bakır, koaksiyel ve fiber birlikte döşenir.</figcaption>
 </figure>
 
 $$ T_{\mathrm{transfer}} = \frac{8 \cdot F_{\mathrm{MB}}}{R_{\mathrm{eff}}} $$

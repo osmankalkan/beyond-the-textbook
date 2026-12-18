@@ -23,18 +23,18 @@ export const generalLinearLesson = {
   downloadName: text('4-1-genel-dogrusal-denklemler.md', '4-1-general-linear-equations.md'),
   highlights: text(
     [
-      'n. mertebe doğrusal denklem ve standart biçim',
-      'Kuvvet, çarpım ve fonksiyon testleriyle doğrusallık',
-      'D operatörü, lineerliği ve φ(D) yazımı',
-      'Temel teorem: L[u]=F, L[v]=0 ⇒ L[u+v]=F',
-      'Genel çözüm y_C+y_P ve başlangıç koşulları'
+      'n. mertebe standart biçim',
+      'Doğrusallık testleri',
+      'D operatörü ve φ(D)',
+      'Süperpozisyon teoremi',
+      'Genel çözüm y_C + y_P'
     ],
     [
-      'The n-th order linear equation and standard form',
-      'Linearity via power, product and function tests',
-      'The D operator, its linearity and the φ(D) notation',
-      'Fundamental theorem: L[u]=F, L[v]=0 ⇒ L[u+v]=F',
-      'The general solution y_C+y_P and initial conditions'
+      'n-th order standard form',
+      'Linearity tests',
+      'D operator and φ(D)',
+      'Superposition theorem',
+      'General solution y_C + y_P'
     ]
   ),
   notesPlaceholder: text(
@@ -42,15 +42,15 @@ export const generalLinearLesson = {
     'Is the equation linear in y? With respect to which variable does D differentiate, and where do the constants live?'
   ),
   sourceSummary: text(
-    '§4.1, s.140–142 temelinde özgün uyarlama. Örnek 4.1 ve operatör/temel teorem uygulamaları için ek çalışma örnekleri sunulmaktadır.',
-    'Original adaptation of §4.1, pp.140–142. Example 4.1 and additional study examples for the operator and fundamental theorem are provided.'
+    '4.1, s.140–142 temelinde özgün uyarlama. Örnek 4.1 ve operatör/temel teorem uygulamaları için ek çalışma örnekleri sunulmaktadır.',
+    'Original adaptation of 4.1, pp.140–142. Example 4.1 and additional study examples for the operator and fundamental theorem are provided.'
   ),
   modelLimits: text(
     'Atölye üç sabit/genel operatör kullanır: L=D²−3D+2, L=D²+1 ve L=xD²+D−1. Test fonksiyonları e^x, e^{2x}, e^{3x}, sin x, cos x, x², 1 ve ln x ile sınırlıdır; ln x yalnız x>0 için tanımlıdır. Grafik L[αu+βv] ile αL[u]+βL[v] eğrilerini karşılaştırır; doğrusallıkta iki eğri çakışır.',
     'The workshop uses three operators: L=D²−3D+2, L=D²+1 and L=xD²+D−1. Test functions are limited to e^x, e^{2x}, e^{3x}, sin x, cos x, x², 1 and ln x; ln x is defined only for x>0. The plot compares L[αu+βv] with αL[u]+βL[v]; for a linear operator the two curves coincide.'
   ),
   presentation: {
-    clinicEyebrow: text('§4.1 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '§4.1 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
+    clinicEyebrow: text('4.1 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '4.1 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
     lab: text('Operatör ve süperpozisyon atölyesi', 'Operator and superposition workshop'),
     practice: text('Vize hazırlığı', 'Midterm preparation'),
     practiceTitle: text('Önce doğrusallık, sonra operatör, en sonda y_C+y_P', 'Linearity first, then the operator, then y_C+y_P'),

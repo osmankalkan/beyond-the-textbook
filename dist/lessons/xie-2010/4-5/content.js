@@ -23,18 +23,18 @@ export const linearSummaryLesson = {
   downloadName: text('4-5-ozet-dogrusal-yontem-secimi-ve-euler.md', '4-5-summary-linear-method-selection-and-euler.md'),
   highlights: text(
     [
-      'Tamamlayıcı çözüm y_C atlası: ayrık, hiperbolik, karmaşık ve p-katlı kökler',
-      'Özel çözüm y_P üçgeni: Belirsiz Katsayılar vs D-Operatörü vs Parametrelerin Değişimi',
-      'Beş araçlı D-Operatörü oyun kitabı (Seri açılımı ve Teorem 1–4)',
-      'Cauchy–Euler denklemleri (§4.4): x=e^z dönüşümü ve x^k D^k = 𝒟(𝒟−1)⋯ özdeşliği',
-      'On teşhis kartı ve dört usta vize/final kliniği (Örnek 4.30–4.31, Problem 4.36–4.64)'
+      'y_C kök atlası',
+      'y_P yöntem üçgeni',
+      'D-operatörü özeti',
+      'Cauchy–Euler dönüşümü',
+      '10 teşhis kartı'
     ],
     [
-      'Complementary solution y_C atlas: distinct, hyperbolic, complex, and p-fold roots',
-      'Particular solution y_P triad: Undetermined Coefficients vs D-Operator vs Variation of Parameters',
-      'Five-tool D-Operator playbook (Series expansion and Theorems 1–4)',
-      'Cauchy–Euler equations (§4.4): x=e^z transformation and x^k D^k = 𝒟(𝒟−1)⋯ identity',
-      'Ten diagnostic challenge cards and four master exam clinic problems (Examples 4.30–4.31, Problems 4.36–4.64)'
+      'y_C root atlas',
+      'y_P method triad',
+      'D-operator playbook',
+      'Cauchy–Euler transform',
+      '10 diagnostic cards'
     ]
   ),
   notesPlaceholder: text(
@@ -42,15 +42,15 @@ export const linearSummaryLesson = {
     'When scanning the forcing F(x), which term calls for Theorem 1, Theorem 2, Theorem 3, Theorem 4, or Variation of Parameters?'
   ),
   sourceSummary: text(
-    '§§4.4–4.5, s.178–187 (PDF s.196–205, Örnek 4.30–4.31 ve Bölüm 4 Özeti) temelinde kapsamlı bölüm kapanış sentezi.',
-    'Comprehensive chapter-capstone synthesis based on §§4.4–4.5, pp. 178–187 (PDF pp. 196–205, Examples 4.30–4.31 and Chapter 4 Summary).'
+    '4.4–4.5, s.178–187 (PDF s.196–205, Örnek 4.30–4.31 ve Bölüm 4 Özeti) temelinde kapsamlı bölüm kapanış sentezi.',
+    'Comprehensive chapter-capstone synthesis based on 4.4–4.5, pp. 178–187 (PDF pp. 196–205, Examples 4.30–4.31 and Chapter 4 Summary).'
   ),
   modelLimits: text(
     'Teşhis simülatörü Bölüm 4’ün 10 temel yöntemini (3 homojen kök yapısı, 2 belirsiz katsayı kuralı, 4 D-operatörü teoremi ve Cauchy–Euler / Parametrelerin Değişimi) etkileşimli olarak denetler. Cauchy–Euler dönüşümü z = ln x, x > 0 yarı-doğrusu üzerinde tanımlıdır.',
     'The diagnostic simulator interactively evaluates the 10 core methods of Chapter 4 (3 homogeneous root structures, 2 undetermined-coefficient rules, 4 D-operator theorems, and Cauchy–Euler / Variation of Parameters). The Cauchy–Euler substitution z = ln x is defined on the half-line x > 0.'
   ),
   presentation: {
-    clinicEyebrow: text('§4.5 · BÖLÜM 4 KAPANIŞ SENTEZİ · USTA KLİNİK', '§4.5 · CHAPTER 4 CAPSTONE SYNTHESIS · MASTER CLINIC'),
+    clinicEyebrow: text('4.5 · BÖLÜM 4 KAPANIŞ SENTEZİ · USTA KLİNİK', '4.5 · CHAPTER 4 CAPSTONE SYNTHESIS · MASTER CLINIC'),
     lab: text('Doğrusal yöntem seçimi ve Euler teşhis simülatörü', 'Linear method selection & Cauchy–Euler diagnostic simulator'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Katsayıları, kökleri ve zorlama terimini 60 saniyede teşhis et', 'Diagnose coefficients, roots, and forcing terms in 60 seconds'),
@@ -183,8 +183,8 @@ export const linearSummaryLesson = {
       )
     },
     {
-      title: text('Cauchy–Euler tanımı (§4.4)', 'Cauchy–Euler definition (§4.4)'),
-      tag: 'CAUCHY–EULER / §4.4',
+      title: text('Cauchy–Euler tanımı (4.4)', 'Cauchy–Euler definition (4.4)'),
+      tag: 'CAUCHY–EULER / 4.4',
       text: text(
         'Bir diferansiyel denklemin Cauchy–Euler (eş-boyutlu) denklem olmasının temel yapısal şartı nedir?',
         'What is the defining structural condition for an ODE to be a Cauchy–Euler (equidimensional) equation?'
@@ -213,7 +213,7 @@ export const linearSummaryLesson = {
     },
     {
       title: text('Cauchy–Euler ikinci türev dönüşümü', 'Cauchy–Euler second-derivative identity'),
-      tag: 'CAUCHY–EULER / §4.4',
+      tag: 'CAUCHY–EULER / 4.4',
       text: text(
         'x = e^z (z = ln x) ve 𝒟 = d/dz dönüşümü altında x² d²y/dx² (yani x²D²y) ifadesi neye eşittir?',
         'Under the substitution x = e^z (z = ln x) and 𝒟 = d/dz, what does x² d²y/dx² (i.e., x²D²y) equal?'
@@ -242,7 +242,7 @@ export const linearSummaryLesson = {
     },
     {
       title: text('Parametrelerin Değişimi sistem yapısı', 'Variation of Parameters system structure'),
-      tag: 'PARAMETRELERİN DEĞİŞİMİ / §4.3.3',
+      tag: 'PARAMETRELERİN DEĞİŞİMİ / 4.3.3',
       text: text(
         'n. mertebe standart y⁽ⁿ⁾ + ⋯ + a₀(x)y = F(x) denkleminde Parametrelerin Değişimi uygulanırken c₁′(x), …, cₙ′(x) için kurulan doğrusal sistemin sağ taraf sütunu nasıldır?',
         'When applying Variation of Parameters to the standard n-th order ODE y⁽ⁿ⁾ + ⋯ + a₀(x)y = F(x), what is the right-hand side column of the linear system for c₁′(x), …, cₙ′(x)?'

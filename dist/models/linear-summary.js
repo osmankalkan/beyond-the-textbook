@@ -1,9 +1,9 @@
-/** Pure diagnostic catalog and evaluation model for §4.5 linear ODE method selection & Cauchy–Euler reduction synthesis. */
+/** Pure diagnostic catalog and evaluation model for 4.5 linear ODE method selection & Cauchy–Euler reduction synthesis. */
 
 export const LINEAR_METHODS = [
   {
     id: 'char-distinct',
-    badge: '§4.2',
+    badge: '4.2',
     category: 'homogeneous',
     name: {
       tr: 'Ayrık Gerçek / Hiperbolik Kökler',
@@ -13,7 +13,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'char-complex',
-    badge: '§4.2',
+    badge: '4.2',
     category: 'homogeneous',
     name: {
       tr: 'Karmaşık Eşlenik ve Kutupsal Kökler',
@@ -23,7 +23,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'char-repeated',
-    badge: '§4.2',
+    badge: '4.2',
     category: 'homogeneous',
     name: {
       tr: 'Katlı (Tekrarlı) Karakteristik Kökler',
@@ -33,7 +33,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'uc-standard',
-    badge: '§4.3.1',
+    badge: '4.3.1',
     category: 'general-euler',
     name: {
       tr: 'Belirsiz Katsayılar (Tablo 4.1)',
@@ -43,7 +43,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'uc-resonance',
-    badge: '§4.3.1',
+    badge: '4.3.1',
     category: 'general-euler',
     name: {
       tr: 'Belirsiz Katsayılar + x^p Rezonans Çarpanı',
@@ -53,7 +53,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'op-exp-thm1',
-    badge: '§4.3.2',
+    badge: '4.3.2',
     category: 'operator',
     name: {
       tr: 'D-Operatörü Teorem 1 (Üstel Yerine Koyma)',
@@ -63,7 +63,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'op-shift-thm2',
-    badge: '§4.3.2',
+    badge: '4.3.2',
     category: 'operator',
     name: {
       tr: 'D-Operatörü Teorem 2 (Üstel Kaydırma ve Seriler)',
@@ -73,7 +73,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'op-sin-thm3',
-    badge: '§4.3.2',
+    badge: '4.3.2',
     category: 'operator',
     name: {
       tr: 'D-Operatörü Teorem 3 (Sinüzoidal D² → −β²)',
@@ -83,7 +83,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'op-res-thm4',
-    badge: '§4.3.2',
+    badge: '4.3.2',
     category: 'operator',
     name: {
       tr: 'D-Operatörü Teorem 4 (Sıfır Payda / Türev Kuralı)',
@@ -93,7 +93,7 @@ export const LINEAR_METHODS = [
   },
   {
     id: 'variation-euler',
-    badge: '§4.3.3 / §4.4',
+    badge: '4.3.3 / 4.4',
     category: 'general-euler',
     name: {
       tr: 'Parametrelerin Değişimi / Cauchy–Euler (x=e^z)',
@@ -356,7 +356,7 @@ export const LINEAR_CHALLENGE_CARDS = [
       en: 'Variable-Coefficient Cauchy–Euler'
     },
     correctMethod: 'variation-euler',
-    tag: 'CAUCHY–EULER (x = e^z) / §4.4',
+    tag: 'CAUCHY–EULER (x = e^z) / 4.4',
     firstMove: {
       tr: 'Katsayılar x^k D^k eş-boyutlu yapısındadır! x = e^z (z = ln x) ve 𝒟 = d/dz dönüşümüyle x²D² = 𝒟(𝒟 − 1) koy.',
       en: 'Coefficients match the equidimensional x^k D^k form! Substitute x = e^z (z = ln x) and x²D² = 𝒟(𝒟 − 1) where 𝒟 = d/dz.'

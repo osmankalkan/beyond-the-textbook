@@ -1,10 +1,10 @@
-# §6.7 Chapter Summary and Method Navigator
+# 6.7 Chapter Summary and Method Navigator
 
 The Laplace transform is the most comprehensive analytical framework in engineering for ordinary differential equations, initial value problems (IVPs), discontinuous step and shock excitations, periodic waveforms, and foundation boundary value problems.
 
 All theoretical properties, canonical transform pairs, and practical solution workflows presented throughout Chapter 6 of Wei-Chau Xie's textbook are synthesized in this capstone summary module.
 
-## 1. Fundamental Properties of the Laplace Transform (Table 6.3)
+## 1. Fundamental Properties of the Laplace Transform
 
 The core operational theorems of the Laplace transform are:
 

@@ -1,12 +1,12 @@
-# §2.3 Electronic Mail in the Internet (SMTP, RFC 5322, IMAP, and Webmail)
+# 2.3 Electronic Mail in the Internet (SMTP, RFC 5322, IMAP, and Webmail)
 
-> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **§2.3 Electronic Mail in the Internet** (§2.3.1–§2.3.3), **printed pp. 116–122 (PDF pp. 127–133)**; **Figures 2.14–2.16**; **Review Questions R15–R17 (pp. 166–167)** and **Problems P15–P17 (pp. 171–172)**.
+> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **2.3 Electronic Mail in the Internet** (2.3.1–2.3.3), **printed pp. 116–122 (PDF pp. 127–133)**; **Figures 2.14–2.16**; **Review Questions R15–R17 (pp. 166–167)** and **Problems P15–P17 (pp. 171–172)**.
 
 Unlike a live phone call, e-mail is an **asynchronous** communication medium—you send messages whenever convenient, and recipients read them later at their own pace. **If Bob’s laptop is powered off overnight, where does Alice’s message wait? And why can’t Bob’s mail reader use SMTP to fetch his inbox?**
 
 ---
 
-## 1. Three Major Components of Internet E-Mail (§2.3, Figure 2.14)
+## 1. Three Major Components of Internet E-Mail
 
 The Internet mail system has three building blocks:
 1. **User Agents (UAs):** Applications for reading, composing, replying to, and forwarding mail (Microsoft Outlook, Apple Mail, Web-based Gmail, smartphone apps).
@@ -42,12 +42,12 @@ The Internet mail system has three building blocks:
       <text x="524" y="134" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">SMTP</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.14 (printed p. 117, PDF p. 128):</strong> High-level view of the Internet e-mail system: user agents, mail servers (outgoing queue + mailboxes), and SMTP.</figcaption>
+  <figcaption><strong>Figure 2.14:</strong> High-level view of the Internet e-mail system: user agents, mail servers (outgoing queue + mailboxes), and SMTP.</figcaption>
 </figure>
 
 ---
 
-## 2. SMTP (RFC 5321): 7-Bit ASCII, Direct TCP, and Handshaking (§2.3.1, Figure 2.15)
+## 2. SMTP (RFC 5321): 7-Bit ASCII, Direct TCP, and Handshaking
 
 Older than HTTP (original RFC 1982), **SMTP** retains two defining design rules:
 - **No Intermediate Mail Servers:** Even if Alice is in Hong Kong and Bob is in St. Louis, Alice’s mail server opens a **direct TCP connection (port 25)** to Bob’s mail server. If Bob’s server is down, the message waits on Alice’s server—never on a third-party intermediate mail server.
@@ -91,10 +91,10 @@ Here \(k\) is the number of messages pushed sequentially over one **persistent**
       <text x="360" y="174" text-anchor="middle" font-size="9.5" fill="#181a14">Alice UA (1) → Alice’s Server (2) → Direct TCP to Bob’s Server (3–5) → Bob UA (6)</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.15 (printed p. 119, PDF p. 130):</strong> Six-step delivery from Alice to Bob. No intermediate mail servers are used; Alice’s server opens TCP directly to Bob’s server.</figcaption>
+  <figcaption><strong>Figure 2.15:</strong> Six-step delivery from Alice to Bob. No intermediate mail servers are used; Alice’s server opens TCP directly to Bob’s server.</figcaption>
 </figure>
 
-### SMTP Handshake Dialogue vs. HTTP Framing (§2.3.1, Problem P16)
+### SMTP Handshake Dialogue vs. HTTP Framing (2.3.1, Problem P16)
 
 Connecting via `telnet hamburger.edu 25` triggers a `220` greeting; the client issues five core commands—**`HELO`**, **`MAIL FROM:`**, **`RCPT TO:`**, **`DATA`** (server replies `354`), and **`QUIT`** (`221`)—ending the message body with an isolated period on its own line (**`CRLF.CRLF`**).
 
@@ -102,7 +102,7 @@ Connecting via `telnet hamburger.edu 25` triggers a `220` greeting; the client i
 
 ---
 
-## 3. RFC 5322 Mail Format vs. SMTP Commands (§2.3.2, Problems P15 & P17)
+## 3. RFC 5322 Mail Format vs. SMTP Commands
 
 A classic exam trap confuses **SMTP envelope commands** with **RFC 5322 message headers**:
 - **`MAIL FROM:` and `RCPT TO:` (RFC 5321):** Part of the SMTP handshaking protocol (the outer envelope).
@@ -127,12 +127,12 @@ A classic exam trap confuses **SMTP envelope commands** with **RFC 5322 message 
       <text x="536" y="135" text-anchor="middle" font-size="9.5" fill="#181a14">&lt;blank CRLF&gt; + 7-bit ASCII Body</text>
     </svg>
   </div>
-  <figcaption><strong>SMTP Envelope (RFC 5321) vs. Message Headers (RFC 5322, printed p. 121):</strong> Despite similar keywords, <code>MAIL FROM:</code> is a protocol handshake command while <code>From:</code> is a header line inside the message (Problem P15).</figcaption>
+  <figcaption><strong>SMTP Envelope (RFC 5321) vs. Message Headers (RFC 5322):</strong> Despite similar keywords, <code>MAIL FROM:</code> is a protocol handshake command while <code>From:</code> is a header line inside the message (Problem P15).</figcaption>
 </figure>
 
 ---
 
-## 4. Mail Access Protocols: Push vs. Pull — IMAP and HTTP (§2.3.3, Figure 2.16)
+## 4. Mail Access Protocols: Push vs. Pull — IMAP and HTTP
 
 Bob’s mail server stays always on to catch incoming mail, while Bob checks his inbox intermittently from his phone or laptop. **Why can’t Bob’s user agent use SMTP to retrieve messages from his mail server?**
 - Because **SMTP is a push protocol**, whereas retrieving mail from a mailbox is a **pull operation**!
@@ -171,12 +171,12 @@ Bob’s mail server stays always on to catch incoming mail, while Bob checks his
       <text x="545" y="112" text-anchor="middle" font-size="8.5" fill="#181a14">(Pull)</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.16 (printed p. 122, PDF p. 133):</strong> E-mail protocols and communicating entities. The two-step relay lets Alice’s server retry when Bob’s server is unreachable, while Bob retrieves mail via HTTP or IMAP (pull).</figcaption>
+  <figcaption><strong>Figure 2.16:</strong> E-mail protocols and communicating entities. The two-step relay lets Alice’s server retry when Bob’s server is unreachable, while Bob retrieves mail via HTTP or IMAP (pull).</figcaption>
 </figure>
 
 ---
 
-> **EXAM SUMMARY — 4 Golden Rules for §2.3:**
+> **EXAM SUMMARY — 4 Golden Rules for 2.3:**
 > 1. **SMTP = Push (Port 25), HTTP/IMAP = Pull:** A user agent cannot use SMTP to pull messages from its mailbox.
 > 2. **Direct TCP Relay:** Sender’s mail server opens TCP directly to recipient’s mail server—no intermediate mail servers.
 > 3. **7-Bit ASCII & `CRLF.CRLF`:** Binary attachments must be Base64-encoded (~33.3% size increase) and messages end with an isolated period.

@@ -1,4 +1,4 @@
-# §6.1 The Laplace Transform: Definition, Properties, and Elementary Transform Table
+# 6.1 The Laplace Transform: Definition, Properties, and Elementary Transform Table
 
 Differential equations model engineering dynamics—such as vibrations, electric circuits, heat conduction, and fluid transport—in the time domain (\(t\)). However, when dealing with constant-coefficient derivative terms, discontinuous forcing functions, or impulsive loads, traditional time-domain methods and complementary-particular solution splits often become cumbersome.
 
@@ -28,7 +28,7 @@ The parameter \(s_0\) is known as the **exponential order** (or **abscissa of co
 
 ---
 
-## 2. Elementary Transforms (Example 6.1)
+## 2. Elementary Transforms
 
 ### 2.1 Constant Function: \(f(t) = 1\)
 

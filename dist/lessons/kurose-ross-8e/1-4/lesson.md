@@ -1,8 +1,8 @@
-# §1.4 İletim Gecikmesi, Yayılma Gecikmesi ve Store-and-Forward Paket Anahtarlama
+# 1.4 İletim Gecikmesi, Yayılma Gecikmesi ve Store-and-Forward Paket Anahtarlama
 
 İnternet üzerindeki bir istemciden sunucuya bir mesaj gönderdiğimizde, verinin hedefe "anında" ve "tek parça" ulaştığını hissederiz. Gerçekte ise uygulama katmanı mesajı **paket** (*packet*) adı verilen daha küçük veri bloklarına bölünür ve her paket, kaynak ile hedef arasındaki **iletişim bağlantıları** (*communication links*) ile **paket anahtarlarından** (*packet switches* — yönlendiriciler ve katman-2 anahtarlar) geçerek ilerler.
 
-Kurose ve Ross’un *Computer Networking: A Top-Down Approach* (8. Baskı) kitabının **§1.3.1 (Packet Switching, s.23–26)** ve **§1.4 (Delay, Loss, and Throughput in Packet-Switched Networks, s.35–46)** bölümlerini birleştiren bu derste şu beş temel soruyu yanıtlayacağız:
+Kurose ve Ross’un *Computer Networking: A Top-Down Approach* (8. Baskı) kitabının **1.3.1 (Packet Switching, s.23–26)** ve **1.4 (Delay, Loss, and Throughput in Packet-Switched Networks, s.35–46)** bölümlerini birleştiren bu derste şu beş temel soruyu yanıtlayacağız:
 
 1. **İletim gecikmesi (\(d_{\mathrm{trans}} = L/R\))** ile **yayılma gecikmesi (\(d_{\mathrm{prop}} = d/v\))** arasındaki fiziksel fark nedir ve bant genişliğini (\(R\)) artırmak bir bitin kablodaki yürüyüş hızını neden değiştirmez?
 2. Bir yönlendiricinin **store-and-forward (depola ve ilet)** çalışması ne demektir ve uçtan uca gecikmeyi nasıl etkiler?
@@ -82,7 +82,7 @@ $$ d_{\mathrm{nodal}} = d_{\mathrm{proc}} + d_{\mathrm{queue}} + d_{\mathrm{tran
     <text x="595" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text,#1e293b)">4. Yayılma (d/v)</text>
     <text x="595" y="205" text-anchor="middle" font-size="10" fill="var(--muted-ink,#52634c)">Kabloda ışık hızı</text>
   </svg>
-  <figcaption><strong>Şekil 1.16 Uyarlaması (basılı s.36, PDF s.47):</strong> Yönlendirici A’da toplam düğüm gecikmesinin dört fiziksel aşaması. İletim gecikmesi (L/R) çıkış kapısında bitleri kabloya serileştirme süresiyken, yayılma gecikmesi (d/v) kabloya çıkmış bitin Yönlendirici B’ye ulaşma süresidir.</figcaption>
+  <figcaption><strong>Şekil 1.16:</strong> Yönlendirici A’da toplam düğüm gecikmesinin dört fiziksel aşaması. İletim gecikmesi (L/R) çıkış kapısında bitleri kabloya serileştirme süresiyken, yayılma gecikmesi (d/v) kabloya çıkmış bitin Yönlendirici B’ye ulaşma süresidir.</figcaption>
 </figure>
 
 > **ZİHİN MODELİ:** **İletim gecikmesi (\(L/R\))**, dar bir turnikeden \(L\) kişilik bir grubun **tek sıra hâlinde geçip otoyola adım atması** için gereken süredir; turnikenin kapasitesine (\(R\)) ve gruptaki kişi sayısına (\(L\)) bağlıdır. **Yayılma gecikmesi (\(d/v\))** ise turnikeden çıkan **tek bir kişinin** otoyol boyunca \(d\) kilometre yürüyüp karşı gişeye ulaşma süresidir; yalnızca yolun uzunluğuna (\(d\)) ve yürüme hızına (\(v\)) bağlıdır.
@@ -163,7 +163,7 @@ Peki otoyoldaki araçlar çok daha hızlı (\(v = 1000\text{ km/h} \implies d_{\
     <polygon points="596,60 604,55 604,65" fill="#059669"/>
     <text x="646" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">100 km →</text>
   </svg>
-  <figcaption><strong>Şekil 1.17 Uyarlaması (basılı s.38, PDF s.49):</strong> Karavan ve gişe analojisi. Gişenin karavanı otoyola çıkarma süresi iletim gecikmesine (L/R = 2 dk), bir aracın iki gişe arasındaki 100 km otoyolu katetme süresi ise yayılma gecikmesine (d/v = 60 dk) karşılık gelir.</figcaption>
+  <figcaption><strong>Şekil 1.17:</strong> Karavan ve gişe analojisi. Gişenin karavanı otoyola çıkarma süresi iletim gecikmesine (L/R = 2 dk), bir aracın iki gişe arasındaki 100 km otoyolu katetme süresi ise yayılma gecikmesine (d/v = 60 dk) karşılık gelir.</figcaption>
 </figure>
 
 > **PRATİK KONTROL:** Gönderici \(t = 0\) anında iletime başladığında son bit göndericiyi \(t = d_{\mathrm{trans}}\) anında terk eder. İlk bit ise alıcıya \(t = d_{\mathrm{prop}}\) anında varır.
@@ -211,14 +211,14 @@ Bant genişliği \(R\) arttığında bitler kabloda daha hızlı koşmaz; **bitl
     </g>
     <text x="360" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">Aynı yayılma hızı v ve aynı d_prop = d/v; ancak aynı kablo kesitine 500 kat daha fazla bit (BDP = R · d_prop) sığar</text>
   </svg>
-  <figcaption><strong>Boru Hacmi (BDP) ve Fiziksel Bit Genişliği (Problem P25–P27, basılı s.74):</strong> İletim hızı R arttığında sinyalin yayılma hızı v değişmez; bitler kabloya daha sık aralıklarla basıldığı için her bir bitin fiziksel uzunluğu (w_bit = v/R) kısalır ve borudaki uçuş hâlindeki bit kapasitesi (BDP = R · d_prop) artar.</figcaption>
+  <figcaption><strong>Boru Hacmi (BDP) ve Fiziksel Bit Genişliği (Problem P25–P27):</strong> İletim hızı R arttığında sinyalin yayılma hızı v değişmez; bitler kabloya daha sık aralıklarla basıldığı için her bir bitin fiziksel uzunluğu (w_bit = v/R) kısalır ve borudaki uçuş hâlindeki bit kapasitesi (BDP = R · d_prop) artar.</figcaption>
 </figure>
 
 ---
 
 ## 4. Store-and-Forward Paket Anahtarlama ve Boru Hattı (Pipelining)
 
-Modern yönlendiricilerin büyük çoğunluğu **store-and-forward (depola ve ilet)** ilkesiyle çalışır (**§1.3.1, Şekil 1.11, basılı s.23–24, PDF s.34–35**).
+Modern yönlendiricilerin büyük çoğunluğu **store-and-forward (depola ve ilet)** ilkesiyle çalışır (**1.3.1, Şekil 1.11, basılı s.23–24, PDF s.34–35**).
 
 ### 4.1 Store-and-Forward Kuralı Nedir?
 
@@ -263,7 +263,7 @@ Yönlendirici, gelen bir paketin **tamamını** (ilk bitten son bite kadar tüm 
     <path d="M598 84 L626 84 L634 94 L590 94 Z" fill="#64748b"/>
     <text x="612" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="var(--text,#1e293b)">Alıcı (Hedef)</text>
   </svg>
-  <figcaption><strong>Şekil 1.11 Uyarlaması (basılı s.24, PDF s.35):</strong> Store-and-forward paket anahtarlama. Gönderici Paket 1’in bir kısmını göndermiş ve ilk bitler yönlendiriciye ulaşmıştır; ancak yönlendirici, Paket 1’in son bitini de alıp tamponda birleştirmeden çıkış bağlantısına iletime başlayamaz.</figcaption>
+  <figcaption><strong>Şekil 1.11:</strong> Store-and-forward paket anahtarlama. Gönderici Paket 1’in bir kısmını göndermiş ve ilk bitler yönlendiriciye ulaşmıştır; ancak yönlendirici, Paket 1’in son bitini de alıp tamponda birleştirmeden çıkış bağlantısına iletime başlayamaz.</figcaption>
 </figure>
 
 ### 4.2 Tek Paket İçin \(N\) Bağlantılı Uçtan Uca Gecikme
@@ -308,7 +308,7 @@ Bu formülün fiziksel okuması çok berraktır:
 
 ---
 
-## 5. Mesaj Bölütleme (Message Segmentation, Şekil 1.27 & Problem P31)
+## 5. Mesaj Bölütleme
 
 Büyük bir uygulama mesajını (\(F\) bit) neden tek bir dev paket olarak göndermek yerine her biri \(L = F/P\) bitlik \(P\) küçük pakete böleriz? **Şekil 1.27 (basılı s.75, PDF s.86)** ve **Problem P31** üzerinden karşılaştıralım (\(F = 10^6\), \(N = 3\), \(R = 5 \times 10^6\), \(d_{\mathrm{prop}} = 0\)):
 
@@ -368,14 +368,14 @@ $$ \frac{T_{\mathrm{seg}}}{T_{\mathrm{single}}} = \frac{N + P - 1}{N \cdot P} = 
     <rect x="625" y="152" width="44" height="30" rx="4" fill="#334155"/><rect x="629" y="156" width="36" height="22" rx="2" fill="#94a3b8"/>
     <text x="647" y="204" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--text,#1e293b)">Hedef</text>
   </svg>
-  <figcaption><strong>Şekil 1.27 Uyarlaması (basılı s.75, PDF s.86, Problem P31):</strong> (a) Bölütlemesiz aktarımda her anahtar tüm mesajın bitmesini bekler. (b) Mesaj küçük paketlere bölündüğünde boru hattı (pipelining) devreye girer: 2. anahtar P1’i hedefe, 1. anahtar P2’yi 2. anahtara, kaynak ise P3’ü 1. anahtara aynı anda iletir.</figcaption>
+  <figcaption><strong>Şekil 1.27:</strong> (a) Bölütlemesiz aktarımda her anahtar tüm mesajın bitmesini bekler. (b) Mesaj küçük paketlere bölündüğünde boru hattı (pipelining) devreye girer: 2. anahtar P1’i hedefe, 1. anahtar P2’yi 2. anahtara, kaynak ise P3’ü 1. anahtara aynı anda iletir.</figcaption>
 </figure>
 
 ---
 
 ## 6. Darboğaz Bağlantı (Bottleneck Link), Verim (Throughput) ve Kuyruk Birikimi
 
-Gerçek ağlarda bir yol üzerindeki tüm bağlantıların iletim hızı aynı değildir (**§1.4.4, Şekil 1.19–1.20, basılı s.44–46**). Sunucu ile istemci arasındaki \(N\) bağlantının hızları \(R_1, R_2, \ldots, R_N\) olduğunda, başka trafik yoksa uçtan uca **verim (throughput)** en yavaş bağlantının (**darboğaz bağlantı / bottleneck link**) hızına eşittir:
+Gerçek ağlarda bir yol üzerindeki tüm bağlantıların iletim hızı aynı değildir (**1.4.4, Şekil 1.19–1.20, basılı s.44–46**). Sunucu ile istemci arasındaki \(N\) bağlantının hızları \(R_1, R_2, \ldots, R_N\) olduğunda, başka trafik yoksa uçtan uca **verim (throughput)** en yavaş bağlantının (**darboğaz bağlantı / bottleneck link**) hızına eşittir:
 
 $$ R_{\mathrm{throughput}} = \min\{R_1, R_2, \ldots, R_N\} $$
 
@@ -431,7 +431,7 @@ $$ d_{\mathrm{queue},p} = (p - 1)\left(\frac{L}{R_2} - \frac{L}{R_1}\right), \qq
     <rect x="646" y="70" width="42" height="28" rx="4" fill="#334155"/><rect x="650" y="74" width="34" height="20" rx="2" fill="#94a3b8"/>
     <text x="667" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text,#1e293b)">Hedef E</text>
   </svg>
-  <figcaption><strong>Şekil 1.12 &amp; 1.19 Uyarlaması (basılı s.25 ve s.44, PDF s.36 ve s.55):</strong> Hızlı giriş bağlantılarından (100 Mbps) daha yavaş bir darboğaz çıkış bağlantısına (15 Mbps) geçişte paketler yönlendiricinin çıkış tamponunda kuyruk oluşturur. Uçtan uca verim darboğaz hızı olan min{R₁, R₂} değerini aşamaz.</figcaption>
+  <figcaption><strong>Şekil 1.12 &amp; 1.19:</strong> Hızlı giriş bağlantılarından (100 Mbps) daha yavaş bir darboğaz çıkış bağlantısına (15 Mbps) geçişte paketler yönlendiricinin çıkış tamponunda kuyruk oluşturur. Uçtan uca verim darboğaz hızı olan min{R₁, R₂} değerini aşamaz.</figcaption>
 </figure>
 
 > **BAĞIMSIZ DOĞRULAMA:** Laboratuvarda **"Darboğaz & Kuyruk (R₁ > R₂)"** hazır ayarını (\(R_1 = 6 \times 10^6 \implies d_{\mathrm{trans},1} = 2\text{ ms}\), \(R_2 = 2 \times 10^6 \implies d_{\mathrm{trans},2} = 6\text{ ms}\)) seçtiğinde, 1., 2., 3. ve 4. paketlerin yönlendirici kuyruğunda sırasıyla \(0\text{ ms}\), \(4\text{ ms}\), \(8\text{ ms}\) ve \(12\text{ ms}\) beklediğini hem uzay-zaman diyagramında hem de olay kaydında doğrudan doğrulayabilirsin.
@@ -442,6 +442,6 @@ $$ d_{\mathrm{queue},p} = (p - 1)\left(\frac{L}{R_2} - \frac{L}{R_1}\right), \qq
 
 $$ I = \frac{La}{R} $$
 
-\(I>1\) sürerse sınırsız kuyruk büyür. Gerçek bir çıkış tamponu dolduğunda gelen paket düşebilir. \(I<1\) olsa da kısa bir patlama tamponu doldurabilir. Örneğin aynı anda 8 paket gelirse ve boş çıkış birini hemen işleme alıp 4’ünü bekletebiliyorsa 3 paket düşer. Gelişlerin zamana dağılışı bu hesabın parçasıdır. §1.3’te patlamanın kuyruğunu adım adım inceleyebilirsin.
+\(I>1\) sürerse sınırsız kuyruk büyür. Gerçek bir çıkış tamponu dolduğunda gelen paket düşebilir. \(I<1\) olsa da kısa bir patlama tamponu doldurabilir. Örneğin aynı anda 8 paket gelirse ve boş çıkış birini hemen işleme alıp 4’ünü bekletebiliyorsa 3 paket düşer. Gelişlerin zamana dağılışı bu hesabın parçasıdır. 1.3’te patlamanın kuyruğunu adım adım inceleyebilirsin.
 
 **Traceroute** ölçümünde her satır, ilgili ara düğümden dönen yanıtın gidiş-dönüş süresini gösterir. Örneğin iki satırda 12 ms ve 18 ms görmek, aradaki bağlantının tek yön gecikmesinin 6 ms olduğunu göstermez. Yanıt yolu, kuyruk ve işleme farklı olabilir. Yanıt alınmayan bir satır da tek başına sonraki hedeflerin erişilemez olduğunu kanıtlamaz.

@@ -1,12 +1,12 @@
-# §2.4 DNS—The Internet’s Directory Service (Hierarchy, Caching, Records, and Security)
+# 2.4 DNS—The Internet’s Directory Service (Hierarchy, Caching, Records, and Security)
 
-> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **§2.4 DNS—The Internet’s Directory Service** (§2.4.1–§2.4.3), **printed pp. 122–136 (PDF pp. 133–147)**; **Figures 2.17–2.21**; **Review Questions R19–R20 (p. 167)** and **Problems P18–P21 (pp. 172–173)**.
+> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **2.4 DNS—The Internet’s Directory Service** (2.4.1–2.4.3), **printed pp. 122–136 (PDF pp. 133–147)**; **Figures 2.17–2.21**; **Review Questions R19–R20 (p. 167)** and **Problems P18–P21 (pp. 172–173)**.
 
 Humans prefer mnemonic **hostnames** like `www.someschool.edu`, whereas routers process fixed-length, hierarchically structured **IP addresses** (`121.7.106.83`). **How does your browser translate a name into an IP within milliseconds—and why doesn’t a single server crash take down the entire Internet?**
 
 ---
 
-## 1. Services Provided by DNS (§2.4.1)
+## 1. Services Provided by DNS
 
 The **Domain Name System (DNS, RFC 1034 / 1035)** is both (1) a **distributed database** implemented in a hierarchy of DNS servers and (2) an **application-layer protocol** running over **UDP port 53**. Beyond hostname-to-IP translation (`gethostbyname()`), DNS provides:
 - **Host Aliasing:** A canonical hostname like `relay1.west-coast.enterprise.com` can have short aliases such as `www.enterprise.com` via **`CNAME`** records.
@@ -15,7 +15,7 @@ The **Domain Name System (DNS, RFC 1034 / 1035)** is both (1) a **distributed da
 
 ---
 
-## 2. Distributed Hierarchy, Recursive vs. Iterative Queries, and Caching (§2.4.2, Figures 2.17–2.20)
+## 2. Distributed Hierarchy, Recursive vs. Iterative Queries, and Caching
 
 A single centralized DNS server would fail as a single point of failure, buckle under query volume, and incur global distance delays. DNS solves scaling with a **three-tier hierarchy**:
 1. **Root DNS Servers:** Over **1,000** instances of **13** logical root servers managed by 12 organizations (**Figure 2.18**), returning TLD server IPs.
@@ -54,7 +54,7 @@ A single centralized DNS server would fail as a single point of failure, buckle 
       <line x1="575" y1="116" x2="638" y2="144" stroke="#334155" stroke-width="1.6"/>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.17 (printed p. 127, PDF p. 138):</strong> Portion of the distributed DNS hierarchy. No single server stores all Internet mappings.</figcaption>
+  <figcaption><strong>Figure 2.17:</strong> Portion of the distributed DNS hierarchy. No single server stores all Internet mappings.</figcaption>
 </figure>
 
 > **MENTAL MODEL — Iterative vs. Recursive Message Count (Figures 2.19–2.20):**
@@ -94,12 +94,12 @@ On a cold cache with a single authoritative tier (\(H_{\mathrm{servers}} = 3\): 
       <text x="459" y="144" text-anchor="middle" font-size="8.5" font-weight="700" fill="#181a14">6–7. Auth</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.19 (printed p. 129, PDF p. 140):</strong> One recursive query plus three iterative steps = 8 DNS messages. An all-recursive chain (Figure 2.20) also sends 8 messages but burdens Root/TLD servers.</figcaption>
+  <figcaption><strong>Figure 2.19:</strong> One recursive query plus three iterative steps = 8 DNS messages. An all-recursive chain (Figure 2.20) also sends 8 messages but burdens Root/TLD servers.</figcaption>
 </figure>
 
 ---
 
-## 3. Resource Records (RRs) & DNS Message Format (§2.4.3, Figure 2.21)
+## 3. Resource Records (RRs) & DNS Message Format
 
 Every entry in the distributed DNS database is a four-tuple **Resource Record (RR)**: `(Name, Value, Type, TTL)`:
 
@@ -131,12 +131,12 @@ Every entry in the distributed DNS database is a four-tuple **Resource Record (R
       <text x="635" y="42" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">12 bytes</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.21 (printed p. 133, PDF p. 144):</strong> Common format shared by DNS query and reply messages.</figcaption>
+  <figcaption><strong>Figure 2.21:</strong> Common format shared by DNS query and reply messages.</figcaption>
 </figure>
 
 ---
 
-> **EXAM SUMMARY — 4 Golden Rules for §2.4:**
+> **EXAM SUMMARY — 4 Golden Rules for 2.4:**
 > 1. **UDP Port 53:** DNS runs over UDP on port 53.
 > 2. **1 Recursive + 3 Iterative (8 Messages):** Intermediate NS raises it to **10 messages**; cached TLD drops it to **6**; cached hostname drops it to **2**.
 > 3. **RR Types (`A`, `NS`, `CNAME`, `MX`):** Web and mail servers can share `foo.com` because mail queries `MX` while Web queries `CNAME`/`A` (**R19**).

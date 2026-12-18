@@ -1,16 +1,16 @@
-# §1.2 The Network Edge: Access Networks and Physical Media
+# 1.2 The Network Edge: Access Networks and Physical Media
 
-> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **§1.2 The Network Edge** (§1.2.1 Access Networks, §1.2.2 Physical Media), **printed pp. 9–22 (PDF pp. 20–33)**; **Figures 1.3–1.9** and **Review Questions R4–R9 (printed p. 66, PDF p. 77)**.
+> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **1.2 The Network Edge** (1.2.1 Access Networks, 1.2.2 Physical Media), **printed pp. 9–22 (PDF pp. 20–33)**; **Figures 1.3–1.9** and **Review Questions R4–R9 (printed p. 66, PDF p. 77)**.
 
 End systems (clients, servers, and datacenters) sitting at the **network edge** connect to the global Internet core through **access networks**. An access network physically connects an end system to the **first router (the edge router)** on a path from that end system to any other distant end system.
 
 In this lesson we explore two core engineering questions visually:
-1. **Access Networks (§1.2.1):** How do home, enterprise, and mobile devices reach the edge router? Which technologies provide a **dedicated** line versus a **shared** medium?
-2. **Physical Media (§1.2.2):** Which **guided** and **unguided** physical media carry bits as electromagnetic waves or optical pulses?
+1. **Access Networks (1.2.1):** How do home, enterprise, and mobile devices reach the edge router? Which technologies provide a **dedicated** line versus a **shared** medium?
+2. **Physical Media (1.2.2):** Which **guided** and **unguided** physical media carry bits as electromagnetic waves or optical pulses?
 
 ---
 
-## 1. Home Access I: DSL and Frequency-Division Multiplexing (§1.2.1, Figure 1.5)
+## 1. Home Access I: DSL and Frequency-Division Multiplexing
 
 **DSL (Digital Subscriber Line)** uses a residence’s existing twisted-pair telephone line to connect directly to a **DSLAM** (*Digital Subscriber Line Access Multiplexer*) in the local telephone company’s central office (**CO**).
 
@@ -43,12 +43,12 @@ In this lesson we explore two core engineering questions visually:
     <polygon points="630,88 621,83 621,93" fill="#0f766e"/>
     <rect x="632" y="66" width="72" height="44" rx="8" fill="#1e293b"/><text x="668" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">Internet</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.5 (printed p. 13, PDF p. 24):</strong> DSL access architecture. A home splitter separates voice and data signals; each residence has a dedicated twisted-pair telephone line to the central office DSLAM.</figcaption>
+  <figcaption><strong>Figure 1.5:</strong> DSL access architecture. A home splitter separates voice and data signals; each residence has a dedicated twisted-pair telephone line to the central office DSLAM.</figcaption>
 </figure>
 
 ---
 
-## 2. Home Access II: HFC Cable — A Shared Broadcast Medium (§1.2.1, Figure 1.6)
+## 2. Home Access II: HFC Cable — A Shared Broadcast Medium
 
 Cable Internet uses the cable television infrastructure. Fiber optics run from the **cable head end** to neighborhood junctions (**fiber nodes**), and traditional **coaxial cable** fans out to 500–5,000 homes—hence **HFC (Hybrid Fiber Coax)**. At the head end, the **CMTS** (*Cable Modem Termination System*) plays the role analogous to DSL’s DSLAM (DOCSIS 2.0: 40/30 Mbps; DOCSIS 3.0: up to 1.2 Gbps down / 100 Mbps up).
 
@@ -83,12 +83,12 @@ $$ R_{\mathrm{user}} = \frac{R_{\mathrm{down}}}{N_{\mathrm{active}}} $$
     <rect x="20" y="160" width="682" height="22" rx="5" fill="#fef3c7" stroke="#f59e0b"/>
     <text x="361" y="175" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">Downstream: CMTS is sole sender (no collisions) · Upstream: Shared by homes (distributed multiple access required)</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.6 (printed p. 14, PDF p. 25):</strong> Hybrid Fiber-Coaxial (HFC) access network. Homes share a common coaxial broadcast channel, so simultaneous downloads divide available downstream capacity.</figcaption>
+  <figcaption><strong>Figure 1.6:</strong> Hybrid Fiber-Coaxial (HFC) access network. Homes share a common coaxial broadcast channel, so simultaneous downloads divide available downstream capacity.</figcaption>
 </figure>
 
 ---
 
-## 3. FTTH (Fiber to the Home — PON) and Enterprise Ethernet LAN (§1.2.1, Figures 1.7–1.8)
+## 3. FTTH (Fiber to the Home — PON) and Enterprise Ethernet LAN
 
 **FTTH (Fiber to the Home)** provides an optical fiber path from the central office directly to homes at gigabits/second rates. The dominant distribution architecture is **PON (Passive Optical Network)**:
 - Each home’s **ONT** (*Optical Network Terminator*) connects via dedicated fiber to a neighborhood **optical splitter** (typically <100 homes), which shares a single optical fiber to the **OLT** (*Optical Line Terminator*) in the telco’s central office.
@@ -128,12 +128,12 @@ $$ R_{\mathrm{user}} = \frac{R_{\mathrm{down}}}{N_{\mathrm{active}}} $$
     <text x="654" y="98" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">Inst.</text>
     <text x="654" y="112" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">Router → ISP</text>
   </svg>
-  <figcaption><strong>Adapted from Figures 1.7 &amp; 1.8 (printed pp. 16–17, PDF pp. 27–28):</strong> Left: FTTH Passive Optical Network (ONT → Optical Splitter → OLT). Right: Enterprise Ethernet LAN providing 100 Mbps–10 Gbps switched twisted-pair access.</figcaption>
+  <figcaption><strong>Figures 1.7 &amp; 1.8:</strong> Left: FTTH Passive Optical Network (ONT → Optical Splitter → OLT). Right: Enterprise Ethernet LAN providing 100 Mbps–10 Gbps switched twisted-pair access.</figcaption>
 </figure>
 
 ---
 
-## 4. A Typical Home Network & Wireless Access: WiFi (802.11) vs. 4G/5G (§1.2.1, Figure 1.9)
+## 4. A Typical Home Network & Wireless Access: WiFi vs. 4G/5G
 
 Modern home networks combine residential broadband (Cable/DSL/FTTH modem) with a **WiFi (IEEE 802.11)** wireless access point and wired Ethernet:
 - **Wireless LAN (WiFi — 802.11):** Operates within a **few tens of meters** of the access point at shared speeds exceeding 100 Mbps.
@@ -162,12 +162,12 @@ Modern home networks combine residential broadband (Cable/DSL/FTTH modem) with a
     <rect x="622" y="72" width="66" height="44" rx="6" fill="#0f766e"/><text x="655" y="98" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">Base Stn</text>
     <text x="603" y="142" text-anchor="middle" font-size="9.5" fill="var(--muted-ink,#52634c)">4G: ~60 Mbps · 5G: much higher</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.9 (printed p. 18, PDF p. 29):</strong> A typical home network combines a broadband modem, router, and WiFi access point; outdoors, smartphones use wide-area 4G/5G cellular base stations spanning tens of kilometers.</figcaption>
+  <figcaption><strong>Figure 1.9:</strong> A typical home network combines a broadband modem, router, and WiFi access point; outdoors, smartphones use wide-area 4G/5G cellular base stations spanning tens of kilometers.</figcaption>
 </figure>
 
 ---
 
-## 5. Physical Media: Guided vs. Unguided Media (§1.2.2)
+## 5. Physical Media: Guided vs. Unguided Media
 
 As a bit travels from source to destination, it passes through a sequence of transmitter–receiver pairs, propagating as electromagnetic waves or optical pulses across a physical medium. Physical media fall into two categories:
 
@@ -206,7 +206,7 @@ $$ d_{\mathrm{prop,sat}} \approx \frac{2 h}{c} $$
     <rect x="380" y="132" width="310" height="34" rx="6" fill="#e0f2fe" stroke="#0284c7"/>
     <text x="392" y="153" font-size="10.5" font-weight="700" fill="#0369a1">LEO Satellite: Low orbit (~550 km) · Low propagation delay</text>
   </svg>
-  <figcaption><strong>Physical Media Comparison (§1.2.2, printed pp. 18–21, PDF pp. 29–32):</strong> Because installation labor often outweighs cable material cost, builders frequently pull twisted pair, coax, and fiber together.</figcaption>
+  <figcaption><strong>Physical Media Comparison:</strong> Because installation labor often outweighs cable material cost, builders frequently pull twisted pair, coax, and fiber together.</figcaption>
 </figure>
 
 $$ T_{\mathrm{transfer}} = \frac{8 \cdot F_{\mathrm{MB}}}{R_{\mathrm{eff}}} $$

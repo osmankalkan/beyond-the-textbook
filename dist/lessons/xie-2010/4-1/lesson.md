@@ -1,6 +1,6 @@
-# §4.1 · Genel doğrusal adi diferansiyel denklemler
+# 4.1 · Genel doğrusal adi diferansiyel denklemler
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §4.1, basılı s.140–142 / PDF s.158–160. Örnek 4.1. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 4.1, basılı s.140–142 / PDF s.158–160. Örnek 4.1. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 

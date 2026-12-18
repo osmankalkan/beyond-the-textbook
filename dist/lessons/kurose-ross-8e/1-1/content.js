@@ -26,18 +26,18 @@ export const internetAnatomyLesson = {
   downloadName: text('1-1-internet-nedir.md', '1-1-what-is-the-internet.md'),
   highlights: text(
     [
-      'Somut bileşenler tanımı: uç sistemler (hosts), bağlantılar, paket anahtarları (Şekil 1.1)',
-      'Paket bölümleme, başlık ek yükü (K·H) ve protokol verimliliği (η)',
-      'ISP hiyerarşisi (erişim → bölgesel → küresel) ve standartlar (IETF RFC vs IEEE 802)',
-      'Hizmetler tanımı: dağıtık uygulamalar yalnız uç sistemlerde çalışır, soket arayüzü',
-      'Protokolün üç sütunu: biçim (format), sıra (order) ve olay/eylemler (Şekil 1.2)'
+      'İnternet’in temel parçaları',
+      'Paketleme ve başlık yükü',
+      'ISP hiyerarşisi ve standartlar',
+      'Uç sistemler ve soketler',
+      'Protokolün üç kuralı'
     ],
     [
-      'Nuts-and-bolts description: end systems (hosts), links, packet switches (Figure 1.1)',
-      'Packet segmentation, header overhead (K·H), and protocol efficiency (η)',
-      'ISP hierarchy (access → regional → global) and standards (IETF RFCs vs. IEEE 802)',
-      'Services description: distributed applications run only on end systems, socket interface',
-      'Three pillars of a protocol: format, order, and actions on events (Figure 1.2)'
+      'Core pieces of the Internet',
+      'Packetizing and headers',
+      'ISP tiers and standards',
+      'End systems and sockets',
+      'Three rules of a protocol'
     ]
   ),
   notesPlaceholder: text(
@@ -45,17 +45,17 @@ export const internetAnatomyLesson = {
     'E.g., Why is a Web server classified as an end system? Why don’t core routers run user applications? How do IETF and IEEE 802 differ?'
   ),
   sourceSummary: text(
-    'James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), §1.1 What Is the Internet? (§1.1.1–§1.1.3, basılı s. 2–9, PDF s. 13–20; Şekil 1.1 s. 3 / PDF s. 14 ve Şekil 1.2 s. 7 / PDF s. 18; Bölüm 1 Tekrar Soruları R1–R3, basılı s. 66 / PDF s. 77) temelinde hazırlanmış özgün çift dilli öğrenme modülüdür. Kaynak PDF şekilleri private/book/ altında yerel referans olarak tutulur; ders notu ve laboratuvardaki tüm diyagramlar özgün SVG uyarlamalarıdır.',
-    'Original bilingual learning module based on James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), §1.1 What Is the Internet? (§1.1.1–§1.1.3, printed pp. 2–9, PDF pp. 13–20; Figure 1.1 p. 3 / PDF p. 14 and Figure 1.2 p. 7 / PDF p. 18; Chapter 1 Review Questions R1–R3, printed p. 66 / PDF p. 77). Source PDF figures are retained locally under private/book/ for reference; all lesson and lab visuals are original SVG adaptations.'
+    'James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), 1.1 What Is the Internet? (1.1.1–1.1.3, basılı s. 2–9, PDF s. 13–20; Şekil 1.1 s. 3 / PDF s. 14 ve Şekil 1.2 s. 7 / PDF s. 18; Bölüm 1 Tekrar Soruları R1–R3, basılı s. 66 / PDF s. 77) temelinde hazırlanmış özgün çift dilli öğrenme modülüdür. Kaynak PDF şekilleri private/book/ altında yerel referans olarak tutulur; ders notu ve laboratuvardaki tüm diyagramlar özgün SVG uyarlamalarıdır.',
+    'Original bilingual learning module based on James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), 1.1 What Is the Internet? (1.1.1–1.1.3, printed pp. 2–9, PDF pp. 13–20; Figure 1.1 p. 3 / PDF p. 14 and Figure 1.2 p. 7 / PDF p. 18; Chapter 1 Review Questions R1–R3, printed p. 66 / PDF p. 77). Source PDF figures are retained locally under private/book/ for reference; all lesson and lab visuals are original SVG adaptations.'
   ),
   modelLimits: text(
-    '§1.1 laboratuvarındaki topoloji görünümü, Şekil 1.1’deki 6 ağ bölgesini (ev, mobil, kurumsal, bölgesel ISP, küresel ISP, içerik sağlayıcı/veri merkezi) temsili atlamalarla modeller. Paketleme hesabı sabit başlık boyutu H varsayar; gerçek ağlarda farklı katmanlar (Ethernet, IP, TCP/UDP) ayrı başlıklar ekler. Protokol akış simülatörü, Şekil 1.2’deki 4 mesajlık temel el sıkışma/istek akışını ve zaman aşımı davranışını ayrık adımlarla gösterir; TCP 3-yollu el sıkışmanın tam bayrak ayrıntıları Bölüm 3’te ele alınır.',
-    'The §1.1 topology lab models the 6 network regions from Figure 1.1 (home, mobile, enterprise, regional ISP, global ISP, content provider/datacenter) using representative hops. Packetization arithmetic assumes a fixed per-packet header size H; real protocol stacks prepend separate link, network, and transport headers. The protocol simulator models Figure 1.2’s 4-message exchange and timeout events in discrete steps; full TCP 3-way handshake flags are covered in Chapter 3.'
+    '1.1 laboratuvarındaki topoloji görünümü, Şekil 1.1’deki 6 ağ bölgesini (ev, mobil, kurumsal, bölgesel ISP, küresel ISP, içerik sağlayıcı/veri merkezi) temsili atlamalarla modeller. Paketleme hesabı sabit başlık boyutu H varsayar; gerçek ağlarda farklı katmanlar (Ethernet, IP, TCP/UDP) ayrı başlıklar ekler. Protokol akış simülatörü, Şekil 1.2’deki 4 mesajlık temel el sıkışma/istek akışını ve zaman aşımı davranışını ayrık adımlarla gösterir; TCP 3-yollu el sıkışmanın tam bayrak ayrıntıları Bölüm 3’te ele alınır.',
+    'The 1.1 topology lab models the 6 network regions from Figure 1.1 (home, mobile, enterprise, regional ISP, global ISP, content provider/datacenter) using representative hops. Packetization arithmetic assumes a fixed per-packet header size H; real protocol stacks prepend separate link, network, and transport headers. The protocol simulator models Figure 1.2’s 4-message exchange and timeout events in discrete steps; full TCP 3-way handshake flags are covered in Chapter 3.'
   ),
   presentation: {
     clinicEyebrow: text(
-      '§1.1 · BİLGİSAYAR AĞLARI SINAV KLİNİĞİ · R1–R3 VE ÖZGÜN ÇÖZÜMLÜ VAKALAR',
-      '§1.1 · COMPUTER NETWORKING EXAM CLINIC · R1–R3 & WORKED CASES'
+      '1.1 · BİLGİSAYAR AĞLARI SINAV KLİNİĞİ · R1–R3 VE ÖZGÜN ÇÖZÜMLÜ VAKALAR',
+      '1.1 · COMPUTER NETWORKING EXAM CLINIC · R1–R3 & WORKED CASES'
     ),
     lab: text('İnternet anatomisi & protokol labı', 'Internet anatomy & protocol lab'),
     practice: text('Sınav kliniği & alıştırma', 'Exam clinic & practice'),
@@ -65,8 +65,8 @@ export const internetAnatomyLesson = {
       '15 minutes · 12 original questions. Study four worked exam cases first, then test yourself across 12 questions covering end systems, socket interfaces, standards, packetization efficiency, and protocol rules.'
     ),
     practiceDisclaimer: text(
-      'Alıştırma soruları Kurose & Ross 8. baskı §1.1 kavramları temelinde bu uygulama için özgün olarak yazılmıştır; kitaptan birebir kopyalanmış metinler değildir.',
-      'These practice questions are original problems authored for this workspace based on Kurose & Ross 8th Ed. §1.1 concepts; they are not verbatim copies of textbook text.'
+      'Alıştırma soruları Kurose & Ross 8. baskı 1.1 kavramları temelinde bu uygulama için özgün olarak yazılmıştır; kitaptan birebir kopyalanmış metinler değildir.',
+      'These practice questions are original problems authored for this workspace based on Kurose & Ross 8th Ed. 1.1 concepts; they are not verbatim copies of textbook text.'
     )
   },
   studySupport: internetAnatomyStudy,
@@ -74,11 +74,11 @@ export const internetAnatomyLesson = {
   questions: [
     {
       title: text('Kavram kontrolü: Host, End System ve Web sunucusu (R1)', 'Concept check: Host, End System, and Web server (R1)'),
-      tag: text('KAVRAM · §1.1.1 · R1', 'CONCEPT · §1.1.1 · R1'),
+      tag: text('KAVRAM · 1.1.1 · R1', 'CONCEPT · 1.1.1 · R1'),
       difficulty: text('Temel', 'Core'),
       text: text(
-        'Kurose & Ross §1.1.1’e göre "host" (konak), "end system" (uç sistem) ve bir veri merkezindeki "Web sunucusu" arasındaki ilişki hakkında hangisi DOĞRUDUR?',
-        'According to Kurose & Ross §1.1.1, which statement accurately describes the relationship among a "host", an "end system", and a datacenter "Web server"?'
+        'Kurose & Ross 1.1.1’e göre "host" (konak), "end system" (uç sistem) ve bir veri merkezindeki "Web sunucusu" arasındaki ilişki hakkında hangisi DOĞRUDUR?',
+        'According to Kurose & Ross 1.1.1, which statement accurately describes the relationship among a "host", an "end system", and a datacenter "Web server"?'
       ),
       choices: text(
         [
@@ -116,7 +116,7 @@ export const internetAnatomyLesson = {
     },
     {
       title: text('Kavram yanılgısı: Dağıtık uygulamalar çekirdek yönlendiricilerde çalışır mı?', 'Misconception check: Do distributed applications run in core routers?'),
-      tag: text('KAVRAM YANILGISI · §1.1.2', 'MISCONCEPTION · §1.1.2'),
+      tag: text('KAVRAM YANILGISI · 1.1.2', 'MISCONCEPTION · 1.1.2'),
       difficulty: text('Temel', 'Core'),
       text: text(
         'İki farklı kıtadaki oyuncu çevrim içi bir çok oyunculu oyun oynarken paketler 12 yönlendiriciden geçiyor. Oyun uygulaması bu sistemlerin hangilerinde çalışır?',
@@ -138,8 +138,8 @@ export const internetAnatomyLesson = {
       ),
       answer: 0,
       feedback: text(
-        'Doğru! §1.1.2 (basılı s. 5): İnternet uygulamaları uç sistemlerde çalışır; ağ çekirdeğindeki paket anahtarları verinin hangi uygulamaya ait olduğuyla ilgilenmez.',
-        'Correct! Per §1.1.2 (printed p. 5), Internet applications run on end systems—never in packet switches in the network core.'
+        'Doğru! 1.1.2 (basılı s. 5): İnternet uygulamaları uç sistemlerde çalışır; ağ çekirdeğindeki paket anahtarları verinin hangi uygulamaya ait olduğuyla ilgilenmez.',
+        'Correct! Per 1.1.2 (printed p. 5), Internet applications run on end systems—never in packet switches in the network core.'
       ),
       hints: text(
         [

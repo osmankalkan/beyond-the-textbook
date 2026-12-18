@@ -8,7 +8,7 @@ const overlayTag = T('Overlay & Bedavacılık', 'Overlay & Free-Riding');
 export const questions = [
   choice(
     mathTag,
-    T('P2P’nin kendi kendini ölçekleme (self-scaling) nedeni (§2.5)', 'Why P2P is self-scaling (§2.5)'),
+    T('P2P’nin kendi kendini ölçekleme (self-scaling) nedeni (2.5)', 'Why P2P is self-scaling (2.5)'),
     T('Eş sayısı N büyüdüğünde istemci–sunucu dağıtım süresi doğrusal artarken P2P dağıtım süresinin sınırlı kalmasının temel nedeni nedir?',
       'Why does Client–Server distribution time grow linearly with N while P2P remains bounded as N grows?'),
     T(
@@ -48,8 +48,8 @@ export const questions = [
     ),
     0,
     [
-      T('§2.5 (basılı s. 142): Her 30 saniyede bir rastgele bir komşu seçilir ve ona parça yollanır.',
-        '§2.5 (printed p. 142): Every 30 s a peer randomly chooses one probing neighbor to send chunks to.'),
+      T('2.5 (basılı s. 142): Her 30 saniyede bir rastgele bir komşu seçilir ve ona parça yollanır.',
+        '2.5 (printed p. 142): Every 30 s a peer randomly chooses one probing neighbor to send chunks to.'),
       T('Bu mekanizmanın adı *optimistic unchoking* (iyimser tıkanıklık açma) olup Tekrar Sorusu R22’nin cevabıdır.',
         'This is called *optimistic unchoking* (Review Question R22).')
     ],
@@ -83,7 +83,7 @@ export const questions = [
   ),
   choice(
     btTag,
-    T('BitTorrent parça seçim politikası: Rarest First (§2.5)', 'BitTorrent chunk selection: Rarest First (§2.5)'),
+    T('BitTorrent parça seçim politikası: Rarest First (2.5)', 'BitTorrent chunk selection: Rarest First (2.5)'),
     T('Alice komşularından eksik parçalarını isterken neden en yaygın olanı değil de **komşularında en az kopyası bulunanı (rarest first)** önce talep eder?',
       'When requesting missing chunks from neighbors, why does Alice ask for the **rarest first** (fewest copies among neighbors)?'),
     T(
@@ -98,8 +98,8 @@ export const questions = [
     ),
     0,
     [
-      T('§2.5 (basılı s. 142): Bir parça yalnızca tek bir eşte varsa ve o eş ayrılırsa dosya tamamlanamaz!',
-        '§2.5 (printed p. 142): If a rare chunk exists on only one departing peer, the swarm stalls.'),
+      T('2.5 (basılı s. 142): Bir parça yalnızca tek bir eşte varsa ve o eş ayrılırsa dosya tamamlanamaz!',
+        '2.5 (printed p. 142): If a rare chunk exists on only one departing peer, the swarm stalls.'),
       T('Rarest first, tüm parçaların kopya sayılarını kabaca eşitler.',
         'Rarest first equalizes chunk copy counts across the swarm.')
     ],
@@ -108,7 +108,7 @@ export const questions = [
   ),
   choice(
     btTag,
-    T('BitTorrent’te Top-4 yenileme ve Optimistic Unchoke süreleri (§2.5)', 'BitTorrent Top-4 and Optimistic Unchoke intervals (§2.5)'),
+    T('BitTorrent’te Top-4 yenileme ve Optimistic Unchoke süreleri (2.5)', 'BitTorrent Top-4 and Optimistic Unchoke intervals (2.5)'),
     T('BitTorrent’te en hızlı 4 yükleyici (top-4 unchoked) hangi sıklıkla yeniden hesaplanır ve rastgele komşu seçimi (optimistically unchoked) hangi sıklıkla yapılır?',
       'In BitTorrent, how often is the top-4 unchoked set recomputed, and how often is a random neighbor optimistically unchoked?'),
     T(

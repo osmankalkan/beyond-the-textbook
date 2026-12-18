@@ -1,6 +1,6 @@
-# §2.4 · First-order linear equations and Bernoulli equations
+# 2.4 · First-order linear equations and Bernoulli equations
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.4, printed pp.55–60 / PDF pp.73–78, Examples 2.30–2.34. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.4, printed pp.55–60 / PDF pp.73–78, Examples 2.30–2.34. This is an original English study adaptation.
 
 ## What you will learn
 

@@ -1,4 +1,4 @@
-# §7.4 The Matrix Method: Eigenvalues, Eigenvectors, Fundamental Matrix, and Variation of Parameters
+# 7.4 The Matrix Method: Eigenvalues, Eigenvectors, Fundamental Matrix, and Variation of Parameters
 
 In engineering dynamics, coupled multi-variable phenomena—such as seismic floor vibrations in multi-storey structures, multi-loop electrical networks, or interconnected chemical reaction vessels—are modeled as systems of first-order differential equations rather than isolated higher-order scalar equations. The most general, systematic, and geometrically insightful approach to these coupled systems is the **Matrix Method**.
 

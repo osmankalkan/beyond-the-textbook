@@ -1,4 +1,4 @@
-/** Pure analytical and numerical model for §6.1: The Laplace Transform. */
+/** Pure analytical and numerical model for 6.1: The Laplace Transform. */
 const FAMILIES = new Set(['constant', 'exponential', 'sine', 'cosine', 'damped-sine', 't-sine', 'polynomial']);
 
 function checkFamily(kind) {

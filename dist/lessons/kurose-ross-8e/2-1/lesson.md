@@ -1,6 +1,6 @@
-# §2.1 Ağ uygulamalarının ilkeleri
+# 2.1 Ağ uygulamalarının ilkeleri
 
-> Kurose & Ross, 8. ed., §2.1, pp. 82–95 (PDF 93–106).
+> Kurose & Ross, 8. ed., 2.1, pp. 82–95 (PDF 93–106).
 
 Bir dosya paylaşım sistemi ve canlı ses uygulaması aynı ağdan geçiyor. Dosya eksiksiz gelmeli. Sesin geç gelen parçası ise çalma anında yararsız olabilir. **Her uygulama hangi taşıma hizmetine ihtiyaç duyar?**
 
@@ -38,7 +38,7 @@ Mesaj türlerini, biçimini, alanların anlamını ve mesajların ne zaman gönd
 
 ## Mimariyi değiştirince ne kazanılır?
 
-§2.5’e hazırlık olarak \(F\) Mbit dosya, \(N\) alıcı, kaynak yüklemesi \(u_s\), eş başına yükleme \(u\) ve en yavaş indirme \(d\) olsun. Hızlar Mbit/sn. İstemci–sunucuda kaynak tüm kopyaları yükler. Her mimaride en yavaş alıcı en az \(F/d\) saniyeye ihtiyaç duyar.
+2.5’e hazırlık olarak \(F\) Mbit dosya, \(N\) alıcı, kaynak yüklemesi \(u_s\), eş başına yükleme \(u\) ve en yavaş indirme \(d\) olsun. Hızlar Mbit/sn. İstemci–sunucuda kaynak tüm kopyaları yükler. Her mimaride en yavaş alıcı en az \(F/d\) saniyeye ihtiyaç duyar.
 
 $$ T_c \ge \max(NF/u_s, F/d) $$
 

@@ -1,6 +1,6 @@
 # Isınma ve soğuma
 
-Bu Türkçe çalışma notu, Wei-Chau Xie, *Differential Equations for Engineers* (Cambridge University Press, 2010), **§3.1, basılı sayfa 87–90 / PDF sayfa 105–108** temelinde hazırlanmıştır. Birebir çeviri veya tüm kitabın doğrulanmış aktarımı değildir. Aşağıdaki iki model kitaptaki Örnek 3.1 ve 3.2'yi izler; deney arayüzü, keşif soruları ve alıştırmalar bu uygulama için hazırlanmıştır.
+Bu Türkçe çalışma notu, Wei-Chau Xie, *Differential Equations for Engineers* (Cambridge University Press, 2010), **3.1, basılı sayfa 87–90 / PDF sayfa 105–108** temelinde hazırlanmıştır. Birebir çeviri veya tüm kitabın doğrulanmış aktarımı değildir. Aşağıdaki iki model kitaptaki Örnek 3.1 ve 3.2'yi izler; deney arayüzü, keşif soruları ve alıştırmalar bu uygulama için hazırlanmıştır.
 
 ## 1. Fizikten denkleme
 
@@ -91,11 +91,11 @@ Bina deneyinde **Kitaptaki sınır koşulu** düğmesi bu durumu yükler. Çizim
 3. **Deneysel Kalibrasyon** ve **Adım Adım Analitik Türetim** panelleriyle fiziksel varsayımları her bir cebirsel adımla ilişkilendir.
 4. **Vize & Final Çözüm Kliniği** (sayfa 130'daki Problem 3.1 ve 3.2) adımlarını incele ve 8 aşamalı sınav sorusunu çöz.
 
-Soğuma deneyindeki kesikli turuncu çizgi, sıcaklığı her adımda Tₙ₊₁ = Tₙ − hk(Tₙ − Tₘ) ile güncelleyen ileri Euler sayısal yöntemini gösterir. Adım büyüklüğü h küçültüldüğünde analitik eğriye yakınsaması, §3.1 konusunu §10.1'deki sayısal başlangıç değer problemi yöntemlerine bağlar.
+Soğuma deneyindeki kesikli turuncu çizgi, sıcaklığı her adımda Tₙ₊₁ = Tₙ − hk(Tₙ − Tₘ) ile güncelleyen ileri Euler sayısal yöntemini gösterir. Adım büyüklüğü h küçültüldüğünde analitik eğriye yakınsaması, 3.1 konusunu 10.1'deki sayısal başlangıç değer problemi yöntemlerine bağlar.
 
 ## 6. Ön bilgiler ve kapsam
 
-Gerekli ön bilgiler: türev, üstel ve logaritmik fonksiyonlar, belirsiz integral ve başlangıç değer problemleri. Kitap içindeki matematiksel ön koşullar: sabit ortamda soğuma için **§2.1 Değişkenlerin ayrılması (basılı s.16)**; zamana bağlı dış ortam ve zorlamalı bina tepkisi için **§2.4 Birinci mertebe doğrusal denklemler (basılı s.55)**.
+Gerekli ön bilgiler: türev, üstel ve logaritmik fonksiyonlar, belirsiz integral ve başlangıç değer problemleri. Kitap içindeki matematiksel ön koşullar: sabit ortamda soğuma için **2.1 Değişkenlerin ayrılması (basılı s.16)**; zamana bağlı dış ortam ve zorlamalı bina tepkisi için **2.4 Birinci mertebe doğrusal denklemler (basılı s.55)**.
 
 
 ---

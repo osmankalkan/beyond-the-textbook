@@ -1,4 +1,4 @@
-/** Pure analytical model for §4.3: nonhomogeneous ODE families φ(D)y = F(x) and IVP decomposition y = y_C + y_P. */
+/** Pure analytical model for 4.3: nonhomogeneous ODE families φ(D)y = F(x) and IVP decomposition y = y_C + y_P. */
 const FAMILIES = new Set(['exp-forcing', 'poly-resonance', 'shift-resonance', 'variation-log']);
 
 function checkFamily(kind) {

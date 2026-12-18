@@ -23,24 +23,18 @@ export const operatorSystemsLesson = {
   downloadName: text('7-2-operator-yontemi.md', '7-2-the-method-of-operator.md'),
   highlights: text(
     [
-      'Diferansiyel operatör D = d/dt: türevlerin cebirsel polinomlar gibi ifade edilmesi',
-      'Operatör matrisi determinantı φ(D) = det[φ_ij(D)] ve ortak skaler denklem φ(D)x_i = 0',
-      'Karakteristik kökler φ(λ) = 0: tüm koordinatların aynı frekans/üstel modları paylaşması',
-      'Gerçek sabit sayısı N = deg φ(D): fazlalık sabitlerin sisteme konularak elenmesi',
-      'Operatörlü Cramer kuralı: operatörlerin mutlaka fonksiyonlardan ÖNCE yazılması kuralı',
-      'Ters operatör teknikleri: üstel kaydırma, kuvvet serileri ve 1/φ′(iω) rezonans kuralı',
-      'Rezonansta t cos(ωt) ve t sin(ωt) seküler terimleri ve faz kayması',
-      'Parametrelerin değişimi yöntemi ve bağımsız diferansiyel denklem kalıntı doğrulaması'
+      'Operatör matrisi',
+      'Eleme ve Cramer',
+      'Karakteristik derece',
+      'Fazla sabitler',
+      'Rezonans örnekleri'
     ],
     [
-      'The differential operator D = d/dt: representing derivatives as algebraic polynomials',
-      'Operator determinant φ(D) = det[φ_ij(D)] and identical scalar equation φ(D)x_i = 0',
-      'Characteristic roots φ(λ) = 0: all coordinates sharing the same frequency/exponential modes',
-      'True number of arbitrary constants N = deg φ(D): eliminating excess constants via substitution',
-      'Cramer’s rule for operators: the vital requirement that operators precede functions',
-      'Inverse operator techniques: exponential shifts, series expansion, and the 1/φ′(iω) resonance theorem',
-      'Secular resonance terms t cos(ωt) and t sin(ωt) and associated phase shifts',
-      'Variation of parameters for systems and independent ODE residual verification'
+      'Operator matrix',
+      'Elimination & Cramer',
+      'Characteristic order',
+      'Excess constants',
+      'Resonance examples'
     ]
   ),
   notesPlaceholder: text(
@@ -48,15 +42,15 @@ export const operatorSystemsLesson = {
     'E.g., how do I explain why differential operators must precede functions in Cramer’s Δ_x(t) and how excess constants are eliminated?'
   ),
   sourceSummary: text(
-    '§7.2 The Method of Operator, s.304–318 (PDF s.322–336, Örnek 7.3 ile 7.10 arası) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
-    'In-depth instructional module based on §7.2 The Method of Operator, pp. 304–318 (PDF pp. 322–336, Examples 7.3 through 7.10), with two guided derivation paths and a 22-point exam clinic.'
+    '7.2 The Method of Operator, s.304–318 (PDF s.322–336, Örnek 7.3 ile 7.10 arası) temelinde hazırlanmış derinlemesine konu anlatımı, iki rehberli türetim yolu ve 22 puanlık sınav kliniği.',
+    'In-depth instructional module based on 7.2 The Method of Operator, pp. 304–318 (PDF pp. 322–336, Examples 7.3 through 7.10), with two guided derivation paths and a 22-point exam clinic.'
   ),
   modelLimits: text(
     'Operatör sistemleri laboratuvarı, ders kitabındaki Örnek 7.3, 7.4, 7.5, 7.6 ve 7.7 senaryolarını analitik ve sayısal olarak inceler. Harmonik sistem modunda (D² + 9) operatörü için serbest titreşim, üstel/rampa zorlaması ve tam rezonans çözümleri üretilir; elde edilen analitik yörünge bağımsız bir 4. mertebe Runge-Kutta (RK4) sayısal simülatörüyle eş zamanlı karşılaştırılır. Model, doğrusal sabit katsayılı sistemlerle sınırlıdır; zamanla değişen değişken katsayılar ve doğrusal olmayan sistemler operatör matrisi kapsamı dışındadır.',
     'The operator systems workbench simulates textbook Examples 7.3, 7.4, 7.5, 7.6, and 7.7 analytically and numerically. For the harmonic (D² + 9) system, free vibration, exponential/ramp forcing, and pure resonance solutions are evaluated and cross-checked against an independent Runge-Kutta 4th-order (RK4) numerical integrator. The model is restricted to linear systems with constant coefficients; time-varying or nonlinear systems fall outside the scope of differential operator matrices.'
   ),
   presentation: {
-    clinicEyebrow: text('§7.2 · OPERATÖR YÖNTEMİ · USTA KLİNİK', '§7.2 · THE METHOD OF OPERATOR · MASTER CLINIC'),
+    clinicEyebrow: text('7.2 · OPERATÖR YÖNTEMİ · USTA KLİNİK', '7.2 · THE METHOD OF OPERATOR · MASTER CLINIC'),
     lab: text('Operatör ve rezonans laboratuvarı', 'Operator & resonance workbench'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Operatör determinantını, eleme bağıntısını ve rezonansı 60 saniyede teşhis et', 'Diagnose operator determinants, elimination, and resonance in 60 seconds'),

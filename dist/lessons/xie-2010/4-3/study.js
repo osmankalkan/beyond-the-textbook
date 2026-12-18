@@ -17,7 +17,7 @@ const sinh2x = fn('sinh', two + x), cosh2x = fn('cosh', two + x);
 const cscx = fn('csc', x), cotx = fn('cot', x);
 const lnx = fn('ln', x);
 
-/** Display metadata for the §4.3 particular-solutions workshop. */
+/** Display metadata for the 4.3 particular-solutions workshop. */
 export const particularFamilies = {
   'exp-forcing': {
     name: '(D² + 9)y = 3e²ˣ · Örnek / Ex. 4.12',

@@ -1,4 +1,4 @@
-/** Pure analytical model for §4.2: complementary solutions of φ(D)y = 0 across four root families. */
+/** Pure analytical model for 4.2: complementary solutions of φ(D)y = 0 across four root families. */
 const FAMILIES = new Set(['distinct-real', 'hyperbolic-pair', 'damped-complex', 'repeated-double']);
 
 function checkFamily(kind) {

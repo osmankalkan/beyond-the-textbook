@@ -1,4 +1,4 @@
-# §6.5 Solving Differential Equations Using the Laplace Transform
+# 6.5 Solving Differential Equations Using the Laplace Transform
 
 The most powerful engineering application of the Laplace transform is its ability to solve initial value problems (IVPs) directly. Classical methods require finding the general complementary solution first, computing a particular integral via undetermined coefficients or variation of parameters, and finally solving an algebraic system for arbitrary constants by enforcing initial conditions. The Laplace transform unifies all three stages into a single streamlined algebraic operation.
 

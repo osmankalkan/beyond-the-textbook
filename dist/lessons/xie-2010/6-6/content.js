@@ -23,24 +23,18 @@ export const laplaceAppLesson = {
   labFamily: 'laplace-applications',
   highlights: text(
     [
-      'Tek serbestlik dereceli (SDOF) sönümlü mekanik sistemlerin hareket denklemi: m x\'\' + c x\' + k x = f(t)',
-      'Darbe ve şok yanıtı: Green fonksiyonu h(t) = (1 / m ω_d) e^{-ζ ω_n t} sin(ω_d t)',
-      'Parçalı rampa ve deprem yüklemelerinde t₁ süresinin dinamik büyütmeye (DMF) etkisi',
-      'Yarım sinüs patlama darbesi (blast pulse) ve şok spektrumu analizi',
-      'Periyodik fonksiyonların Laplace dönüşümü: ℒ{f_per(t)} = [1 / (1 − e^{-sT})] ∫₀ᵀ e^{-st} f(t) dt',
-      'Seri RLC devrelerinde periyodik kare dalga anahtarlaması ve rezonant çınlama (ringing)',
-      'Elastik zeminde 4. mertebe kiriş denklemi: EI y⁽⁴⁾(x) + k y(x) = w(x)',
-      'Örnek 6.20–6.22 tam çözümleri ve kiriş tekil yük çökme zarfı'
+      'SDOF hareket denklemi',
+      'Doğal frekans ve sönüm',
+      'Rezonans analizi',
+      'Darbe ve basamak yanıtı',
+      'Mühendislik örnekleri'
     ],
     [
-      'Equation of motion for single-degree-of-freedom (SDOF) systems: m x\'\' + c x\' + k x = f(t)',
-      'Impulse and shock response: Green function h(t) = (1 / m ω_d) e^{-ζ ω_n t} sin(ω_d t)',
-      'Effect of ramp duration t₁ on dynamic magnification factor (DMF) under seismic loads',
-      'Half-sine blast pulse response and shock spectrum analysis',
-      'Laplace transform of periodic waveforms: ℒ{f_per(t)} = [1 / (1 − e^{-sT})] ∫₀ᵀ e^{-st} f(t) dt',
-      'Periodic square-wave switching and resonant ringing in series RLC circuits',
-      '4th-order beam on elastic foundation: EI y⁽⁴⁾(x) + k y(x) = w(x)',
-      'Complete solutions for textbook Examples 6.20 through 6.22 and point load deflection envelopes'
+      'SDOF motion equation',
+      'Frequency and damping',
+      'Resonance analysis',
+      'Step & impulse response',
+      'Engineering cases'
     ]
   ),
   notesPlaceholder: text(

@@ -1,5 +1,5 @@
 /**
- * Solving Differential Equations using Laplace Transform mathematical model (§6.5)
+ * Solving Differential Equations using Laplace Transform mathematical model (6.5)
  * Pure functions: algebraic transformation, initial condition incorporation, partial fraction inversion, and RK4 numerical comparison.
  */
 

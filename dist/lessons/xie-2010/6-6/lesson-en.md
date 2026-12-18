@@ -1,4 +1,4 @@
-# §6.6 Applications of the Laplace Transform
+# 6.6 Applications of the Laplace Transform
 
 The Laplace transform provides an ideal framework for analyzing complex excitations encountered in structural dynamics, mechanical vibrations, electric circuits, and continuum mechanics. Piecewise continuous pulses, abrupt shock loads, periodic waveforms, and concentrated point forces convert directly into algebraic rational expressions in Laplace space.
 

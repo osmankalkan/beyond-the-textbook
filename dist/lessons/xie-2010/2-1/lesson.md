@@ -1,6 +1,6 @@
-# §2.1 · Değişkenlerin ayrılması
+# 2.1 · Değişkenlerin ayrılması
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.1, basılı s.16–19 / PDF s.34–37. Örnek 2.1–2.3. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.1, basılı s.16–19 / PDF s.34–37. Örnek 2.1–2.3. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu konudaki çalışma planın
 
@@ -164,7 +164,7 @@ Süre önerisi 18 dakika, toplam 20 puan. Önce soruları çöz; ardından her s
 - C’yi başlangıç koşuluna uyguladım mı?
 - Sonucu asıl denkleme geri koyup aralığı belirttim mi?
 
-İlerleme adımı yalnızca §2.1’i tamamlar. Sonraki konu incelemeden sonra ele alınacaktır.
+İlerleme adımı yalnızca 2.1’i tamamlar. Sonraki konu incelemeden sonra ele alınacaktır.
 
 
 ---

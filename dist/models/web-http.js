@@ -1,6 +1,6 @@
 /**
  * Pure analytical model for Kurose & Ross (8th Ed., 2021)
- * Section 2.2: The Web and HTTP (§2.2.1–§2.2.6, printed pp. 95–116, PDF pp. 106–127;
+ * Section 2.2: The Web and HTTP (2.2.1–2.2.6, printed pp. 95–116, PDF pp. 106–127;
  * Figures 2.6–2.13; Review Questions R10–R14; Problems P1, P3–P13).
  *
  * Zero DOM dependencies. Pure ES module.
@@ -226,7 +226,7 @@ export const COOKIE_FLOW_STEPS = [
 
 /**
  * Evaluate Web page retrieval latency across HTTP connection modes
- * (Kurose & Ross §2.2.2 & §2.2.6; Problems P7 & P8).
+ * (Kurose & Ross 2.2.2 & 2.2.6; Problems P7 & P8).
  */
 export function evaluateHttpTiming({
   mode = 'persistent-pipelined',
@@ -303,7 +303,7 @@ export function evaluateHttpTiming({
 
 /**
  * Compute HTTP/2 frame interleaving vs HTTP/1.1 Head-of-Line (HOL) blocking
- * (Kurose & Ross §2.2.6, printed pp. 114–115, PDF pp. 125–126; Problem P13).
+ * (Kurose & Ross 2.2.6, printed pp. 114–115, PDF pp. 125–126; Problem P13).
  */
 export function evaluateHttp2Framing({
   videoFrames = 1000,
@@ -333,7 +333,7 @@ export function evaluateHttp2Framing({
 }
 
 /**
- * Evaluate institutional Web cache performance (Kurose & Ross §2.2.5,
+ * Evaluate institutional Web cache performance (Kurose & Ross 2.2.5,
  * Figures 2.12–2.13, printed pp. 109–112; Problem P9, p. 170).
  */
 export function evaluateWebCache({
@@ -373,7 +373,7 @@ export function evaluateWebCache({
       // Problem P9 model: access delay = Delta / (1 - Delta * b) = Delta / (1 - rho)
       return deltaSec / (1 - rho);
     }
-    // Textbook heuristic (§2.2.5): small (~10-20 ms) when rho < 0.8; blows up near 1
+    // Textbook heuristic (2.2.5): small (~10-20 ms) when rho < 0.8; blows up near 1
     if (rho < 0.8) return 0.01;
     return deltaSec / (1 - rho);
   }

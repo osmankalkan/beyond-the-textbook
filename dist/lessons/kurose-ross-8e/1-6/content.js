@@ -21,13 +21,13 @@ export const networkDefenseLesson = {
   downloadName: T('1-6-ders-notu.md', '1-6-network-defense.md'),
   highlights: T(['Pasif dinleme ve gizlilik', 'Kimlik ve bütünlük', 'Cihaz kurtarma ve kapasite'], ['Eavesdropping and confidentiality', 'Identity and integrity', 'Recovery and capacity']),
   sourceSummary: T(
-    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8. baskı, §1.6, basılı s. 54–58 (PDF 65–69). Şemalar ve sorular bu ders için yazıldı.',
-    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8th ed., §1.6, printed pp. 54–58 (PDF 65–69). Diagrams and questions were created for this lesson.'
+    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8. baskı, 1.6, basılı s. 54–58 (PDF 65–69). Şemalar ve sorular bu ders için yazıldı.',
+    'Kurose & Ross, Computer Networking: A Top-Down Approach, 8th ed., 1.6, printed pp. 54–58 (PDF 65–69). Diagrams and questions were created for this lesson.'
   ),
   modelLimits: T('Lab dört sentetik olay ve tek pencerelik kapasite modeli kullanır.', 'The lab uses four synthetic incidents and a single-window capacity model.'),
   notesPlaceholder: T('Bu dersteki ilk tahminin ve gerekçen neydi?', 'What was your first prediction and why?'),
   presentation: {
-    clinicEyebrow: T('§1.6 · Saldırı altındaki ağlar', '§1.6 · Networks under attack'),
+    clinicEyebrow: T('1.6 · Saldırı altındaki ağlar', '1.6 · Networks under attack'),
     lab: T('Savunma labı', 'Defense lab'),
     practice: T('Çözümler ve sorular', 'Worked cases and questions'),
     practiceTitle: T('Sonucu gerekçelendir ve kontrol et.', 'Explain and check your result.'),

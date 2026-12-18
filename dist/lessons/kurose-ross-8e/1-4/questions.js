@@ -3,7 +3,7 @@ const text = (tr, en) => ({ tr, en });
 export const packetDelayExtraQuestions = [
   {
     title: text('Store-and-forward: İki farklı hızlı bağlantıda tek paket', 'Store-and-forward: Single packet across two heterogeneous links'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.3.1 (R11 BENZERİ)', 'ORIGINAL STUDY QUESTION · §1.3.1 (R11 STYLE)'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.3.1 (R11 BENZERİ)', 'ORIGINAL STUDY QUESTION · 1.3.1 (R11 STYLE)'),
     difficulty: text('Temel / Vize', 'Core / Midterm'),
     text: text(
       'Gönderici ile alıcı arasında tek bir store-and-forward paket anahtarı vardır. Birinci bağlantının hızı R₁ = 4 Mbps, ikinci bağlantının hızı R₂ = 2 Mbps’dir. Yayılma, kuyruk ve işleme gecikmeleri ihmal edildiğine göre L = 8.000 bitlik bir paketin uçtan uca toplam gecikmesi kaç milisaniyedir (ms)?',
@@ -33,7 +33,7 @@ export const packetDelayExtraQuestions = [
   },
   {
     title: text('t = d_trans anında ilk bit kabloda nerede?', 'Where is the first bit on the wire at t = d_trans?'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.4.1 (P6 BENZERİ)', 'ORIGINAL STUDY QUESTION · §1.4.1 (P6 STYLE)'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.4.1 (P6 BENZERİ)', 'ORIGINAL STUDY QUESTION · 1.4.1 (P6 STYLE)'),
     difficulty: text('Vize', 'Midterm'),
     text: text(
       'İki uç sistem d = 1.000 km uzunluğunda, v = 2 × 10⁸ m/sn yayılma hızına ve R = 5 Mbps iletim hızına sahip tek bir bağlantıyla bağlıdır. Gönderici t = 0’da L = 10.000 bitlik bir paketi iletmeye başlıyor. Gönderici son biti kabloya vermeyi bitirdiği anda (t = d_trans), paketin ilk biti göndericiden kaç kilometre uzaktadır?',
@@ -63,7 +63,7 @@ export const packetDelayExtraQuestions = [
   },
   {
     title: text('d_trans = d_prop eşitlik mesafesi', 'Crossover distance where d_trans = d_prop'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.4.1', 'ORIGINAL STUDY QUESTION · §1.4.1'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.4.1', 'ORIGINAL STUDY QUESTION · 1.4.1'),
     difficulty: text('Vize', 'Midterm'),
     text: text(
       'Yayılma hızı v = 2,5 × 10⁸ m/sn ve iletim hızı R = 10 Mbps olan bir bağlantıda L = 1.000 Bayt (8.000 bit) uzunluğunda bir paket gönderiliyor. Yayılma gecikmesinin iletim gecikmesine tam eşit olması (d_prop = d_trans) için bağlantı uzunluğu d kaç kilometre olmalıdır?',
@@ -93,7 +93,7 @@ export const packetDelayExtraQuestions = [
   },
   {
     title: text('N bağlantıda P paketin boru hattı (pipelining) süresi', 'Pipelining P packets across N identical links'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.3.1 (P2 BENZERİ)', 'ORIGINAL STUDY QUESTION · §1.3.1 (P2 STYLE)'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.3.1 (P2 BENZERİ)', 'ORIGINAL STUDY QUESTION · 1.3.1 (P2 STYLE)'),
     difficulty: text('Vize / Final', 'Midterm / Final'),
     text: text(
       'Kaynak ile hedef arasında 2 adet store-and-forward yönlendirici (toplam N = 3 özdeş bağlantı) vardır. Her bağlantıda bir paketin iletim süresi L/R = 4 ms ve yayılma süresi d/v = 2 ms’dir (işleme ve kuyruk gecikmesi sıfırdır). Kaynak t = 0’dan itibaren arka arkaya P = 5 paket gönderirse 5. paketin son biti hedefe kaçıncı milisaniyede ulaşır?',
@@ -123,7 +123,7 @@ export const packetDelayExtraQuestions = [
   },
   {
     title: text('Bant Genişliği–Gecikme Çarpımı (BDP) ve hattaki bit sayısı', 'Bandwidth-Delay Product (BDP) and bits in flight'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.4.1 (P25 BENZERİ)', 'ORIGINAL STUDY QUESTION · §1.4.1 (P25 STYLE)'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.4.1 (P25 BENZERİ)', 'ORIGINAL STUDY QUESTION · 1.4.1 (P25 STYLE)'),
     difficulty: text('Vize / Final', 'Midterm / Final'),
     text: text(
       'Aralarında d = 15.000 km mesafe bulunan iki sistem, yayılma hızı v = 2,5 × 10⁸ m/sn ve iletim hızı R = 4 Mbps olan doğrudan bir bağlantıyla bağlıdır. Bu bağlantının Bant Genişliği–Gecikme Çarpımı (BDP = R · d_prop), yani herhangi bir anda kabloda uçuşta olabilecek maksimum veri miktarı kaç kilobittir (1 kb = 1.000 bit)?',
@@ -153,7 +153,7 @@ export const packetDelayExtraQuestions = [
   },
   {
     title: text('Bir bitin kablodaki fiziksel uzunluğu', 'Physical spatial width of a single bit on a link'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.4.1 (P25d BENZERİ)', 'ORIGINAL STUDY QUESTION · §1.4.1 (P25d STYLE)'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.4.1 (P25d BENZERİ)', 'ORIGINAL STUDY QUESTION · 1.4.1 (P25d STYLE)'),
     difficulty: text('Vize', 'Midterm'),
     text: text(
       'Yayılma hızı v = 2 × 10⁸ m/sn ve iletim hızı R = 5 Mbps olan bir fiber bağlantıda tek bir bitin kablo üzerindeki fiziksel uzunluğu (w_bit = v / R) kaç metredir?',
@@ -183,7 +183,7 @@ export const packetDelayExtraQuestions = [
   },
   {
     title: text('Darboğaz yönlendiricisinde kuyruk gecikmesi', 'Queuing delay at a bottleneck router'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.4.2 (P12 & P23 BENZERİ)', 'ORIGINAL STUDY QUESTION · §1.4.2 (P12 & P23 STYLE)'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.4.2 (P12 & P23 BENZERİ)', 'ORIGINAL STUDY QUESTION · 1.4.2 (P12 & P23 STYLE)'),
     difficulty: text('Final', 'Final'),
     text: text(
       'Bir yönlendiricinin çıkış bağlantısının hızı R = 2 Mbps’dir. Her biri L = 1.000 Bayt (8.000 bit) olan paketlerin iletildiği bu çıkışa yeni bir paket ulaştığında, o anda bağlantıda iletilmekte olan paketin tam yarısı (4.000 bit) gönderilmiş durumdadır ve kuyrukta bekleyen 3 tam paket daha vardır. Yeni gelen bu paketin yaşayacağı kuyruk gecikmesi (d_queue) kaç milisaniyedir?',
@@ -213,7 +213,7 @@ export const packetDelayExtraQuestions = [
   },
   {
     title: text('Mesaj bölütleme (segmentation) ile kazanılan süre', 'Time saved by message segmentation'),
-    tag: text('ÖZGÜN ÇALIŞMA SORUSU · §1.4 (P31 BENZERİ)', 'ORIGINAL STUDY QUESTION · §1.4 (P31 STYLE)'),
+    tag: text('ÖZGÜN ÇALIŞMA SORUSU · 1.4 (P31 BENZERİ)', 'ORIGINAL STUDY QUESTION · 1.4 (P31 STYLE)'),
     difficulty: text('Final', 'Final'),
     text: text(
       'Kaynak ile hedef arasında 1 store-and-forward yönlendirici (toplam N = 2 özdeş bağlantı, her biri R = 1 Mbps) bulunuyor; yayılma ve işleme gecikmeleri sıfırdır. F = 100.000 bitlik bir mesajı tek parça göndermek yerine her biri L = 10.000 bitlik P = 10 pakete bölerek göndermek uçtan uca tamamlanma süresini kaç milisaniye (ms) kısaltır?',

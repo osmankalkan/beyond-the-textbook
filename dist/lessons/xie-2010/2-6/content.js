@@ -23,18 +23,18 @@ export const reductionLesson = {
   downloadName: text('2-6-basit-yuksek-mertebe-denklemler.md', '2-6-simple-higher-order-equations.md'),
   highlights: text(
     [
-      'Doğrudan integrallenen y^{(n)}=f(x) denklemleri',
-      'Bağımlı değişken yokluğu: u=y^{(k)} ile mertebe indirgeme',
-      'Bağımsız değişken yokluğu: y″=u du/dy zinciri',
+      'Doğrudan integrallenme',
+      'u = y⁽ᵏ⁾ indirgemesi',
+      'y″ = u du/dy zinciri',
       'Örnek 2.40–2.45',
-      'Vize hazırlığı: dört çözümlü vaka'
+      'Dört çözümlü vaka'
     ],
     [
-      'Directly integrable y^{(n)}=f(x) equations',
-      'Missing dependent variable: order reduction via u=y^{(k)}',
-      'Missing independent variable: the y″=u du/dy chain',
+      'Direct integration',
+      'u = y⁽ᵏ⁾ reduction',
+      'y″ = u du/dy chain',
       'Examples 2.40–2.45',
-      'Midterm preparation: four worked cases'
+      'Four worked cases'
     ]
   ),
   notesPlaceholder: text(
@@ -42,15 +42,15 @@ export const reductionLesson = {
     'Which variable is missing: x or y? By how much did the order drop, and how many constants do I expect?'
   ),
   sourceSummary: text(
-    '§2.6, s.68–73 temelinde özgün uyarlama. Örnek 2.40–2.45 ve vize sınav hazırlık problemleri sunulmaktadır.',
-    'Original adaptation of §2.6, pp. 68–73. Examples 2.40–2.45 and midterm exam-prep problems are provided.'
+    '2.6, s.68–73 temelinde özgün uyarlama. Örnek 2.40–2.45 ve vize sınav hazırlık problemleri sunulmaktadır.',
+    'Original adaptation of 2.6, pp. 68–73. Examples 2.40–2.45 and midterm exam-prep problems are provided.'
   ),
   modelLimits: text(
     'Üç analitik aile çizilir: y″=6x için doğrudan iki kat integrasyon y=x³+Cx+1; 2y″=(y′)³ sin 2x için y yokluğu ve (−π/2, π/2) aralığında y=ln|sec x+tan x|+C; y″+(y′)²=0 için x yokluğu ve y=ln(Cx+1). C=0 dalı y=0 yatay doğrusunu verir.',
     'Three analytic families are rendered: direct double integration y=x³+Cx+1 for y″=6x; missing y with y=ln|sec x+tan x|+C on (−π/2, π/2) for 2y″=(y′)³ sin 2x; and missing x with y=ln(Cx+1) for y″+(y′)²=0. The C=0 branch gives the line y=0.'
   ),
   presentation: {
-    clinicEyebrow: text('§2.6 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '§2.6 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
+    clinicEyebrow: text('2.6 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '2.6 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
     lab: text('Yüksek mertebe indirgeme atölyesi', 'Higher-order reduction workshop'),
     practice: text('Vize hazırlığı', 'Midterm preparation'),
     practiceTitle: text('Eksik değişkeni yakala: x mi yok, y mi yok?', 'Catch the missing variable: is x absent or y absent?'),

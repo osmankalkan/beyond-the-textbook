@@ -1,4 +1,4 @@
-/** Pure operator algebra for §4.1: linearity and superposition of L = a2 D² + a1 D + a0. */
+/** Pure operator algebra for 4.1: linearity and superposition of L = a2 D² + a1 D + a0. */
 const OPERATORS = new Set(['constant-distinct', 'constant-osc', 'variable-x']);
 const FUNCTIONS = new Set(['exp', 'exp2', 'exp3', 'sin', 'cos', 'poly', 'const', 'log']);
 const EPS = 1e-12;

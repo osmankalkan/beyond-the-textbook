@@ -1,4 +1,4 @@
-# §6.3 Impulse Functions and the Dirac Delta Function
+# 6.3 Impulse Functions and the Dirac Delta Function
 
 In engineering systems, forces acting over very brief durations or concentrated point loads on structures occur frequently. For example, consider an elastic ball of mass \(m\) moving at velocity \(v_0\) colliding with a rigid wall. During a short contact period \(\epsilon\), the wall exerts an intense opposing contact force \(f(t)\). The area under the force-time curve is the total impulse \(I\):
 

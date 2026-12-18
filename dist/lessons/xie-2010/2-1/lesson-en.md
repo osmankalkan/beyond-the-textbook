@@ -1,6 +1,6 @@
-# §2.1 · The method of separation of variables
+# 2.1 · The method of separation of variables
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.1, printed pp.16–19 / PDF pp.34–37, Examples 2.1–2.3. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.1, printed pp.16–19 / PDF pp.34–37, Examples 2.1–2.3. This is an original English study adaptation.
 
 ## Study sequence
 
@@ -164,7 +164,7 @@ For <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>′</mo
 - Did I apply the initial condition?
 - Did I substitute back and state the interval?
 
-Completing this step completes §2.1 only. The next topic follows after review.
+Completing this step completes 2.1 only. The next topic follows after review.
 
 
 ---

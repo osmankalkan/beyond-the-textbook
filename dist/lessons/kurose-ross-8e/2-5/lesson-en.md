@@ -1,12 +1,12 @@
-# §2.5 Peer-to-Peer File Distribution & BitTorrent
+# 2.5 Peer-to-Peer File Distribution & BitTorrent
 
-> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **§2.5 Peer-to-Peer File Distribution**, **printed pp. 136–143 (PDF pp. 147–154)**; **Figures 2.22–2.24**, **Equations 2.1–2.3**; **Review Questions R21–R23 (p. 167)** and **Problems P22–P26 (pp. 173–174)**.
+> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **2.5 Peer-to-Peer File Distribution**, **printed pp. 136–143 (PDF pp. 147–154)**; **Figures 2.22–2.24**, **Equations 2.1–2.3**; **Review Questions R21–R23 (p. 167)** and **Problems P22–P26 (pp. 173–174)**.
 
 Suppose you must distribute a multi-gigabyte Linux ISO to a million users. **In client–server distribution, growing from 1,000 to 1,000,000 peers multiplies distribution time by 1,000; why does P2P (BitTorrent) self-scale instead? And how does a brand-new peer with zero chunks ever get its very first chunk?**
 
 ---
 
-## 1. Client–Server vs. P2P Scaling Math (Figures 2.22–2.23, Equations 2.1–2.3)
+## 1. Client–Server vs. P2P Scaling Math
 
 Assuming abundant Internet core bandwidth so all bottlenecks sit in access links (**Figure 2.22**):
 - File size \(F\) (bits), number of peers \(N\),
@@ -37,7 +37,7 @@ Assuming abundant Internet core bandwidth so all bottlenecks sit in access links
       <line x1="476" y1="116" x2="540" y2="147" stroke="#334155" stroke-width="2"/>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.22 (printed p. 137, PDF p. 148):</strong> File distribution model. Client–server leaves peer \(u_i\) idle, whereas P2P turns every peer into a redistributor.</figcaption>
+  <figcaption><strong>Figure 2.22:</strong> File distribution model. Client–server leaves peer \(u_i\) idle, whereas P2P turns every peer into a redistributor.</figcaption>
 </figure>
 
 > **MENTAL MODEL — Client–Server (Equation 2.1) vs. P2P (Equations 2.2–2.3):**
@@ -64,12 +64,12 @@ When all peers share upload rate \(u_i = u\), as \(N \to \infty\), \(D_{\mathrm{
       <text x="26" y="88" text-anchor="middle" font-size="9" font-weight="700" fill="#181a14" transform="rotate(-90 26 88)">Time (hours)</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.23 (printed p. 140, PDF p. 151):</strong> With \(F/u = 1\) hr and \(u_s = 10u\), Client–Server hits 3.5 hr at \(N = 35\), whereas P2P stays under 1 hr for any \(N\).</figcaption>
+  <figcaption><strong>Figure 2.23:</strong> With \(F/u = 1\) hr and \(u_s = 10u\), Client–Server hits 3.5 hr at \(N = 35\), whereas P2P stays under 1 hr for any \(N\).</figcaption>
 </figure>
 
 ---
 
-## 2. BitTorrent: Torrent, Tracker, Rarest First, and Tit-for-Tat (Figure 2.24)
+## 2. BitTorrent: Torrent, Tracker, Rarest First, and Tit-for-Tat
 
 **BitTorrent** (Bram Cohen) splits a file into equal-size **256 KB chunks**; the collection of participating peers is a **torrent**:
 1. **Tracker & Neighboring Peers:** A joining peer **Alice** registers with the **tracker**, which returns a random list of **~50 peers**. Alice opens concurrent TCP connections to form her neighboring peers.
@@ -100,19 +100,19 @@ When all peers share upload rate \(u_i = u\), as \(N \to \infty\), \(D_{\mathrm{
       <line x1="425" y1="114" x2="532" y2="148" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.6"/>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.24 (printed p. 141, PDF p. 152):</strong> BitTorrent architecture. Alice fetches a peer list from the tracker and trades 256 KB chunks via <em>rarest first</em> and <em>tit-for-tat</em>.</figcaption>
+  <figcaption><strong>Figure 2.24:</strong> BitTorrent architecture. Alice fetches a peer list from the tracker and trades 256 KB chunks via <em>rarest first</em> and <em>tit-for-tat</em>.</figcaption>
 </figure>
 
 ---
 
-## 3. Overlay Networks & DHT (§2.5 End, R23, P25)
+## 3. Overlay Networks & DHT
 
 - **Overlay Network (R23 & P25):** Peers form the **nodes**, and active TCP connections between peers form the **edges** of the logical overlay graph. **Underlying physical routers (\(M\)) are NOT part of the overlay!** For \(N\) peers in a full mesh, there are \(N\) nodes and \(N(N-1)/2\) overlay edges.
 - **Distributed Hash Table (DHT):** A simple database whose records are distributed across P2P peers (also used in trackerless BitTorrent).
 
 ---
 
-> **EXAM SUMMARY — 4 Golden Rules for §2.5:**
+> **EXAM SUMMARY — 4 Golden Rules for 2.5:**
 > 1. **Self-Scaling:** \(D_{\mathrm{CS}}\) grows linearly (\(NF/u_s\)), while \(D_{\mathrm{P2P}}\) stays bounded by \(\max\{F/u_s, F/d_{\min}, NF/(u_s + \sum u_i)\}\).
 > 2. **First Chunk & 10 s / 30 s (R21–R22):** Newcomers get their first 256 KB chunk via 30 s *optimistic unchoke*; top-4 rates refresh every 10 s.
 > 3. **Rarest First:** Request the missing chunk with the fewest neighbor copies first.

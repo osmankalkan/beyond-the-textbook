@@ -8,7 +8,7 @@ const recordsTag = T('Kayıtlar & Güvenlik', 'Records & Security');
 export const questions = [
   choice(
     basics,
-    T('DNS protokolünün taşıma katmanı ve port numarası (§2.4.1)', 'DNS transport protocol and port number (§2.4.1)'),
+    T('DNS protokolünün taşıma katmanı ve port numarası (2.4.1)', 'DNS transport protocol and port number (2.4.1)'),
     T('DNS uygulama katmanı protokolü varsayılan olarak hangi taşıma protokolü ve port numarası üzerinden çalışır?',
       'Which transport-layer protocol and default port number does DNS use?'),
     T(
@@ -23,8 +23,8 @@ export const questions = [
     ),
     0,
     [
-      T('Kısa tekil sorgu-yanıt mesajları el sıkışma gecikmesi istemez (§2.4.1, basılı s. 123).',
-        'Short single-packet lookups avoid TCP handshake overhead (§2.4.1, printed p. 123).'),
+      T('Kısa tekil sorgu-yanıt mesajları el sıkışma gecikmesi istemez (2.4.1, basılı s. 123).',
+        'Short single-packet lookups avoid TCP handshake overhead (2.4.1, printed p. 123).'),
       T('HTTP 80, SMTP 25 kullanır; DNS ise UDP üzerinde well-known port 53’tedir.',
         'HTTP uses 80 and SMTP uses 25; DNS runs over UDP on port 53.')
     ],
@@ -33,7 +33,7 @@ export const questions = [
   ),
   choice(
     basics,
-    T('Neden merkezi tek DNS sunucusu kullanılmaz? (§2.4.2)', 'Why DNS is distributed rather than centralized (§2.4.2)'),
+    T('Neden merkezi tek DNS sunucusu kullanılmaz? (2.4.2)', 'Why DNS is distributed rather than centralized (2.4.2)'),
     T('İnternet’teki tüm ad-IP eşlemelerini tek bir merkezi DNS sunucusunda tutmak neden ölçeklenebilir değildir?',
       'Why is a single centralized DNS server unsuitable for the modern Internet?'),
     T(
@@ -48,8 +48,8 @@ export const questions = [
     ),
     0,
     [
-      T('§2.4.2 (basılı s. 126): Dört temel sorun listelenir (arıza, trafik, uzaklık, bakım).',
-        '§2.4.2 (printed p. 126) lists four specific scaling bottlenecks.'),
+      T('2.4.2 (basılı s. 126): Dört temel sorun listelenir (arıza, trafik, uzaklık, bakım).',
+        '2.4.2 (printed p. 126) lists four specific scaling bottlenecks.'),
       T('Avustralya’dan New York’a her Web tıklamasında gitmek + tek sunucunun çökmesi tüm İnternet’i durdururdu.',
         'A single crash would stop the Internet, and distant continents would face massive round-trip delays.')
     ],
@@ -98,8 +98,8 @@ export const questions = [
     ),
     0,
     [
-      T('§2.4.1 & §2.4.3 (basılı s. 124, 132): "permits a company’s mail server and Web server to have identical (aliased) hostnames."',
-        '§2.4.1 & §2.4.3 (pp. 124, 132): MX permits identical aliased hostnames for mail and Web.'),
+      T('2.4.1 & 2.4.3 (basılı s. 124, 132): "permits a company’s mail server and Web server to have identical (aliased) hostnames."',
+        '2.4.1 & 2.4.3 (pp. 124, 132): MX permits identical aliased hostnames for mail and Web.'),
       T('Posta uygulamaları Type=MX, Web istemcileri Type=CNAME/A sorgular (Tekrar Sorusu R19).',
         'Mail clients query Type=MX while Web clients query Type=CNAME/A (Review R19).')
     ],
@@ -108,7 +108,7 @@ export const questions = [
   ),
   choice(
     recordsTag,
-    T('Type=NS Kaydının Name ve Value Alanları (§2.4.3)', 'Name and Value fields of a Type=NS Record (§2.4.3)'),
+    T('Type=NS Kaydının Name ve Value Alanları (2.4.3)', 'Name and Value fields of a Type=NS Record (2.4.3)'),
     T('Bir DNS sunucusunda `(umass.edu, dns.umass.edu, NS)` kaynak kaydı neyi ifade eder?',
       'What does the DNS resource record `(umass.edu, dns.umass.edu, NS)` specify?'),
     T(
@@ -158,7 +158,7 @@ export const questions = [
   ),
   choice(
     recordsTag,
-    T('DNS Güvenliği: 2002 Kök DDoS vs 2016 Dyn TLD Saldırısı (§2.4.3)', 'DNS Security: 2002 Root DDoS vs. 2016 Dyn TLD Attack (§2.4.3)'),
+    T('DNS Güvenliği: 2002 Kök DDoS vs 2016 Dyn TLD Saldırısı (2.4.3)', 'DNS Security: 2002 Root DDoS vs. 2016 Dyn TLD Attack (2.4.3)'),
     T('2002’de 13 kök DNS sunucusuna yapılan ICMP DDoS saldırısı kullanıcıları neredeyse hiç etkilemezken, 2016’da `.com` TLD sağlayıcısı Dyn’e yapılan Mirai botnet saldırısı neden büyük kesintiye yol açtı?',
       'Why did the 2002 ICMP DDoS against all 13 root servers cause minimal disruption, while the 2016 Mirai attack on `.com` provider Dyn caused major outages?'),
     T(

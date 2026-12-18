@@ -33,7 +33,7 @@ export function createBookshelf(dialog, onOpenLesson, onOpenMap) {
       `<details class="shelf-chapter" ${activeLesson?.chapterNumber === number ? 'open' : ''}>
         <summary><span class="shelf-chapter-number">${escape(number)}</span><span><strong>${escape(lessons[0].chapterTitle)}</strong><small>${escape(translate('retroReadyLessons', lessons.length))}</small></span><span class="shelf-chapter-disclosure" aria-hidden="true"></span></summary>
         <ul class="shelf-contents">${lessons.map(lesson =>
-          `<li><button type="button" data-preview-lesson="${escape(lesson.id)}"><span>§${escape(lesson.section)}</span><strong>${escape(lesson.title)}</strong><span aria-hidden="true">→</span></button></li>`
+          `<li><button type="button" data-preview-lesson="${escape(lesson.id)}"><span>${escape(lesson.section)}</span><strong>${escape(lesson.title)}</strong><span aria-hidden="true">→</span></button></li>`
         ).join('')}</ul>
       </details>`
     ).join('')}</div>`;
@@ -49,7 +49,7 @@ export function createBookshelf(dialog, onOpenLesson, onOpenMap) {
     const stats = countLessonProgress(progress[lesson.id], lesson);
     const highlights = lesson.highlights || [];
     body.innerHTML = `<article class="shelf-preview">
-      <p class="eyebrow">§${escape(lesson.section)} · ${escape(translate('progressPill', stats.completed, stats.total))}</p>
+      <p class="eyebrow">${escape(lesson.section)} · ${escape(translate('progressPill', stats.completed, stats.total))}</p>
       <h3>${escape(lesson.title)}</h3>
       <p>${escape(lesson.subtitle)}</p>
       ${highlights.length ? `<ul>${highlights.map(item => `<li>${escape(item)}</li>`).join('')}</ul>` : ''}

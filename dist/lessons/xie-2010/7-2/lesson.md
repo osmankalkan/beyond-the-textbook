@@ -1,4 +1,4 @@
-# §7.2 Operatör Yöntemi: Karakteristik Determinant, Sabit Elemesi ve Cramer Kuralı
+# 7.2 Operatör Yöntemi: Karakteristik Determinant, Sabit Elemesi ve Cramer Kuralı
 
 Diferansiyel denklem sistemlerini çözmenin en güçlü ve zarif yollarından biri, türev işlemini bir cebirsel büyüklük gibi ele alan **diferansiyel operatör** \(D \equiv d/dt\) yaklaşımıdır. Bu yöntemde sabit katsayılı türevler \(D\) cinsinden polinomlara dönüştürülür; böylece diferansiyel sistem bir operatör matrisi formuna kavuşur. Matrisin determinantı alınarak sistem tek bir skaler karakteristik denkleme indirgenir. Ancak bu cebirsel kolaylık kritik bir kuralı beraberinde getirir: diferansiyel operatörler skaler sayılar gibi her zaman değişmeli değildir; özellikle homojen olmayan sistemlerde operatörler fonksiyonlardan önce uygulanmalıdır.
 

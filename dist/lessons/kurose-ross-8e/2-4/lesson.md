@@ -1,12 +1,12 @@
-# §2.4 DNS — İnternet’in Dizin Hizmeti (Hiyerarşi, Önbellek, Kayıtlar ve Güvenlik)
+# 2.4 DNS — İnternet’in Dizin Hizmeti (Hiyerarşi, Önbellek, Kayıtlar ve Güvenlik)
 
-> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **§2.4 DNS—The Internet’s Directory Service** (§2.4.1–§2.4.3), **basılı s. 122–136 (PDF s. 133–147)**; **Şekil 2.17–2.21**; **Tekrar Soruları R19–R20 (s. 167)** ve **Problemler P18–P21 (s. 172–173)**.
+> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **2.4 DNS—The Internet’s Directory Service** (2.4.1–2.4.3), **basılı s. 122–136 (PDF s. 133–147)**; **Şekil 2.17–2.21**; **Tekrar Soruları R19–R20 (s. 167)** ve **Problemler P18–P21 (s. 172–173)**.
 
 İnsanlar `www.someschool.edu` gibi akılda kalıcı **ana bilgisayar adlarını (hostnames)** sever; yönlendiriciler ise sabit uzunluklu, hiyerarşik **IP adreslerini** (`121.7.106.83`) tercih eder. **Peki tarayıcınız bir bağlantıya tıkladığınız milisaniyede o ismin IP adresini nasıl bulur ve tek bir sunucu çökerse neden bütün İnternet durmaz?**
 
 ---
 
-## 1. DNS’in Sağladığı Hizmetler (§2.4.1)
+## 1. DNS’in Sağladığı Hizmetler
 
 **DNS (Domain Name System, RFC 1034 / 1035)** hem hiyerarşik bir sunucu ağında tutulan **dağıtık bir veri tabanıdır** hem de uç sistemlerin bu veri tabanını **UDP Port 53** üzerinden sorgulamasını sağlayan bir uygulama katmanı protokolüdür. Başlıca dört hizmet sunar:
 - **Ad → IP Çevirisi:** Tarayıcı URL’deki `www.someschool.edu` adını yerel DNS istemcisine (`gethostbyname()`) verir; IP adresi gelince HTTP port 80’e TCP açılır.
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Dağıtık Hiyerarşi, Yinelemeli vs Özyinelemeli Sorgular ve Önbellek (§2.4.2, Şekil 2.17–2.20)
+## 2. Dağıtık Hiyerarşi, Yinelemeli vs Özyinelemeli Sorgular ve Önbellek
 
 Tek bir merkezi DNS sunucusu tek hata noktası olur, aşırı trafik altında ezilir ve Avustralya’daki istemciye New York’tan yüksek gecikme yaşatırdı. Bu nedenle DNS küresel ölçekte **3 katmanlı dağıtık bir hiyerarşi** kullanır:
 1. **Kök (Root) DNS Sunucuları:** Dünya genelinde **13** mantıksal kök sunucunun (12 kuruluş yönetiminde) **1000’den fazla** kopyası vardır (**Şekil 2.18**). Yanıtta TLD sunucularının IP’sini döner.
@@ -55,7 +55,7 @@ Tek bir merkezi DNS sunucusu tek hata noktası olur, aşırı trafik altında ez
       <line x1="575" y1="116" x2="638" y2="144" stroke="#334155" stroke-width="1.6"/>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.17 Uyarlaması (basılı s. 127, PDF s. 138):</strong> DNS sunucu hiyerarşisi. Hiçbir tek sunucu tüm İnternet kayıtlarını tutmaz.</figcaption>
+  <figcaption><strong>Şekil 2.17:</strong> DNS sunucu hiyerarşisi. Hiçbir tek sunucu tüm İnternet kayıtlarını tutmaz.</figcaption>
 </figure>
 
 > **ZİHİN MODELİ — Yinelemeli (Iterative) vs Özyinelemeli (Recursive) Mesaj Sayısı (Şekil 2.19–2.20):**
@@ -95,12 +95,12 @@ $$ N_{\mathrm{msg}} = 2 \cdot (1 + H_{\mathrm{servers}}) $$
       <text x="459" y="144" text-anchor="middle" font-size="8.5" font-weight="700" fill="#181a14">6–7. Yetkili</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.19 Uyarlaması (basılı s. 129, PDF s. 140):</strong> 1 özyinelemeli + 3 yinelemeli sorgu ile toplam 8 DNS mesajı. Tüm sorgular özyinelemeli olsaydı (Şekil 2.20) yine 8 mesaj giderdi ama yük Kök ve TLD’ye yığılırdı.</figcaption>
+  <figcaption><strong>Şekil 2.19:</strong> 1 özyinelemeli + 3 yinelemeli sorgu ile toplam 8 DNS mesajı. Tüm sorgular özyinelemeli olsaydı (Şekil 2.20) yine 8 mesaj giderdi ama yük Kök ve TLD’ye yığılırdı.</figcaption>
 </figure>
 
 ---
 
-## 3. Kaynak Kayıtları (RRs) ve DNS Mesaj Biçimi (§2.4.3, Şekil 2.21)
+## 3. Kaynak Kayıtları (RRs) ve DNS Mesaj Biçimi
 
 DNS veri tabanındaki her satır dörtlü bir **Kaynak Kaydıdır (Resource Record)**: `(Name, Value, Type, TTL)`:
 
@@ -132,12 +132,12 @@ DNS veri tabanındaki her satır dörtlü bir **Kaynak Kaydıdır (Resource Reco
       <text x="635" y="42" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">12 bayt</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.21 Uyarlaması (basılı s. 133, PDF s. 144):</strong> Hem DNS sorgu hem DNS yanıt mesajlarının ortak biçimi.</figcaption>
+  <figcaption><strong>Şekil 2.21:</strong> Hem DNS sorgu hem DNS yanıt mesajlarının ortak biçimi.</figcaption>
 </figure>
 
 ---
 
-> **SINAV ÖZETİ — §2.4’te 4 Altın Kural:**
+> **SINAV ÖZETİ — 2.4’te 4 Altın Kural:**
 > 1. **UDP Port 53:** DNS taşıma katmanında UDP (port 53) kullanır.
 > 2. **1 Özyinelemeli + 3 Yinelemeli (8 Mesaj):** Ara yetkili sunucu varsa **10 mesaj**; TLD önbellekteyse **6 mesaj**; hedef önbellekteyse **2 mesaj**.
 > 3. **Kayıt Tipleri (`A`, `NS`, `CNAME`, `MX`):** `foo.com` hem Web hem posta sunucusuysa Web için `CNAME`/`A`, posta sunucusu için `MX` sorgulanır (**R19**).

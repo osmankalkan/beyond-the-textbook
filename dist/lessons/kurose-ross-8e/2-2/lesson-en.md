@@ -1,12 +1,12 @@
-# §2.2 The Web and HTTP (Connections, Messages, Cookies, Caching, and HTTP/2)
+# 2.2 The Web and HTTP (Connections, Messages, Cookies, Caching, and HTTP/2)
 
-> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **§2.2 The Web and HTTP** (§2.2.1–§2.2.6), **printed pp. 95–116 (PDF pp. 106–127)**; **Figures 2.6–2.13**; **Review Questions R10–R14 (p. 166)** and **Problems P1, P3–P13 (pp. 168–171)**.
+> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **2.2 The Web and HTTP** (2.2.1–2.2.6), **printed pp. 95–116 (PDF pp. 106–127)**; **Figures 2.6–2.13**; **Review Questions R10–R14 (p. 166)** and **Problems P1, P3–P13 (pp. 168–171)**.
 
 When you click a single hyperlink in your browser, you rarely fetch just one file—you typically trigger **dozens of separate objects**: a base HTML document, stylesheets, scripts, and images. **Does your browser knock on the server’s door anew for every single image, or pull them down a single open channel? And if HTTP servers forget every visitor immediately, how does your shopping cart survive until next week?**
 
 ---
 
-## 1. Overview of HTTP: Objects, TCP, and Statelessness (§2.2.1, Figure 2.6)
+## 1. Overview of HTTP: Objects, TCP, and Statelessness
 
 The Web’s application-layer protocol, **HTTP (HyperText Transfer Protocol)** (**RFC 1945, 7230, 7540**), defines the structure and exchange rules between two programs: an HTTP client (browser) and an HTTP server (e.g., Apache) running on different end systems.
 
@@ -41,12 +41,12 @@ The Web’s application-layer protocol, **HTTP (HyperText Transfer Protocol)** (
       <text x="342" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">HTTP Response (Resends Object)</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.6 (printed p. 97, PDF p. 108):</strong> HTTP request-response behavior. Clients and servers exchange messages through TCP socket interfaces; the server retains no client state between requests.</figcaption>
+  <figcaption><strong>Figure 2.6:</strong> HTTP request-response behavior. Clients and servers exchange messages through TCP socket interfaces; the server retains no client state between requests.</figcaption>
 </figure>
 
 ---
 
-## 2. Non-Persistent and Persistent Connections: RTT Math (§2.2.2, Figure 2.7)
+## 2. Non-Persistent and Persistent Connections: RTT Math
 
 Should each HTTP request/response pair open a brand-new TCP connection, or should all objects share one open TCP pipe?
 
@@ -94,12 +94,12 @@ For \(N = 8\) small objects (neglecting transmission time and DNS), serial non-p
       <text x="394" y="194" font-size="9.5" fill="#047857">One TCP connection stays open; 8 requests sent back-to-back</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.7 (printed pp. 100–101, PDF pp. 111–112):</strong> Each non-persistent connection pays 2 RTTs of handshake plus request overhead; HTTP/1.1 persistent pipelining fetches all 8 referenced objects in 1 additional RTT.</figcaption>
+  <figcaption><strong>Figure 2.7:</strong> Each non-persistent connection pays 2 RTTs of handshake plus request overhead; HTTP/1.1 persistent pipelining fetches all 8 referenced objects in 1 additional RTT.</figcaption>
 </figure>
 
 ---
 
-## 3. HTTP Message Format (§2.2.3, Figures 2.8–2.9)
+## 3. HTTP Message Format
 
 HTTP/1.x messages are written in **human-readable ASCII text**. Each line ends with carriage return + line feed (`<cr><lf>`), and a **blank line** (`<cr><lf>`) always separates headers from the entity body.
 
@@ -140,12 +140,12 @@ HTTP/1.x messages are written in **human-readable ASCII text**. Each line ends w
       <text x="534" y="151" text-anchor="middle" font-size="9.5" fill="#334155">Entity Body (Object bytes; empty in 304 / HEAD)</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figures 2.8 &amp; 2.9 (printed pp. 102–104, PDF pp. 113–115):</strong> General format of ASCII HTTP request and response messages. The object’s type is officially indicated by <code>Content-Type:</code>, not by the filename extension.</figcaption>
+  <figcaption><strong>Figures 2.8 &amp; 2.9:</strong> General format of ASCII HTTP request and response messages. The object’s type is officially indicated by <code>Content-Type:</code>, not by the filename extension.</figcaption>
 </figure>
 
 ---
 
-## 4. User-Server State over Stateless HTTP: Cookies (§2.2.4, Figure 2.10)
+## 4. User-Server State over Stateless HTTP: Cookies
 
 Because HTTP servers are stateless, Web sites use **cookies** (**RFC 6265**) to recognize returning users, maintain shopping carts, or provide one-click checkout. Cookie technology consists of **four components**:
 1. A **`Set-cookie:`** header line in the HTTP response (`Set-cookie: 1678`),
@@ -175,12 +175,12 @@ While cookies create a convenient user session layer atop stateless HTTP, combin
       <text x="355" y="168" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0369a1">4. Cookie-specific Response</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.10 (printed p. 106, PDF p. 117):</strong> The four components of cookies create a stateful session layer atop stateless HTTP using <code>Set-cookie</code>, <code>Cookie</code>, browser storage, and a back-end database.</figcaption>
+  <figcaption><strong>Figure 2.10:</strong> The four components of cookies create a stateful session layer atop stateless HTTP using <code>Set-cookie</code>, <code>Cookie</code>, browser storage, and a back-end database.</figcaption>
 </figure>
 
 ---
 
-## 5. Web Caching (Proxy Servers) and Conditional GET (§2.2.5, Figures 2.11–2.13)
+## 5. Web Caching (Proxy Servers) and Conditional GET
 
 A **Web cache** (or **proxy server**) satisfies HTTP requests on behalf of an origin server, acting as a **server** to browsers and as a **client** to origin servers (**Figure 2.11**).
 
@@ -222,12 +222,12 @@ The cache includes **`If-modified-since:`** (matching the stored `Last-Modified`
       <line x1="494" y1="66" x2="548" y2="96" stroke="#475569" stroke-width="2"/>
     </svg>
   </div>
-  <figcaption><strong>Adapted from Figure 2.13 (printed pp. 111–113, PDF pp. 122–124):</strong> Installing a local Web cache drops access link intensity from 1.0 to 0.6 without an expensive link upgrade; Conditional GET uses <code>If-modified-since</code> and <code>304 Not Modified</code> to avoid resending unchanged objects.</figcaption>
+  <figcaption><strong>Figure 2.13:</strong> Installing a local Web cache drops access link intensity from 1.0 to 0.6 without an expensive link upgrade; Conditional GET uses <code>If-modified-since</code> and <code>304 Not Modified</code> to avoid resending unchanged objects.</figcaption>
 </figure>
 
 ---
 
-## 6. HTTP/2: Frame Interleaving, HOL Blocking, and Server Push (§2.2.6)
+## 6. HTTP/2: Frame Interleaving, HOL Blocking, and Server Push
 
 Sending an entire Web page over one HTTP/1.1 persistent TCP connection suffers from **Head-of-Line (HOL) blocking**: a large video clip near the top of a page monopolizes the link while small objects behind it wait. Opening up to 6 parallel TCP connections works around HOL blocking and grabs extra TCP congestion-control bandwidth share, but wastes server sockets.
 
@@ -263,5 +263,5 @@ $$ N_{\mathrm{HTTP/2}} = F_s \cdot (1 + S) $$
       <text x="360" y="174" text-anchor="middle" font-size="10" fill="var(--muted-ink,#52634c)">HTTP/2 · Single TCP Connection · Binary Frames · Weights (1–256) · Server Push · Leading toward HTTP/3 over QUIC</text>
     </svg>
   </div>
-  <figcaption><strong>Adapted from §2.2.6 (printed pp. 114–115, PDF pp. 125–126):</strong> Splitting HTTP responses into binary frames and interleaving them on one TCP connection eliminates Head-of-Line blocking behind large media objects.</figcaption>
+  <figcaption><strong>2.2.6:</strong> Splitting HTTP responses into binary frames and interleaving them on one TCP connection eliminates Head-of-Line blocking behind large media objects.</figcaption>
 </figure>

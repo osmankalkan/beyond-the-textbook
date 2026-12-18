@@ -1,6 +1,6 @@
-# §2.3 · Exact differential equations and integrating factors
+# 2.3 · Exact differential equations and integrating factors
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.3, printed pp.31–54 / PDF pp.49–72, Examples 2.13–2.29. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.3, printed pp.31–54 / PDF pp.49–72, Examples 2.13–2.29. This is an original English study adaptation.
 
 ## What you will learn
 

@@ -15,11 +15,11 @@ export const applicationPrinciplesLesson = {
   labFamily:'application-principles',
   downloadName:T('2-1-ag-uygulamalari.md','2-1-network-applications.md'),
   highlights:T(['İstemci–sunucu ve P2P','Süreçler ve soketler','TCP, UDP ve uygulama gereksinimleri'],['Client–server and P2P','Processes and sockets','TCP, UDP, and application requirements']),
-  sourceSummary:T('Kurose & Ross, 8. baskı, §2.1, s. 82–95. Dağıtım deneyi §2.5’e hazırlıktır.','Kurose & Ross, 8th edition, §2.1, pp. 82–95. The distribution experiment previews §2.5.'),
+  sourceSummary:T('Kurose & Ross, 8. baskı, 2.1, s. 82–95. Dağıtım deneyi 2.5’e hazırlıktır.','Kurose & Ross, 8th edition, 2.1, pp. 82–95. The distribution experiment previews 2.5.'),
   notesPlaceholder:T('Hangi gereksinim taşıma seçimini değiştirdi?','Which requirement changed your transport choice?'),
   modelLimits:T('Taşıma deneyi senaryoları nitel karşılaştırır. Dağıtım deneyi ideal alt sınırları hesaplar.','The transport experiment compares scenarios qualitatively. The distribution experiment computes ideal lower bounds.'),
   presentation:{
-    clinicEyebrow:T('§2.1 · Ağ uygulamaları','§2.1 · Network applications'),
+    clinicEyebrow:T('2.1 · Ağ uygulamaları','2.1 · Network applications'),
     lab:T('Taşıma ve dağıtım labları','Transport and distribution labs'),
     practice:T('Çözümler ve sorular','Worked cases and questions'),
     practiceTitle:T('Gereksinimi, mimariyi ve sınırı gerekçelendir.','Justify the requirement, architecture, and bound.'),

@@ -8,7 +8,7 @@ const accessTag = T('Erişim & Hesaplama', 'Access & Calculations');
 export const questions = [
   choice(
     basics,
-    T('E-posta sisteminin üç temel bileşeni (§2.3, Şekil 2.14)', 'Three core components of Internet e-mail (§2.3, Fig. 2.14)'),
+    T('E-posta sisteminin üç temel bileşeni (2.3, Şekil 2.14)', 'Three core components of Internet e-mail (2.3, Fig. 2.14)'),
     T('Kurose & Ross Şekil 2.14’e göre İnternet e-posta sisteminin üç ana bileşeni aşağıdakilerden hangisidir?',
       'According to Kurose & Ross Figure 2.14, what are the three major components of the Internet e-mail system?'),
     T(
@@ -33,7 +33,7 @@ export const questions = [
   ),
   choice(
     basics,
-    T('Alıcı sunucusu kapalıyken ileti nerede bekler? (§2.3.1)', 'Where does mail wait if recipient server is down? (§2.3.1)'),
+    T('Alıcı sunucusu kapalıyken ileti nerede bekler? (2.3.1)', 'Where does mail wait if recipient server is down? (2.3.1)'),
     T('Alice (Hong Kong) Bob’a (St. Louis) e-posta gönderdiğinde Bob’un posta sunucusu geçici olarak kapalıysa ileti nerede tutulur ve ne yapılır?',
       'When Alice (Hong Kong) e-mails Bob (St. Louis) while Bob’s mail server is temporarily down, where is the message held?'),
     T(
@@ -58,7 +58,7 @@ export const questions = [
   ),
   choice(
     smtpTag,
-    T('SMTP’nin 7-bit ASCII kısıtı ve port numarası (§2.3.1)', 'SMTP 7-bit ASCII restriction & port (§2.3.1)'),
+    T('SMTP’nin 7-bit ASCII kısıtı ve port numarası (2.3.1)', 'SMTP 7-bit ASCII restriction & port (2.3.1)'),
     T('SMTP (RFC 5321) hakkında aşağıdaki ifadelerden hangisi DOĞRUDUR?',
       'Which statement about SMTP (RFC 5321) is TRUE?'),
     T(
@@ -83,7 +83,7 @@ export const questions = [
   ),
   choice(
     smtpTag,
-    T('SMTP el sıkışma komut sırası (§2.3.1)', 'SMTP handshake command order (§2.3.1)'),
+    T('SMTP el sıkışma komut sırası (2.3.1)', 'SMTP handshake command order (2.3.1)'),
     T('`telnet hamburger.edu 25` ile bağlanıldığında `220` karşılamasından sonra ileti göndermek için kullanılan 5 temel SMTP komutu hangi sırayla verilir?',
       'After receiving the `220` greeting on port 25, in what order does an SMTP client issue its five core commands?'),
     T(
@@ -123,8 +123,8 @@ export const questions = [
     ),
     0,
     [
-      T('Birisi zarf (protokol el sıkışması), diğeri zarfın içindeki mektup başlığıdır (§2.3.2, basılı s. 121).',
-        'One belongs to the outer protocol envelope, the other to the inner letter (§2.3.2, printed p. 121).'),
+      T('Birisi zarf (protokol el sıkışması), diğeri zarfın içindeki mektup başlığıdır (2.3.2, basılı s. 121).',
+        'One belongs to the outer protocol envelope, the other to the inner letter (2.3.2, printed p. 121).'),
       T('Spam gönderenler `From:` başlığını kolayca sahteleyebilir; ikisinin aynı olması zorunlu değildir.',
         'Spammers routinely forge the inner `From:` header; the two are independent.')
     ],
@@ -158,7 +158,7 @@ export const questions = [
   ),
   choice(
     accessTag,
-    T('Push vs Pull: Bob neden SMTP ile posta çekemez? (§2.3.3)', 'Push vs. Pull: Why can’t Bob pull mail with SMTP? (§2.3.3)'),
+    T('Push vs Pull: Bob neden SMTP ile posta çekemez? (2.3.3)', 'Push vs. Pull: Why can’t Bob pull mail with SMTP? (2.3.3)'),
     T('Bob’un kullanıcı aracısı (Outlook veya Gmail) kendi posta sunucusundaki kutudan e-postalarını almak için neden SMTP kullanamaz; hangi protokolleri kullanır?',
       'Why cannot Bob’s user agent use SMTP to retrieve messages from his mailbox, and which protocols are used instead?'),
     T(
@@ -175,8 +175,8 @@ export const questions = [
     [
       T('Bir sunucuya veri göndermek "push", sunucudaki kutudan veri istemek "pull" işlemidir.',
         'Pushing mail into a server vs. pulling mail out of a mailbox require opposite initiation directions.'),
-      T('§2.3.3 (basılı s. 122, Şekil 2.16): Webmail için HTTP, masaüstü istemciler için IMAP (RFC 3501).',
-        'Per §2.3.3 (printed p. 122, Fig. 2.16): HTTP for Webmail/apps or IMAP (RFC 3501) for desktop clients.')
+      T('2.3.3 (basılı s. 122, Şekil 2.16): Webmail için HTTP, masaüstü istemciler için IMAP (RFC 3501).',
+        'Per 2.3.3 (printed p. 122, Fig. 2.16): HTTP for Webmail/apps or IMAP (RFC 3501) for desktop clients.')
     ],
     T('SMTP itme (push) protokolüdür; alıcının kutudan posta çekmesi (pull) için IMAP veya HTTP gerekir.',
       'SMTP is a push protocol; pulling messages from a mailbox requires IMAP or HTTP.')

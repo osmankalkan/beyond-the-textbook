@@ -1,6 +1,6 @@
-# §1.7 Bilgisayar ağlarının ve İnternet’in tarihçesi
+# 1.7 Bilgisayar ağlarının ve İnternet’in tarihçesi
 
-> Kurose ve Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, §1.7.1–§1.7.5, basılı s. 58–64 (PDF 69–75).
+> Kurose ve Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, 1.7.1–1.7.5, basılı s. 58–64 (PDF 69–75).
 
 Bir tarayıcı açtığında en az üç ayrı gelişmenin izini görürsün. Paketler bir ağı paylaşır, ortak kurallar farklı ağları birleştirir ve Web bu altyapıda belgeleri getirir. Her dönüm noktasını çözdüğü problemle eşleştir.
 
@@ -30,10 +30,10 @@ $$ \Delta t = t_2 - t_1 $$
 CERN’de **1989–1991** arasında geliştirilen Web, tarayıcı, HTTP ve HTML ile bağlantılı belgeleri erişilebilir yaptı. İnternet daha önce de e-posta gibi uygulamaları taşıyordu. **1995**’te NSFNET omurgası kapatıldıktan sonra omurga trafiğini ticari sağlayıcılar taşıdı. Belgelerin kullanılabilirliğiyle omurganın işletilmesi iki farklı gelişmedir.
 
 <figure class="lesson-figure">
-  <svg viewBox="0 0 420 170" role="img" aria-label="Bir Web isteğinin dayandığı katmanlar ve ağlar. Özgün şema, §1.7." font-family="system-ui, sans-serif" font-size="13">
+  <svg viewBox="0 0 420 170" role="img" aria-label="Bir Web isteğinin dayandığı katmanlar ve ağlar. Özgün şema, 1.7." font-family="system-ui, sans-serif" font-size="13">
     <rect x="90" y="15" width="240" height="34" rx="6" fill="#855239"/><text x="210.0" y="37" text-anchor="middle" fill="#fff">Web belgeleri</text><path d="M210 49 L210 67" stroke="#526b60" stroke-width="2" fill="none"/><rect x="90" y="67" width="240" height="34" rx="6" fill="#315d50"/><text x="210.0" y="89" text-anchor="middle" fill="#fff">TCP/IP ile ağlar arası iletişim</text><path d="M210 101 L210 119" stroke="#526b60" stroke-width="2" fill="none"/><rect x="90" y="119" width="240" height="34" rx="6" fill="#315d50"/><text x="210.0" y="141" text-anchor="middle" fill="#fff">Erişim ağları ve omurgalar</text>
   </svg>
-  <figcaption>Bir Web isteğinin dayandığı katmanlar ve ağlar. Özgün şema, §1.7.</figcaption>
+  <figcaption>Bir Web isteğinin dayandığı katmanlar ve ağlar. Özgün şema, 1.7.</figcaption>
 </figure>
 
 ## 2000’ler ve sonrası: Hareketli uçlar, yakın içerik

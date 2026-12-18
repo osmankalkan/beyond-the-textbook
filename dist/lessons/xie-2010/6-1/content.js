@@ -23,18 +23,18 @@ export const laplaceLesson = {
   downloadName: text('6-1-laplace-donusumu.md', '6-1-the-laplace-transform.md'),
   highlights: text(
     [
-      'Laplace dönüşümünün tanımı: e^{-st} sönüm çekirdeği ile has olmayan integral',
-      'Üstel mertebe ve yakınsama apsisi (s > s₀ koşulu)',
-      'Euler formülü e^{iωt} ile cos ωt ve sin ωt dönüşümlerinin eşzamanlı hesabı',
-      'Türevin Laplace dönüşümü L{f\'} = s F(s) − f(0) ile diferansiyel denklemin cebirselleştirilmesi',
-      'Birinci kaydırma L{e^{at}f(t)} = F(s − a) ve s bölgesinde türev L{t^n f(t)} = (−1)^n d^nF/ds^n kuralları'
+      'Laplace tanımı',
+      'Temel dönüşümler',
+      'Lineerlik ve kaydırma',
+      'Yakınsama bölgesi',
+      'İlk örnekler'
     ],
     [
-      'Laplace transform definition: improper integral weighted by damping kernel e^{-st}',
-      'Functions of exponential order and abscissa of convergence (s > s₀ boundary)',
-      'Simultaneous derivation of cos ωt and sin ωt via Euler’s identity e^{iωt}',
-      'Transform of derivatives L{f\'} = s F(s) − f(0) turning differential equations into algebra',
-      'First shifting theorem L{e^{at}f(t)} = F(s − a) and s-domain differentiation L{t^n f(t)} = (−1)^n d^nF/ds^n'
+      'Laplace definition',
+      'Elementary transforms',
+      'Linearity & shifting',
+      'Convergence region',
+      'Intro examples'
     ]
   ),
   notesPlaceholder: text(
@@ -42,15 +42,15 @@ export const laplaceLesson = {
     'How should I check the convergence abscissa s > s₀ and minus signs when applying derivative and shifting properties?'
   ),
   sourceSummary: text(
-    '§6.1 The Laplace Transform, s.244–249 (PDF s.263–267, Örnek 6.1–6.5 ve Tablo A.4) temelinde hazırlanmış derinlemesine konu anlatımı ve sınav kliniği.',
-    'In-depth instructional module and exam clinic based on §6.1 The Laplace Transform, pp. 244–249 (PDF pp. 263–267, Examples 6.1–6.5, and Table A.4).'
+    '6.1 The Laplace Transform, s.244–249 (PDF s.263–267, Örnek 6.1–6.5 ve Tablo A.4) temelinde hazırlanmış derinlemesine konu anlatımı ve sınav kliniği.',
+    'In-depth instructional module and exam clinic based on 6.1 The Laplace Transform, pp. 244–249 (PDF pp. 263–267, Examples 6.1–6.5, and Table A.4).'
   ),
   modelLimits: text(
     'Laplace laboratuvarı 7 temel fonksiyon ailesini (sabit, üstel, sinüs, kosinüs, sönümlü sinüs, t·sinüs ve polinom) hem analitik hem de Simpson sayısal integrasyonuyla simüle eder. Has olmayan integral sonlu bir T ufkunda kesilir; s parametresi yakınsama apsisi s₀ sınırının altına indiğinde integral ıraksar.',
     'The Laplace workbench simulates 7 elementary families (constant, exponential, sine, cosine, damped sine, t·sine, and polynomial) both analytically and via composite Simpson quadrature. The improper integral is truncated at a finite horizon T; when s falls below the abscissa s₀, the integral diverges.'
   ),
   presentation: {
-    clinicEyebrow: text('§6.1 · LAPLACE DÖNÜŞÜMÜ · USTA KLİNİK', '§6.1 · THE LAPLACE TRANSFORM · MASTER CLINIC'),
+    clinicEyebrow: text('6.1 · LAPLACE DÖNÜŞÜMÜ · USTA KLİNİK', '6.1 · THE LAPLACE TRANSFORM · MASTER CLINIC'),
     lab: text('Laplace çekirdek sönümü ve s-spektrum laboratuvarı', 'Laplace kernel damping & s-spectrum workbench'),
     practice: text('Vize & Final hazırlığı', 'Midterm & Final preparation'),
     practiceTitle: text('Çekirdeği, kaydırmayı ve türev kurallarını 60 saniyede teşhis et', 'Diagnose kernel damping, shift, and derivative properties in 60 seconds'),

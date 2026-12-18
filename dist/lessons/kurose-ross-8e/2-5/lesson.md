@@ -1,12 +1,12 @@
-# §2.5 Eşler Arası (P2P) Dosya Dağıtımı ve BitTorrent
+# 2.5 Eşler Arası (P2P) Dosya Dağıtımı ve BitTorrent
 
-> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **§2.5 Peer-to-Peer File Distribution**, **basılı s. 136–143 (PDF s. 147–154)**; **Şekil 2.22–2.24**, **Denklemler 2.1–2.3**; **Tekrar Soruları R21–R23 (s. 167)** ve **Problemler P22–P26 (s. 173–174)**.
+> **KAYNAK:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8. Baskı, Pearson, 2021), **2.5 Peer-to-Peer File Distribution**, **basılı s. 136–143 (PDF s. 147–154)**; **Şekil 2.22–2.24**, **Denklemler 2.1–2.3**; **Tekrar Soruları R21–R23 (s. 167)** ve **Problemler P22–P26 (s. 173–174)**.
 
 Yeni bir Linux sürümünü ya da büyük bir oyun güncellemesini aynı anda 1 milyon kullanıcıya dağıtmak istiyorsunuz. **İstemci–sunucu mimarisinde kullanıcı sayısı 1.000 katına çıkınca sunucu maliyeti ve dağıtım süresi de 1.000 kat büyür; peki P2P (BitTorrent) eş sayısı arttıkça neden kendi kendini ölçekler (self-scaling)? Ve hiçbir parçası olmayan yeni bir eş ilk parçasını nasıl kapar?**
 
 ---
 
-## 1. İstemci–Sunucu vs P2P Ölçeklenme Matematiği (Şekil 2.22–2.23, Denklemler 2.1–2.3)
+## 1. İstemci–Sunucu vs P2P Ölçeklenme Matematiği
 
 Erişim bağlantılarının darboğaz oluşturduğu (çekirdekte bol bant genişliği bulunduğu) **Şekil 2.22** modelinde:
 - Dosya boyutu \(F\) (bit), alıcı eş sayısı \(N\),
@@ -37,7 +37,7 @@ Erişim bağlantılarının darboğaz oluşturduğu (çekirdekte bol bant geniş
       <line x1="476" y1="116" x2="540" y2="147" stroke="#334155" stroke-width="2"/>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.22 Uyarlaması (basılı s. 137, PDF s. 148):</strong> Dosya dağıtım modeli. İstemci–sunucuda \(u_i\) kullanılmaz; P2P’de ise her eş indirdiği bitleri diğer eşlere yeniden yükler.</figcaption>
+  <figcaption><strong>Şekil 2.22:</strong> Dosya dağıtım modeli. İstemci–sunucuda \(u_i\) kullanılmaz; P2P’de ise her eş indirdiği bitleri diğer eşlere yeniden yükler.</figcaption>
 </figure>
 
 > **ZİHİN MODELİ — İstemci–Sunucu (Denklem 2.1) vs P2P (Denklemler 2.2–2.3):**
@@ -64,12 +64,12 @@ Bütün eşlerin yükleme hızı eşit (\(u_i = u\)) iken \(N \to \infty\) durum
       <text x="26" y="88" text-anchor="middle" font-size="9" font-weight="700" fill="#181a14" transform="rotate(-90 26 88)">Süre (saat)</text>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.23 Uyarlaması (basılı s. 140, PDF s. 151):</strong> \(F/u = 1\) saat, \(u_s = 10u\) iken \(N = 35\)’te İstemci–Sunucu 3,5 saate fırlar; P2P ise her \(N\) için 1 saatin altında kalır.</figcaption>
+  <figcaption><strong>Şekil 2.23:</strong> \(F/u = 1\) saat, \(u_s = 10u\) iken \(N = 35\)’te İstemci–Sunucu 3,5 saate fırlar; P2P ise her \(N\) için 1 saatin altında kalır.</figcaption>
 </figure>
 
 ---
 
-## 2. BitTorrent: Torrent, Tracker, Rarest First ve Tit-for-Tat (Şekil 2.24)
+## 2. BitTorrent: Torrent, Tracker, Rarest First ve Tit-for-Tat
 
 **BitTorrent** (Bram Cohen) bir dosyayı tipik olarak **256 KB’lık parçalara (chunks)** böler ve o dosyayı paylaşan tüm eşlere **torrent** denir:
 1. **Tracker ve Komşu Eşler:** Yeni katılan **Alice** önce altyapı düğümü olan **tracker**’a kaydolur; tracker katılımcılar arasından rastgele bir alt küme (ör. **50 eş**) IP listesi verir. Alice bu eşlerle eşzamanlı TCP bağlantıları kurar.
@@ -100,19 +100,19 @@ Bütün eşlerin yükleme hızı eşit (\(u_i = u\)) iken \(N \to \infty\) durum
       <line x1="425" y1="114" x2="532" y2="148" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.6"/>
     </svg>
   </div>
-  <figcaption><strong>Şekil 2.24 Uyarlaması (basılı s. 141, PDF s. 152):</strong> BitTorrent mimarisi. Alice tracker’dan eş listesi alır; komşularıyla 256 KB’lık parçaları <em>rarest first</em> ve <em>tit-for-tat</em> ile takas eder.</figcaption>
+  <figcaption><strong>Şekil 2.24:</strong> BitTorrent mimarisi. Alice tracker’dan eş listesi alır; komşularıyla 256 KB’lık parçaları <em>rarest first</em> ve <em>tit-for-tat</em> ile takas eder.</figcaption>
 </figure>
 
 ---
 
-## 3. Bindirmeli Ağlar (Overlay Networks) & DHT (§2.5 Sonu, R23, P25)
+## 3. Bindirmeli Ağlar (Overlay Networks) & DHT
 
 - **Bindirmeli Ağ (Overlay Network, R23 & P25):** Bir P2P ağındaki eşler düğümleri (nodes), aralarındaki etkin TCP bağlantıları ise sanal kenarları (edges) oluşturur. **Fiziksel yönlendiriciler (\(M\) adet) overlay grafiğine dahil değildir!** Dolayısıyla her eş çiftinin TCP ile bağlı olduğu \(N\) eşli tam bir overlay ağında \(N\) düğüm ve \(N(N-1)/2\) kenar vardır.
 - **Dağıtık Özet Tablosu (DHT):** Kayıtların tüm P2P eşleri üzerine dağıtıldığı basit bir dağıtık veri tabanıdır (BitTorrent trackersız kiplerde de kullanılır).
 
 ---
 
-> **SINAV ÖZETİ — §2.5’te 4 Altın Kural:**
+> **SINAV ÖZETİ — 2.5’te 4 Altın Kural:**
 > 1. **Kendi Kendini Ölçekleme:** \(D_{\mathrm{CS}}\) doğrusal (\(NF/u_s\)), \(D_{\mathrm{P2P}}\) ise \(\max\{F/u_s, F/d_{\min}, NF/(u_s + \sum u_i)\}\) ile sınırlıdır.
 > 2. **İlk Parça & 10 sn / 30 sn (R21–R22):** Yeni eş ilk 256 KB parçasını her 30 saniyedeki *optimistic unchoke* ile alır; en iyi 4’lü ise her 10 saniyede bir yenilenir.
 > 3. **Rarest First:** Komşularda en az kopyası olan parça önce istenir.

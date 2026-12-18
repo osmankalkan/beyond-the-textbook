@@ -23,18 +23,18 @@ export const complementaryLesson = {
   downloadName: text('4-2-homojen-cozumler-karakteristik-denklem.md', '4-2-complementary-solutions.md'),
   highlights: text(
     [
-      'y = e^{λx} denemesi ve karakteristik denklem φ(λ) = 0',
-      'Farklı gerçek kökler ve hiperbolik fonksiyonlar (sinh x, cosh x)',
-      'Karmaşık eşlenik kökler λ = α ± iβ ve Euler formülü',
-      'Kutupsal biçim, De Moivre ve yarım açı formülleriyle n-inci kökler',
-      'p-katlı gerçek ve karmaşık kökler: y = v(x)e^{ax} indirgemesi ve D^p v = 0'
+      'Karakteristik denklem',
+      'Ayrık gerçek kökler',
+      'Karmaşık eşlenik kökler',
+      'Kutupsal biçim ve kökler',
+      'Katlı kökler'
     ],
     [
-      'Trial solution y = e^{λx} and the characteristic equation φ(λ) = 0',
-      'Distinct real roots and hyperbolic functions (sinh x, cosh x)',
-      'Complex conjugate roots λ = α ± iβ and Euler’s formula',
-      'Polar form, De Moivre and half-angle formulas for n-th roots',
-      'p-fold repeated real and complex roots: reduction y = v(x)e^{ax} and D^p v = 0'
+      'Characteristic equation',
+      'Distinct real roots',
+      'Complex conjugate roots',
+      'Polar form and roots',
+      'Repeated roots'
     ]
   ),
   notesPlaceholder: text(
@@ -42,15 +42,15 @@ export const complementaryLesson = {
     'What is the degree of the characteristic polynomial? Are the roots distinct real, symmetric ±β pairs, complex conjugates α±iβ, or repeated?'
   ),
   sourceSummary: text(
-    '§4.2, s.143–152 (PDF s.161–170) temelinde özgün uyarlama. Örnek 4.2–4.11, hiperbolik özdeşlikler, kutupsal kök bulma ve katlı kök indirgemesi eksiksiz kapsanmaktadır.',
-    'Original adaptation of §4.2, pp.143–152 (PDF pp.161–170). Covers Examples 4.2–4.11, hyperbolic identities, polar root extraction, and reduction of order for repeated roots.'
+    '4.2, s.143–152 (PDF s.161–170) temelinde özgün uyarlama. Örnek 4.2–4.11, hiperbolik özdeşlikler, kutupsal kök bulma ve katlı kök indirgemesi eksiksiz kapsanmaktadır.',
+    'Original adaptation of 4.2, pp.143–152 (PDF pp.161–170). Covers Examples 4.2–4.11, hyperbolic identities, polar root extraction, and reduction of order for repeated roots.'
   ),
   modelLimits: text(
     'Atölye dört ikinci mertebe karakteristik kök ailesini karşılaştırır: (D²−3D+2)y=0 (λ=1,2), (D²−4)y=0 (λ=±2 hiperbolik çift), (D²+2D+5)y=0 (λ=−1±2i sönümlü karmaşık çift) ve (D²−4D+4)y=0 (λ=2,2 çift katlı kök). Başlangıç koşulları x=0 noktasında y(0) ve y′(0) olarak uygulanır; analitik artık φ(D)y sayısal yuvarlama hassasiyetinde sıfırdır.',
     'The workshop compares four second-order characteristic root families: (D²−3D+2)y=0 (λ=1,2), (D²−4)y=0 (λ=±2 hyperbolic pair), (D²+2D+5)y=0 (λ=−1±2i damped complex pair), and (D²−4D+4)y=0 (λ=2,2 repeated double root). Initial data y(0) and y′(0) are imposed at x=0; the analytical residual φ(D)y vanishes to floating-point precision.'
   ),
   presentation: {
-    clinicEyebrow: text('§4.2 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '§4.2 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
+    clinicEyebrow: text('4.2 · VİZE ÇALIŞMASI · ÖZGÜN SORULAR', '4.2 · MIDTERM STUDY · ORIGINAL PROBLEMS'),
     lab: text('Karakteristik kök ve mod atölyesi', 'Characteristic root and mode workshop'),
     practice: text('Vize hazırlığı', 'Midterm preparation'),
     practiceTitle: text('Önce φ(λ)=0 köklerini bul, sonra her kök ailesini gerçek tabana eşle', 'Find the roots of φ(λ)=0 first, then map each root family to its real basis'),

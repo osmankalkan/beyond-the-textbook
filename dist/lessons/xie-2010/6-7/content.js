@@ -23,24 +23,18 @@ export const laplaceSummaryLesson = {
   labFamily: 'laplace-summary',
   highlights: text(
     [
-      'Laplace dönüşümünün tüm özellikleri matrisi (Tablo 6.3): Doğrusallık, 1. ve 2. kaydırma, ölçekleme, türevler ve integraller',
-      'Temel dönüşüm çiftleri ansiklopedisi (Tablo 6.4): Polinomlar, üstel, trigonometrik ve hiperbolik çekirdekler',
-      'Heaviside birim basamak H(t − a) ve Dirac delta δ(t − a) fonksiyonlarının analitik sentezi',
-      'Ters Laplace yöntem taksonomisi: Kısmi kesirler, Heaviside kapatma, tam kareye tamamlama ve konvolüsyon',
-      'Katlı kuadratik rezonans kutuplarında zaman bölgesinde t çarpanı büyümesi',
-      'Diferansiyel denklemlerde ZIR (serbest yanıt) ve ZSR (zorlanmış yanıt) ayrışımı',
-      'Aralık sınırlarında dikiş (stitching) gerektirmeyen tek formüllü süreksiz çözüm mimarisi',
-      'Mühendislik uygulamaları: SDOF titreşim, şok darbeleri, periyodik RLC devreleri ve elastik zemin kirişleri'
+      'Özellikler tablosu',
+      'Ters Laplace rehberi',
+      'Yöntem seçim matrisi',
+      '10 teşhis kartı',
+      'Bölüm sonu kliniği'
     ],
     [
-      'Master property matrix (Table 6.3): Linearity, 1st & 2nd shifting, scaling, transforms of derivatives and integrals',
-      'Transform pair catalog (Table 6.4): Polynomial, exponential, trigonometric, and hyperbolic kernels',
-      'Unified treatment of Heaviside step H(t − a) and Dirac delta δ(t − a) impulse functions',
-      'Inverse Laplace taxonomy: Partial fractions, Heaviside cover-up, completing the square, and convolution',
-      'Secular resonance growth from repeated quadratic poles in the complex frequency plane',
-      'Systematic decomposition into Zero-Input Response (ZIR) and Zero-State Response (ZSR)',
-      'Elimination of piecewise boundary stitching for discontinuous and pulse inputs',
-      'Engineering synthesis: SDOF vibrations, shock pulses, periodic RLC circuits, and elastic foundation beams'
+      'Properties table',
+      'Inverse Laplace guide',
+      'Method decision matrix',
+      '10 diagnostic cards',
+      'Capstone exam clinic'
     ]
   ),
   notesPlaceholder: text(

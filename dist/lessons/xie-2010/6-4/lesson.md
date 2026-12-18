@@ -1,4 +1,4 @@
-# §6.4 Ters Laplace Dönüşümü
+# 6.4 Ters Laplace Dönüşümü
 
 Laplace dönüşümü ile diferansiyel denklem çözümlerinde en kritik ve en çok emek gerektiren aşama, frekans bölgesinde elde edilen cebirsel \(F(s)\) fonksiyonundan zaman bölgesindeki \(f(t) = \mathcal{L}^{-1}\{F(s)\}\) çözümüne geri dönmektir.
 

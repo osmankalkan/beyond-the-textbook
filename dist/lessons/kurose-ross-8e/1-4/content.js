@@ -29,20 +29,20 @@ export const packetDelayLesson = {
   ),
   highlights: text(
     [
-      'Paket anahtarlama ve store-and-forward kuralı (§1.3.1, Şekil 1.11)',
-      'Dört düğüm gecikmesi bileşeni: d_proc, d_queue, d_trans, d_prop (§1.4.1, Şekil 1.16)',
-      'İletim gecikmesi (L/R) vs yayılma gecikmesi (d/v) ve Karavan Analojisi (Şekil 1.17)',
-      'Bant Genişliği–Gecikme Çarpımı (BDP = R·d_prop) ve bir bitin kablodaki metre boyu (v/R)',
-      'N bağlantılı yolda P paket için boru hattı (pipelining): (N + P − 1)·(L/R) + N·d_prop',
-      'Mesaj bölütleme (segmentation, Şekil 1.27) ve darboğaz (bottleneck) kuyruk birikimi'
+      'Store-and-forward kuralı',
+      'Dört düğüm gecikmesi bileşeni',
+      'İletim vs yayılma gecikmesi',
+      'BDP ve bitin metre boyu',
+      'Çok paketli boru hattı',
+      'Bölütleme ve kuyruk birikimi'
     ],
     [
-      'Packet switching and the store-and-forward rule (§1.3.1, Figure 1.11)',
-      'Four nodal delay components: d_proc, d_queue, d_trans, d_prop (§1.4.1, Figure 1.16)',
-      'Transmission delay (L/R) vs propagation delay (d/v) and the Caravan Analogy (Figure 1.17)',
-      'Bandwidth-Delay Product (BDP = R·d_prop) and the spatial width of a bit (v/R)',
-      'Multi-packet pipelining across N links: (N + P − 1)·(L/R) + N·d_prop',
-      'Message segmentation (Figure 1.27) and bottleneck router queue buildup'
+      'Store-and-forward rule',
+      'Four nodal delay components',
+      'Transmission vs. propagation',
+      'BDP and spatial bit width',
+      'Multi-packet pipelining',
+      'Segmentation and queues'
     ]
   ),
   notesPlaceholder: text(
@@ -50,8 +50,8 @@ export const packetDelayLesson = {
     'E.g., When link transmission rate R doubles, how do L/R, d/v, and the spatial width of a bit on the wire (v/R) change?'
   ),
   sourceSummary: text(
-    'James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), §1.3.1 Packet Switching (basılı s.23–26, PDF s.34–37; Şekil 1.11–1.12), §1.4 Delay, Loss, and Throughput in Packet-Switched Networks (basılı s.35–46, PDF s.46–57; Şekil 1.16–1.20) ve Bölüm 1 sonu problemleri (basılı s.67–75, PDF s.78–86; R11, R16–R19, P2, P6, P10–P12, P23, P25–P27, P31 ve Şekil 1.27) temelinde hazırlanmış özgün çift dilli öğrenme ve simülasyon modülüdür. Kaynak PDF şekilleri private/book/ altında yerel referans olarak tutulur; arayüzdeki tüm etkileşimli diyagramlar model durumundan çizilen özgün SVG uyarlamalarıdır.',
-    'Original bilingual instructional and simulation module based on James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), §1.3.1 Packet Switching (printed pp. 23–26, PDF pp. 34–37; Figures 1.11–1.12), §1.4 Delay, Loss, and Throughput in Packet-Switched Networks (printed pp. 35–46, PDF pp. 46–57; Figures 1.16–1.20), and Chapter 1 Review Questions & Problems (printed pp. 67–75, PDF pp. 78–86; R11, R16–R19, P2, P6, P10–P12, P23, P25–P27, P31, and Figure 1.27). Source PDF figures are retained locally under private/book/ for inspection; all interactive diagrams in the app are original SVG adaptations driven directly by mathematical model state.'
+    'James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), 1.3.1 Packet Switching (basılı s.23–26, PDF s.34–37; Şekil 1.11–1.12), 1.4 Delay, Loss, and Throughput in Packet-Switched Networks (basılı s.35–46, PDF s.46–57; Şekil 1.16–1.20) ve Bölüm 1 sonu problemleri (basılı s.67–75, PDF s.78–86; R11, R16–R19, P2, P6, P10–P12, P23, P25–P27, P31 ve Şekil 1.27) temelinde hazırlanmış özgün çift dilli öğrenme ve simülasyon modülüdür. Kaynak PDF şekilleri private/book/ altında yerel referans olarak tutulur; arayüzdeki tüm etkileşimli diyagramlar model durumundan çizilen özgün SVG uyarlamalarıdır.',
+    'Original bilingual instructional and simulation module based on James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), 1.3.1 Packet Switching (printed pp. 23–26, PDF pp. 34–37; Figures 1.11–1.12), 1.4 Delay, Loss, and Throughput in Packet-Switched Networks (printed pp. 35–46, PDF pp. 46–57; Figures 1.16–1.20), and Chapter 1 Review Questions & Problems (printed pp. 67–75, PDF pp. 78–86; R11, R16–R19, P2, P6, P10–P12, P23, P25–P27, P31, and Figure 1.27). Source PDF figures are retained locally under private/book/ for inspection; all interactive diagrams in the app are original SVG adaptations driven directly by mathematical model state.'
   ),
   modelLimits: text(
     'Paket iletim laboratuvarı deterministik bir ayrık-olay ve sürekli-dalga modeli kullanır. Paket boyutu L, protokol başlığı (header) dahil toplam bit sayısını temsil eder; başlık ek yükü ayrıca ayrıştırılmaz. Düğüm işleme gecikmesi (d_proc ≈ 0), rastgele çapraz trafik, tampon taşması kaynaklı paket kaybı ve bit hataları bu temel laboratuvarda sıfır kabul edilmiştir. Yönlendirici kuyruk gecikmesi (d_queue), yalnızca birinci bağlantının ikinci bağlantıdan daha hızlı olduğu (R₁ > R₂) çok paketli darboğaz senaryolarında deterministik olarak oluşur.',
@@ -59,19 +59,19 @@ export const packetDelayLesson = {
   ),
   presentation: {
     clinicEyebrow: text(
-      '§1.3.1 & §1.4 · BİLGİSAYAR AĞLARI SINAV KLİNİĞİ · ÖZGÜN ÇÖZÜMLÜ PROBLEMLER',
-      '§1.3.1 & §1.4 · COMPUTER NETWORKING EXAM CLINIC · WORKED PROBLEMS'
+      '1.3.1 & 1.4 · BİLGİSAYAR AĞLARI SINAV KLİNİĞİ · ÖZGÜN ÇÖZÜMLÜ PROBLEMLER',
+      '1.3.1 & 1.4 · COMPUTER NETWORKING EXAM CLINIC · WORKED PROBLEMS'
     ),
     lab: text('Paket iletim & gecikme laboratuvarı', 'Packet delay & switching lab'),
     practice: text('Sınav kliniği & alıştırma', 'Exam clinic & practice'),
     practiceTitle: text('Birimleri çevir, L/R ile d/v’yi ayır, boru hattını zamanla.', 'Convert units, separate L/R from d/v, and time the pipeline.'),
     practiceIntro: text(
-      '20 dakika · 22 puan. Önce §1.3.1 ve §1.4 problemlerinden uyarlanan dört kapsamlı sınav vakasını adım adım incele; ardından 12 özgün soruyla kavramsal yanılgıları ve sayısal hesapları sına.',
-      '20 minutes · 22 points. First study four comprehensive exam cases adapted from §1.3.1 and §1.4 concepts; then test conceptual misconceptions and numerical calculations across 12 original questions.'
+      '20 dakika · 22 puan. Önce 1.3.1 ve 1.4 problemlerinden uyarlanan dört kapsamlı sınav vakasını adım adım incele; ardından 12 özgün soruyla kavramsal yanılgıları ve sayısal hesapları sına.',
+      '20 minutes · 22 points. First study four comprehensive exam cases adapted from 1.3.1 and 1.4 concepts; then test conceptual misconceptions and numerical calculations across 12 original questions.'
     ),
     practiceDisclaimer: text(
-      'Alıştırma soruları Kurose & Ross 8. baskı §1.3.1 ve §1.4 kavramları temelinde bu uygulama için özgün olarak yazılmıştır; kitaptan birebir kopyalanmış metinler değildir.',
-      'These practice questions are original problems authored for this learning environment based on concepts in Kurose & Ross 8th Ed. §1.3.1 and §1.4; they are not verbatim copies of textbook questions.'
+      'Alıştırma soruları Kurose & Ross 8. baskı 1.3.1 ve 1.4 kavramları temelinde bu uygulama için özgün olarak yazılmıştır; kitaptan birebir kopyalanmış metinler değildir.',
+      'These practice questions are original problems authored for this learning environment based on concepts in Kurose & Ross 8th Ed. 1.3.1 and 1.4; they are not verbatim copies of textbook questions.'
     )
   },
   studySupport: packetDelayStudy,
@@ -79,7 +79,7 @@ export const packetDelayLesson = {
   questions: [
     {
       title: text('Kavram yanılgısı: Bağlantı hızı (R) artarsa yayılma gecikmesi azalır mı?', 'Misconception check: Does higher link rate (R) reduce propagation delay?'),
-      tag: text('KAVRAM YANILGISI · §1.4.1', 'MISCONCEPTION CHECK · §1.4.1'),
+      tag: text('KAVRAM YANILGISI · 1.4.1', 'MISCONCEPTION CHECK · 1.4.1'),
       difficulty: text('Temel', 'Core'),
       text: text(
         'İki yönlendirici arasındaki 1.000 km’lik fiber optik bağlantının iletim hızı R = 10 Mbps’den R = 10 Gbps’ye yükseltiliyor (kablo ve paket boyutu L aynı kalıyor). Bu değişiklik iletim gecikmesini (d_trans) ve yayılma gecikmesini (d_prop) nasıl etkiler?',
@@ -119,7 +119,7 @@ export const packetDelayLesson = {
     },
     {
       title: text('Kavram kontrolü: Paket boyutu (L) yayılma gecikmesini etkiler mi?', 'Concept check: Does packet size (L) affect propagation delay?'),
-      tag: text('KAVRAM KONTROLÜ · §1.4.1 (R18 BENZERİ)', 'CONCEPT CHECK · §1.4.1 (R18 STYLE)'),
+      tag: text('KAVRAM KONTROLÜ · 1.4.1 (R18 BENZERİ)', 'CONCEPT CHECK · 1.4.1 (R18 STYLE)'),
       difficulty: text('Temel', 'Core'),
       text: text(
         'Tek bir bitin bağlantının başından sonuna kadar kabloda ilerleme süresine yayılma gecikmesi (d_prop) denir. Paket boyutu L = 500 Bayttan L = 1.500 Bayta (3 katına) çıkarılırsa d_prop ve d_trans nasıl değişir?',
@@ -159,7 +159,7 @@ export const packetDelayLesson = {
     },
     {
       title: text('Store-and-forward kuralı: Yönlendirici ne zaman iletime başlar?', 'Store-and-forward rule: When can a router begin forwarding?'),
-      tag: text('TEMEL İLKE · §1.3.1 (ŞEKİL 1.11)', 'CORE PRINCIPLE · §1.3.1 (FIGURE 1.11)'),
+      tag: text('TEMEL İLKE · 1.3.1 (ŞEKİL 1.11)', 'CORE PRINCIPLE · 1.3.1 (FIGURE 1.11)'),
       difficulty: text('Temel', 'Core'),
       text: text(
         't = 0 anında gönderici L bitlik bir paketi R₁ hızlı ve d₁/v₁ yayılma gecikmeli birinci bağlantıya vermeye başlıyor. Store-and-forward (depola ve ilet) çalışan bir yönlendirici (işleme ve kuyruk gecikmesi sıfırken) bu paketin İLK bitini ikinci bağlantıya hangi anda iletmeye başlayabilir?',
@@ -199,7 +199,7 @@ export const packetDelayLesson = {
     },
     {
       title: text('Sabit gecikmeler vs değişken gecikme', 'Constant versus variable delay components'),
-      tag: text('KAVRAM KONTROLÜ · §1.4.1 (R16 BENZERİ)', 'CONCEPT CHECK · §1.4.1 (R16 STYLE)'),
+      tag: text('KAVRAM KONTROLÜ · 1.4.1 (R16 BENZERİ)', 'CONCEPT CHECK · 1.4.1 (R16 STYLE)'),
       difficulty: text('Temel', 'Core'),
       text: text(
         'Sabit bir rota üzerinden arka arkaya gönderilen eşit boyuttaki (L) paketler için dört düğüm gecikmesi bileşeninden (d_proc, d_queue, d_trans, d_prop) hangisi ağdaki anlık trafik yoğunluğuna (La/R) bağlı olarak paketten pakete büyük ölçüde değişir?',

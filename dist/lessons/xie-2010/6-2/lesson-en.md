@@ -1,4 +1,4 @@
-# §6.2 The Heaviside Step Function and the Second Shifting Theorem
+# 6.2 The Heaviside Step Function and the Second Shifting Theorem
 
 In engineering systems, external excitations and input signals are rarely smooth and continuous for all time. Sudden switch closures in electric circuits, wind gusts and blast shocks impacting structural frames, or engines starting and stopping over prescribed time intervals all produce **piecewise continuous** and **discontinuous** driving forces.
 
@@ -51,8 +51,8 @@ This establishes the **Second Shifting Theorem**:
 $$ \mathcal{L}\{f(t - a) H(t - a)\} = e^{-as} F(s), \qquad s > s_0 \ge 0 $$
 
 > **Core Comparison:**
-> - **1st Shift (Frequency Shift, §6.1):** \(\mathcal{L}\{e^{at}f(t)\} = F(s - a)\). Multiplying by an exponential in time shifts the complex frequency \(s\).
-> - **2nd Shift (Time Delay, §6.2):** \(\mathcal{L}\{f(t - a)H(t - a)\} = e^{-as}F(s)\). Delaying by \(a\) in time multiplies the \(s\)-spectrum by \(e^{-as}\).
+> - **1st Shift (Frequency Shift, 6.1):** \(\mathcal{L}\{e^{at}f(t)\} = F(s - a)\). Multiplying by an exponential in time shifts the complex frequency \(s\).
+> - **2nd Shift (Time Delay, 6.2):** \(\mathcal{L}\{f(t - a)H(t - a)\} = e^{-as}F(s)\). Delaying by \(a\) in time multiplies the \(s\)-spectrum by \(e^{-as}\).
 
 ---
 

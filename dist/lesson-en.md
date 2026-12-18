@@ -1,6 +1,6 @@
 # Heating and cooling
 
-This study note is based on Wei-Chau Xie, *Differential Equations for Engineers* (Cambridge University Press, 2010), **§3.1, printed pages 87–90 / PDF pages 105–108**. It is an interactive study adaptation rather than a verbatim reproduction of the entire textbook. The two models below follow Examples 3.1 and 3.2 in the book; the interactive laboratory, conceptual prediction scenarios, and exam exercises have been prepared for this workspace.
+This study note is based on Wei-Chau Xie, *Differential Equations for Engineers* (Cambridge University Press, 2010), **3.1, printed pages 87–90 / PDF pages 105–108**. It is an interactive study adaptation rather than a verbatim reproduction of the entire textbook. The two models below follow Examples 3.1 and 3.2 in the book; the interactive laboratory, conceptual prediction scenarios, and exam exercises have been prepared for this workspace.
 
 ## 1. From physics to the differential equation
 
@@ -91,11 +91,11 @@ Clicking **Load book boundary condition (Example 3.2)** in the building lab load
 3. Use the **Experimental Calibration** and **Step-by-Step Derivation** panels to connect physical assumptions with each algebraic step.
 4. Study the **Midterm & Final Exam Clinic** (Problems 3.1 and 3.2 on page 130) and solve the 8 graded problems.
 
-The dashed orange curve in the cooling lab illustrates the forward Euler numerical method, updating temperature via Tₙ₊₁ = Tₙ − hk(Tₙ − Tₘ). Reducing the step size h demonstrates convergence toward the exact analytical curve, linking §3.1 to numerical IVP methods in §10.1.
+The dashed orange curve in the cooling lab illustrates the forward Euler numerical method, updating temperature via Tₙ₊₁ = Tₙ − hk(Tₙ − Tₘ). Reducing the step size h demonstrates convergence toward the exact analytical curve, linking 3.1 to numerical IVP methods in 10.1.
 
 ## 6. Prerequisites and scope
 
-Required background: differentiation, exponential and logarithmic functions, indefinite integration, and initial value problems. Within the textbook, the mathematical prerequisites are **§2.1 Method of Separation of Variables (p. 16)** for constant-medium cooling and **§2.4 Linear First-Order Equations (p. 55)** for time-varying environments and forced building response.
+Required background: differentiation, exponential and logarithmic functions, indefinite integration, and initial value problems. Within the textbook, the mathematical prerequisites are **2.1 Method of Separation of Variables (p. 16)** for constant-medium cooling and **2.4 Linear First-Order Equations (p. 55)** for time-varying environments and forced building response.
 
 
 ---

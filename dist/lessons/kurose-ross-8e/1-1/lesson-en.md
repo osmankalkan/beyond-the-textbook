@@ -1,16 +1,16 @@
-# §1.1 What Is the Internet? (Nuts-and-Bolts Anatomy, Services, and Protocols)
+# 1.1 What Is the Internet? (Nuts-and-Bolts Anatomy, Services, and Protocols)
 
-> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **§1.1 What Is the Internet?** (§1.1.1–§1.1.3), **printed pp. 2–9 (PDF pp. 13–20)**; **Figure 1.1 (printed p. 3, PDF p. 14)** and **Figure 1.2 (printed p. 7, PDF p. 18)**.
+> **SOURCE:** James F. Kurose & Keith W. Ross, *Computer Networking: A Top-Down Approach* (8th Edition, Pearson, 2021), **1.1 What Is the Internet?** (1.1.1–1.1.3), **printed pp. 2–9 (PDF pp. 13–20)**; **Figure 1.1 (printed p. 3, PDF p. 14)** and **Figure 1.2 (printed p. 7, PDF p. 18)**.
 
 Trying to define the Internet in a single sentence misses half the picture. Kurose & Ross answer the question from **two complementary perspectives**:
 
-1. **A Nuts-and-Bolts Description (§1.1.1):** What are the basic hardware and software components that make up the Internet? (End systems, communication links, packet switches, ISPs, and TCP/IP protocols.)
-2. **A Services Description (§1.1.2):** How does the Internet act as an infrastructure providing communication services and a **socket interface** to distributed applications?
-3. **What Is a Protocol? (§1.1.3):** How do remote entities agree on message **format**, **order**, and **actions** so they can interoperate?
+1. **A Nuts-and-Bolts Description (1.1.1):** What are the basic hardware and software components that make up the Internet? (End systems, communication links, packet switches, ISPs, and TCP/IP protocols.)
+2. **A Services Description (1.1.2):** How does the Internet act as an infrastructure providing communication services and a **socket interface** to distributed applications?
+3. **What Is a Protocol? (1.1.3):** How do remote entities agree on message **format**, **order**, and **actions** so they can interoperate?
 
 ---
 
-## 1. A Nuts-and-Bolts Description: Pieces of the Internet (§1.1.1, Figure 1.1)
+## 1. A Nuts-and-Bolts Description: Pieces of the Internet
 
 The Internet is a **network of networks** that interconnects billions of computing devices across the globe. Beyond traditional desktop PCs, Linux workstations, and Web/e-mail servers, billions of smartphones, tablets, TVs, gaming consoles, cars, traffic lights, thermostats, and home appliances are now connected.
 
@@ -76,7 +76,7 @@ The Internet is a **network of networks** that interconnects billions of computi
       <circle cx="385" cy="0" r="6" fill="#64748b"/><text x="397" y="4">Link-Layer Switch / Base Station</text>
     </g>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.1 (printed p. 3, PDF p. 14):</strong> Some pieces of the Internet. End systems in home, mobile, and enterprise networks connect via communication links, access switches, and ISP routers to global backbones and datacenter servers.</figcaption>
+  <figcaption><strong>Figure 1.1:</strong> Some pieces of the Internet. End systems in home, mobile, and enterprise networks connect via communication links, access switches, and ISP routers to global backbones and datacenter servers.</figcaption>
 </figure>
 
 ---
@@ -131,7 +131,7 @@ Here \(K\) is the total number of packets, \(L\) is the total byte length of a f
     <text x="620" y="70" text-anchor="middle" font-size="10" fill="#047857">Reassembly (Warehouse)</text>
     <text x="360" y="166" text-anchor="middle" font-size="10.5" fill="var(--muted-ink,#52634c)">Link-layer switches are typically used in access networks, while routers are typically used in the network core.</text>
   </svg>
-  <figcaption><strong>Packet Switching &amp; Transportation Analogy (printed p. 4, PDF p. 15):</strong> Packets correspond to cargo trucks, communication links to highways, packet switches to intersections, and end systems to factories/warehouses.</figcaption>
+  <figcaption><strong>Packet Switching &amp; Transportation Analogy:</strong> Packets correspond to cargo trucks, communication links to highways, packet switches to intersections, and end systems to factories/warehouses.</figcaption>
 </figure>
 
 The two most prominent types of **packet switches** in today’s Internet are:
@@ -167,12 +167,12 @@ So that hardware and software built by different vendors can **interoperate**, I
     <text x="535" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">IEEE 802 LAN Standards Committee</text>
     <text x="535" y="138" text-anchor="middle" font-size="10" fill="#6d28d9">Ethernet (802.3) and Wireless WiFi (802.11)</text>
   </svg>
-  <figcaption><strong>ISP Hierarchy &amp; Standards (printed p. 5, PDF p. 16):</strong> Each ISP is managed independently, yet because all networks conform to IP and open IETF/IEEE standards, devices worldwide interoperate seamlessly.</figcaption>
+  <figcaption><strong>ISP Hierarchy &amp; Standards:</strong> Each ISP is managed independently, yet because all networks conform to IP and open IETF/IEEE standards, devices worldwide interoperate seamlessly.</figcaption>
 </figure>
 
 ---
 
-## 4. A Services Description and the Socket Interface (§1.1.2)
+## 4. A Services Description and the Socket Interface
 
 From a second viewpoint, the Internet is an **infrastructure that provides services to distributed applications**. Because Web browsing, e-mail, video streaming, mapping, and multiplayer games involve multiple end systems exchanging data, they are called **distributed applications**.
 
@@ -211,12 +211,12 @@ How does a program (written in Python, Java, or C) running on one end system ins
     <text x="617" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">Socket Interface</text>
     <text x="617" y="127" text-anchor="middle" font-size="8.5" fill="#fef3c7">Delivery Doorway</text>
   </svg>
-  <figcaption><strong>Services Description &amp; Socket Interface (printed pp. 5–6, PDF pp. 16–17):</strong> Distributed applications run strictly on end systems and hand data to the Internet infrastructure across the socket interface, just like posting an addressed letter.</figcaption>
+  <figcaption><strong>Services Description &amp; Socket Interface:</strong> Distributed applications run strictly on end systems and hand data to the Internet infrastructure across the socket interface, just like posting an addressed letter.</figcaption>
 </figure>
 
 ---
 
-## 5. What Is a Protocol? (§1.1.3, Figure 1.2)
+## 5. What Is a Protocol?
 
 Every activity in the Internet involving two or more communicating remote entities is governed by a **protocol**. Kurose & Ross’s canonical definition rests on three pillars (**printed p. 9, PDF p. 20**):
 
@@ -270,7 +270,7 @@ In a human protocol, we say `"Hi"` and wait for a cordial `"Hi"` before asking `
     <text x="439" y="256" text-anchor="middle" font-size="9.5" fill="var(--muted-ink,#52634c)">Time ↓</text>
     <text x="644" y="256" text-anchor="middle" font-size="9.5" fill="var(--muted-ink,#52634c)">Time ↓</text>
   </svg>
-  <figcaption><strong>Adapted from Figure 1.2 (printed p. 7, PDF p. 18):</strong> Direct parallel between a human protocol and a TCP/HTTP computer network protocol. Both require an opening handshake (1st round-trip) before the request and delivery (2nd round-trip).</figcaption>
+  <figcaption><strong>Figure 1.2:</strong> Direct parallel between a human protocol and a TCP/HTTP computer network protocol. Both require an opening handshake (1st round-trip) before the request and delivery (2nd round-trip).</figcaption>
 </figure>
 
 To first approximation, the total duration of this two-round-trip exchange (with round-trip time \(\mathrm{RTT}\), file size \(L_{\mathrm{file}}\), and transmission rate \(R\)) is:

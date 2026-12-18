@@ -1,6 +1,6 @@
-# §1.5 Protokol katmanları ve hizmet modelleri
+# 1.5 Protokol katmanları ve hizmet modelleri
 
-> James F. Kurose ve Keith W. Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, §1.5.1–§1.5.2, basılı s. 47–54 (PDF s. 58–65).
+> James F. Kurose ve Keith W. Ross, *Computer Networking: A Top-Down Approach*, 8. baskı, 1.5.1–1.5.2, basılı s. 47–54 (PDF s. 58–65).
 
 Tarayıcı bir web isteği gönderiyor. Arada bir Ethernet anahtarı ve bir yönlendirici var. **Yönlendirici IP hedefini, Ethernet hedefini ve uygulama verisini aynı şekilde mi işler?** İpucu olarak verinin hangi parçasının uçtan uca, hangisinin yalnız bir bağlantı boyunca işe yaradığını düşün. Lab HTTP akışını bir örnek uygulama mesajına indirger.
 
@@ -9,10 +9,10 @@ Tarayıcı bir web isteği gönderiyor. Arada bir Ethernet anahtarı ve bir yön
 Bir **protokol**, iki eş katman arasındaki mesajların biçimini, sırasını ve bu mesajlara verilecek tepkileri belirler. Bir **hizmet**, alt katmanın üst kattaki bileşene sunduğu işlevdir. Uygulama TCP’den sıralı ve güvenilir bir bayt akışı ister. İki uçtaki TCP uygulamaları bu hizmeti sıra numaraları, onaylar ve yeniden iletimle sağlar. TCP’nin kendisi de IP’nin datagram teslim hizmetini kullanır.
 
 <figure class="lesson-figure">
-  <svg viewBox="0 0 420 147" role="img" aria-label="Dikey çizgi hizmet arayüzünü, kesikli çizgi eşler arasındaki protokolü gösterir. Özgün çizim, §1.5.1." font-family="system-ui, sans-serif" font-size="14">
+  <svg viewBox="0 0 420 147" role="img" aria-label="Dikey çizgi hizmet arayüzünü, kesikli çizgi eşler arasındaki protokolü gösterir. Özgün çizim, 1.5.1." font-family="system-ui, sans-serif" font-size="14">
     <path d="M103 54 L103 95" fill="none" stroke="#527165" stroke-width="2"/><path d="M317 54 L317 95" fill="none" stroke="#527165" stroke-width="2"/><path d="M166 111 L254 111" fill="none" stroke="#527165" stroke-width="2" stroke-dasharray="4 4"/><rect x="40" y="22" width="126" height="32" rx="5" fill="#315d50"/><text x="103.0" y="43" fill="#fff" text-anchor="middle">Uygulama A</text><rect x="40" y="95" width="126" height="32" rx="5" fill="#855239"/><text x="103.0" y="116" fill="#fff" text-anchor="middle">TCP A</text><rect x="254" y="22" width="126" height="32" rx="5" fill="#315d50"/><text x="317.0" y="43" fill="#fff" text-anchor="middle">Uygulama B</text><rect x="254" y="95" width="126" height="32" rx="5" fill="#855239"/><text x="317.0" y="116" fill="#fff" text-anchor="middle">TCP B</text><text x="153" y="76" fill="#29483f" text-anchor="middle">Hizmet</text><text x="210" y="98" fill="#29483f" text-anchor="middle">Protokol</text>
   </svg>
-  <figcaption>Dikey çizgi hizmet arayüzünü, kesikli çizgi eşler arasındaki protokolü gösterir. Özgün çizim, §1.5.1.</figcaption>
+  <figcaption>Dikey çizgi hizmet arayüzünü, kesikli çizgi eşler arasındaki protokolü gösterir. Özgün çizim, 1.5.1.</figcaption>
 </figure>
 
 Bu ayrım, Ethernet’ten Wi‑Fi’a geçerken uygulamanın aynı taşıma arayüzünü kullanabilmesini açıklar. Katmanlama bir uygulamayı sadeleştirir. Bedeli, ek başlıklar ve bazen katmanlar arasında yinelenen işlerdir. Örneğin bir kablosuz bağlantı yerel tekrar deneyebilir. TCP ise uçtan uca teslimle ilgilenir.

@@ -21,7 +21,7 @@ const eqExCase4Total =
   sub(v('T'), v('exchange')) + o('=') + n(2) + o('·') + n(35) + o('+') + f(n(200000) + o('·') + n(8), n(10) + o('·') + pow(n(10), n(6))) + o('=') + n(70) + o('+') + n(160) + o('=') + n(230);
 
 export const internetAnatomyStudy = {
-  eyebrow: text('§1.1 REHBERLİ ÇALIŞMA · İNTERNET’İN ANATOMİSİ VE PROTOKOLLER', '§1.1 GUIDED STUDY · ANATOMY OF THE INTERNET & PROTOCOLS'),
+  eyebrow: text('1.1 REHBERLİ ÇALIŞMA · İNTERNET’İN ANATOMİSİ VE PROTOKOLLER', '1.1 GUIDED STUDY · ANATOMY OF THE INTERNET & PROTOCOLS'),
   title: text('Donanım–yazılım parçalarını, soket sınırını ve protokol mantığını adım adım kur.', 'Build the nuts-and-bolts view, socket boundary, and protocol logic step by step.'),
   intro: text(
     'Önce tahminini gerekçelendir, ardından her adımı açarak uç sistemler ile çekirdek yönlendiriciler arasındaki kesin rol ayrımını, paket başlık verimliliğini ve protokolün üç sütununu doğrula.',
@@ -42,7 +42,7 @@ export const internetAnatomyStudy = {
         },
         {
           text: text('Hayır; dağıtık uygulama yalnızca telefon ve Web sunucusunda (uç sistemlerde) çalışır, çekirdek yönlendiriciler yalnız paket iletir.', 'No; the distributed application runs only on the phone and Web server (end systems), while core routers strictly forward packets.'),
-          feedback: text('Doğru! §1.1.2’nin temel ilkesi budur: İnternet uygulamaları yalnız uç sistemlerde çalışır; çekirdek yönlendiriciler verinin hangi uygulamaya ait olduğuyla ilgilenmez.', 'Correct! That is the core principle of §1.1.2: Internet applications run solely on end systems; core routers are unconcerned with which application generated the payload.')
+          feedback: text('Doğru! 1.1.2’nin temel ilkesi budur: İnternet uygulamaları yalnız uç sistemlerde çalışır; çekirdek yönlendiriciler verinin hangi uygulamaya ait olduğuyla ilgilenmez.', 'Correct! That is the core principle of 1.1.2: Internet applications run solely on end systems; core routers are unconcerned with which application generated the payload.')
         },
         {
           text: text('Yalnızca Web sunucusu ağ çekirdeğindedir; telefon ise uç sistemdir.', 'Only the Web server sits in the network core, while the phone is an end system.'),
@@ -64,7 +64,7 @@ export const internetAnatomyStudy = {
         },
         {
           text: text('Hayır; protokol yalnızca gelen mesajlara değil, "yanıt gelmemesi / zaman aşımı" gibi olaylara karşı da eylem (yeniden deneme veya vazgeçme) tanımlar.', 'No; a protocol defines actions not only on received messages, but also on other events such as a timeout (retry or abort).'),
-          feedback: text('Tam isabet! Kurose & Ross’un §1.1.3 tanımındaki "veya başka bir olay (or other event)" ifadesi tam olarak zaman aşımı gibi durumlarda GET göndermeyip vazgeçme/yeniden deneme eylemini kapsar.', 'Spot on! The phrase "or other event" in Kurose & Ross’s §1.1.3 definition specifically covers timeout events where the client retries or aborts rather than sending GET.')
+          feedback: text('Tam isabet! Kurose & Ross’un 1.1.3 tanımındaki "veya başka bir olay (or other event)" ifadesi tam olarak zaman aşımı gibi durumlarda GET göndermeyip vazgeçme/yeniden deneme eylemini kapsar.', 'Spot on! The phrase "or other event" in Kurose & Ross’s 1.1.3 definition specifically covers timeout events where the client retries or aborts rather than sending GET.')
         },
         {
           text: text('Protokoller yalnızca mesaj biçimini belirler; zaman aşımı işletim sisteminin keyfine bağlıdır.', 'Protocols only define message format; timeouts are arbitrary OS choices.'),
@@ -77,8 +77,8 @@ export const internetAnatomyStudy = {
     {
       title: text('Dağıtık uygulamalar nerede çalışır? (Uç sistem, soket ve yönlendirici ayrımı)', 'Where do distributed applications run? (End system, socket, and router roles)'),
       prompt: text(
-        'Bir Web sunucusunun veya akıllı termostatın neden "uç sistem" sayıldığını ve yönlendiricilerin neden uygulama kodu çalıştırmadığını §1.1.1–§1.1.2 üzerinden kanıtla.',
-        'Prove from §1.1.1–§1.1.2 why a Web server or smart thermostat is an end system and why core routers never execute user applications.'
+        'Bir Web sunucusunun veya akıllı termostatın neden "uç sistem" sayıldığını ve yönlendiricilerin neden uygulama kodu çalıştırmadığını 1.1.1–1.1.2 üzerinden kanıtla.',
+        'Prove from 1.1.1–1.1.2 why a Web server or smart thermostat is an end system and why core routers never execute user applications.'
       ),
       steps: [
         {

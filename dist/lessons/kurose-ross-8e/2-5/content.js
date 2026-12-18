@@ -30,18 +30,18 @@ export const p2pDistributionLesson = {
   downloadName: T('2-5-p2p-dosya-dagitimi.md', '2-5-p2p-file-distribution.md'),
   highlights: T(
     [
-      'İstemci–sunucu (Denklem 2.1) vs P2P kendi kendini ölçekleyen alt sınırlar (Denklemler 2.2–2.3)',
-      'Şekil 2.23 ölçeklenme eğrisi ve Problem P22 sayısal analizi',
-      'BitTorrent torrent, tracker (~50 eş), 256 KB parça ve rarest first (Şekil 2.24)',
-      'Tit-for-tat top-4 (10 sn) ve optimistic unchoke (30 sn, R21–R22) ile free-riding savunması',
-      'Bindirmeli ağlar (Overlay Networks: N düğüm, N(N−1)/2 kenar; R23 & P25) ve DHT'
+      'İstemci–sunucu vs P2P sınırları',
+      'Kendi kendini ölçekleme eğrisi',
+      'BitTorrent ve rarest first',
+      'Tit-for-tat ve serbest biniş',
+      'Bindirmeli ağlar ve DHT'
     ],
     [
-      'Client–Server (Eq. 2.1) vs. self-scaling P2P lower bounds (Eqs. 2.2–2.3)',
-      'Figure 2.23 scaling curves and Problem P22 numerical analysis',
-      'BitTorrent torrent, tracker (~50 peers), 256 KB chunks, and rarest first (Fig. 2.24)',
-      'Tit-for-tat top-4 (10 s), optimistic unchoke (30 s, R21–R22), and free-riding defense',
-      'Overlay networks (N nodes, N(N−1)/2 edges; R23 & P25) and DHTs'
+      'Client–Server vs. P2P bounds',
+      'Self-scaling distribution curve',
+      'BitTorrent and rarest first',
+      'Tit-for-tat & free-riding',
+      'Overlay networks and DHTs'
     ]
   ),
   studySupport: {

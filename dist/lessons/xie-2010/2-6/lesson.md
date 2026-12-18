@@ -1,6 +1,6 @@
-# §2.6 · Basit yüksek mertebe denklemler
+# 2.6 · Basit yüksek mertebe denklemler
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.6, basılı s.68–73 / PDF s.86–91. Örnek 2.40–2.45. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.6, basılı s.68–73 / PDF s.86–91. Örnek 2.40–2.45. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 

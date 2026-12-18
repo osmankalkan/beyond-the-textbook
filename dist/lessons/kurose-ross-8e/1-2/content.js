@@ -26,18 +26,18 @@ export const networkEdgeLesson = {
   downloadName: text('1-2-ag-kenari-erisim-aglari-ve-fiziksel-ortamlar.md', '1-2-the-network-edge.md'),
   highlights: text(
     [
-      'Ev erişimi: DSL (adanmış, FDM 3 kanal, DSLAM, Şekil 1.5) vs HFC Kablo (paylaşımlı, CMTS, Şekil 1.6)',
-      'FTTH Pasif Optik Ağ (ONT → Optik Ayırıcı → OLT, Şekil 1.7) ve 5G Sabit Kablosuz',
-      'Kurumsal Ethernet LAN (100 Mbps–10 Gbps, Şekil 1.8) ve Tipik Ev Ağı / WiFi 802.11 (Şekil 1.9)',
-      'Geniş alan kablosuz: 4G LTE ve 5G hücresel baz istasyonları (onlarca km menzil)',
-      'Kılavuzlu (UTP Cat 6a, koaksiyel, fiber OC-n) vs Kılavuzsuz (radyo, GEO ~280 ms & LEO uydu)'
+      'DSL ve HFC kablo erişimi',
+      'FTTH optik ağ ve sabit 5G',
+      'Ethernet ve ev içi WiFi',
+      '4G LTE ve 5G hücresel',
+      'Kablolu ve kablosuz ortamlar'
     ],
     [
-      'Home access: DSL (dedicated, 3-band FDM, DSLAM, Fig. 1.5) vs. HFC Cable (shared, CMTS, Fig. 1.6)',
-      'FTTH Passive Optical Network (ONT → Optical Splitter → OLT, Fig. 1.7) and 5G Fixed Wireless',
-      'Enterprise Ethernet LAN (100 Mbps–10 Gbps, Fig. 1.8) and Typical Home Network / WiFi 802.11 (Fig. 1.9)',
-      'Wide-area wireless: 4G LTE and 5G cellular base stations (tens of km range)',
-      'Guided (UTP Cat 6a, coax, OC-n fiber) vs. Unguided (terrestrial radio, GEO ~280 ms & LEO satellite)'
+      'DSL and HFC cable access',
+      'FTTH fiber and fixed 5G',
+      'Ethernet and home WiFi',
+      '4G LTE and 5G cellular',
+      'Guided and unguided media'
     ]
   ),
   notesPlaceholder: text(
@@ -45,8 +45,8 @@ export const networkEdgeLesson = {
     'E.g., Why is HFC shared and why are there no downstream collisions? Why does a GEO satellite incur ~280 ms delay?'
   ),
   sourceSummary: text(
-    'James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), §1.2 The Network Edge (§1.2.1 Access Networks ve §1.2.2 Physical Media, basılı s. 9–22, PDF s. 20–33; Şekil 1.3–1.9 ve Tekrar Soruları R4–R9, basılı s. 66 / PDF s. 77) temelinde hazırlanmış özgün çift dilli öğrenme modülüdür. Kaynak PDF şekilleri private/book/ altında yerel referans olarak tutulur; ders notu ve laboratuvardaki tüm diyagramlar özgün SVG uyarlamalarıdır.',
-    'Original bilingual learning module based on James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), §1.2 The Network Edge (§1.2.1 Access Networks and §1.2.2 Physical Media, printed pp. 9–22, PDF pp. 20–33; Figures 1.3–1.9 and Review Questions R4–R9, printed p. 66 / PDF p. 77). Source PDF figures are retained locally under private/book/ for reference; all lesson and lab visuals are original SVG adaptations.'
+    'James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), 1.2 The Network Edge (1.2.1 Access Networks ve 1.2.2 Physical Media, basılı s. 9–22, PDF s. 20–33; Şekil 1.3–1.9 ve Tekrar Soruları R4–R9, basılı s. 66 / PDF s. 77) temelinde hazırlanmış özgün çift dilli öğrenme modülüdür. Kaynak PDF şekilleri private/book/ altında yerel referans olarak tutulur; ders notu ve laboratuvardaki tüm diyagramlar özgün SVG uyarlamalarıdır.',
+    'Original bilingual learning module based on James F. Kurose & Keith W. Ross, Computer Networking: A Top-Down Approach, 8th Edition (Pearson, 2021), 1.2 The Network Edge (1.2.1 Access Networks and 1.2.2 Physical Media, printed pp. 9–22, PDF pp. 20–33; Figures 1.3–1.9 and Review Questions R4–R9, printed p. 66 / PDF p. 77). Source PDF figures are retained locally under private/book/ for reference; all lesson and lab visuals are original SVG adaptations.'
   ),
   modelLimits: text(
     'Erişim ağları laboratuvarı paylaşımlı ortamlarda (HFC, PON, WiFi, 4G/5G) eşzamanlı etkin indirme hızını ideal eşit paylaşım (R_down / N_active) ile hesaplar; gerçek ağlarda protokol başlıkları, radyo sönümlemesi ve tarife kısıtları etkin hızı daha da düşürebilir. Uydu gecikme hesabı boşluk ışık hızını (c = 3×10⁸ m/sn) ve eğik görüş çarpanını (1,167) kullanarak 36.000 km GEO yörüngesinde kitabın verdiği ~280 ms değerini üretir.',
@@ -54,8 +54,8 @@ export const networkEdgeLesson = {
   ),
   presentation: {
     clinicEyebrow: text(
-      '§1.2 · BİLGİSAYAR AĞLARI SINAV KLİNİĞİ · R4–R9 VE ÖZGÜN ÇÖZÜMLÜ VAKALAR',
-      '§1.2 · COMPUTER NETWORKING EXAM CLINIC · R4–R9 & WORKED CASES'
+      '1.2 · BİLGİSAYAR AĞLARI SINAV KLİNİĞİ · R4–R9 VE ÖZGÜN ÇÖZÜMLÜ VAKALAR',
+      '1.2 · COMPUTER NETWORKING EXAM CLINIC · R4–R9 & WORKED CASES'
     ),
     lab: text('Erişim ağları & fiziksel ortam labı', 'Access networks & physical media lab'),
     practice: text('Sınav kliniği & alıştırma', 'Exam clinic & practice'),
@@ -65,8 +65,8 @@ export const networkEdgeLesson = {
       '15 minutes · 12 original questions. Study four worked exam cases first, then solve 12 questions covering DSL, HFC, FTTH PON, Ethernet, WiFi, fiber optics, and satellite links.'
     ),
     practiceDisclaimer: text(
-      'Alıştırma soruları Kurose & Ross 8. baskı §1.2 kavramları temelinde bu uygulama için özgün olarak yazılmıştır; kitaptan birebir kopyalanmış metinler değildir.',
-      'These practice questions are original problems authored for this workspace based on Kurose & Ross 8th Ed. §1.2 concepts; they are not verbatim copies of textbook text.'
+      'Alıştırma soruları Kurose & Ross 8. baskı 1.2 kavramları temelinde bu uygulama için özgün olarak yazılmıştır; kitaptan birebir kopyalanmış metinler değildir.',
+      'These practice questions are original problems authored for this workspace based on Kurose & Ross 8th Ed. 1.2 concepts; they are not verbatim copies of textbook text.'
     )
   },
   studySupport: networkEdgeStudy,
@@ -74,7 +74,7 @@ export const networkEdgeLesson = {
   questions: [
     {
       title: text('HFC kablo: Paylaşımlı hız ve downstream çarpışma kontrolü (R5)', 'HFC cable: Shared rate and downstream collision check (R5)'),
-      tag: text('HFC · §1.2.1 · R5', 'HFC · §1.2.1 · R5'),
+      tag: text('HFC · 1.2.1 · R5', 'HFC · 1.2.1 · R5'),
       difficulty: text('Temel', 'Core'),
       text: text(
         'HFC (Hybrid Fiber Coax) kablo internet erişim hızı kullanıcılar arasında adanmış mıdır yoksa paylaşımlı mıdır? İndirme (downstream) HFC kanalında paket çarpışması mümkün müdür?',
@@ -116,7 +116,7 @@ export const networkEdgeLesson = {
     },
     {
       title: text('DSL vs HFC: Komşular video indirirken hangisi yavaşlamaz?', 'DSL vs. HFC: Which one stays unaffected when neighbors download videos?'),
-      tag: text('KARŞILAŞTIRMA · §1.2.1 · R9', 'COMPARISON · §1.2.1 · R9'),
+      tag: text('KARŞILAŞTIRMA · 1.2.1 · R9', 'COMPARISON · 1.2.1 · R9'),
       difficulty: text('Temel', 'Core'),
       text: text(
         'Akşam yoğun saatte aynı mahalledeki 30 komşu aynı anda 4K film indiriyor. Evden santrale (CO) kadar olan erişim bağlantısı açısından hangi teknoloji komşuların indirmesinden etkilenmez?',

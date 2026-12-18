@@ -128,7 +128,7 @@ export const clinic = {
   examClinic: [
     worked(
       6,
-      T('Vaka 1 (Tekrar Sorusu R16 & §2.3.3): Webmail → IMAP Protokol Zinciri', 'Case 1 (Review R16 & §2.3.3): Webmail → IMAP Protocol Chain'),
+      T('Vaka 1 (Tekrar Sorusu R16 & 2.3.3): Webmail → IMAP Protokol Zinciri', 'Case 1 (Review R16 & 2.3.3): Webmail → IMAP Protocol Chain'),
       T('Web tabanlı Gmail kullanan Alice, postasını masaüstü Outlook (IMAP) ile okuyan Bob’a mesaj atıyor. Tüm ara protokolleri sıralayın ve Bob’un sunucusu o an kapalıysa ne olacağını açıklayın.',
         'Alice uses Web-based Gmail to e-mail Bob, who reads mail via Outlook (IMAP). List every application-layer protocol along the path and explain what happens if Bob’s server is temporarily offline.'),
       T('Bob’un sunucudan mesajı SMTP ile çekeceğini yazmak! SMTP her zaman itme (push) protokolüdür.',

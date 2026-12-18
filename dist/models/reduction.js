@@ -1,4 +1,4 @@
-/** Pure analytic families for §2.6 simple higher-order equations. */
+/** Pure analytic families for 2.6 simple higher-order equations. */
 const FAMILIES = new Set(['immediate', 'missing-y', 'missing-x']);
 const EPS = 1e-6;
 

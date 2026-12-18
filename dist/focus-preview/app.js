@@ -47,7 +47,7 @@ function home(){
  ${progressRow(t('Kavram kontrolü','Concept checks'),attempted,questions.length)}`;
 }
 function lesson(){
- return `<p class="eyebrow">§3.1 · ${t('DERS NOTU','LESSON')}</p><h1>${t('Isınma ve soğuma','Heating and cooling')}</h1>
+ return `<p class="eyebrow">3.1 · ${t('DERS NOTU','LESSON')}</p><h1>${t('Isınma ve soğuma','Heating and cooling')}</h1>
  <p class="lead">${t('Bir cismin ortamla sıcaklık farkı, ısı alışverişinin hızını belirler.','A body’s temperature difference from its surroundings determines its rate of heat exchange.')}</p>
  <p>${t('Cismin sıcaklığının her noktada aynı, ortam sıcaklığının sabit ve k katsayısının pozitif olduğunu varsayalım.','Assume a uniform body temperature, constant ambient temperature, and a positive coefficient k.')}</p>
  ${formula('\\frac{dT}{dt}=-k(T-T_m)','dT/dt = −k(T − Tₘ)')}
@@ -57,7 +57,7 @@ function lesson(){
  <details><summary>2 · ${t('Değişkenleri ayır ve integralle','Separate variables and integrate')}</summary><p>${t('T ≠ Tₘ için sıcaklık farkına böl. İki tarafın integralini al.','For T ≠ Tₘ divide by the temperature difference and integrate both sides.')}</p>${formula('\\int\\frac{dT}{T-T_m}=-\\int k\\,dt','∫ dT/(T − Tₘ) = −∫ k dt')}${formula('\\ln|T-T_m|=-kt+C','ln|T − Tₘ| = −kt + C')}</details>
  <details><summary>3 · ${t('Başlangıç koşulunu kullan','Apply the initial condition')}</summary><p>${t('Üstel alıp sabitin işaretini başlangıç farkıyla belirle. T(0) = Tᵢ koşulu şu sonucu verir.','Exponentiate and determine the sign of the constant using the initial difference. The condition T(0) = Tᵢ gives the following.')}</p>${formula('T(t)=T_m+(T_i-T_m)e^{-kt}','T(t) = Tₘ + (Tᵢ − Tₘ)e⁻ᵏᵗ')}</details>
  <details><summary>4 · ${t('Ölçümle kalibre et ve doğrula','Calibrate and verify')}</summary><p>${t('Tₘ = 20, Tᵢ = 100 ve T(20) = 60 için fark 80’den 40’a iner. Böylece k = ln(2)/20. Çözüm t = 0 için 100, t = 20 için 60 ve t = 40 için 40 °C verir. Türevi −k(T − 20) olduğundan denklem de sağlanır.','With Tₘ = 20, Tᵢ = 100 and T(20) = 60, the difference drops from 80 to 40. Thus k = ln(2)/20. The solution gives 100, 60 and 40 °C at t = 0, 20 and 40. Its derivative is −k(T − 20), verifying the equation.')}</p></details>
- <p class="muted" style="margin-top:24px">Wei-Chau Xie · §3.1 · ${t('s. 87–90','pp. 87–90')}</p>
+ <p class="muted" style="margin-top:24px">Wei-Chau Xie · 3.1 · ${t('s. 87–90','pp. 87–90')}</p>
  ${button(state.read?t('Okundu · Sorulara geç','Read · Go to quiz'):t('Okumayı tamamla','Finish reading'),'read',true)}`;
 }
 function quiz(){

@@ -1,6 +1,6 @@
-# §1.2 · General concepts and definitions
+# 1.2 · General concepts and definitions
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §1.2, printed pp.6–15 / PDF pp.24–33. This is an original English study adaptation based on the definitions, Examples 1.1–1.3 and the falling-body discussion. Additional counterexamples are identified explicitly.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 1.2, printed pp.6–15 / PDF pp.24–33. This is an original English study adaptation based on the definitions, Examples 1.1–1.3 and the falling-body discussion. Additional counterexamples are identified explicitly.
 
 ## Your study route
 
@@ -71,7 +71,7 @@ $$
 
 In this section the book calls an equation homogeneous if the zero function is a solution. **In linear standard form**, this means f(x)≡0. It is not enough to have f(x₀)=0 at one point. Although y′+y−1=0 has a written zero on the right, its standard form is y′+y=1 and it is nonhomogeneous.
 
-The lab's coefficient and homogeneity labels concern linear classification; for the nonlinear example choose “not applied in this classification.” The word “homogeneous” is used with a different meaning in §2.2.
+The lab's coefficient and homogeneity labels concern linear classification; for the nonlinear example choose “not applied in this classification.” The word “homogeneous” is used with a different meaning in 2.2.
 
 ## 3. Partial differential equations · p.8
 
@@ -332,7 +332,7 @@ The lab therefore reports three results: equation identity, endpoint conditions 
 
 State the unknown and interval when classifying an equation. Check differentiability, the identity throughout an interval, and prescribed conditions separately when verifying a solution. Do not infer a definitive existence/uniqueness conclusion merely because a sufficient condition failed.
 
-This step completes §1.2 only. The next topic is reserved for after this work has been reviewed.
+This step completes 1.2 only. The next topic is reserved for after this work has been reviewed.
 
 
 ---

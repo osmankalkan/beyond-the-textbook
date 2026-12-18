@@ -1,6 +1,6 @@
-# §1.2 · Genel kavramlar ve tanımlar
+# 1.2 · Genel kavramlar ve tanımlar
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §1.2, basılı s.6–15 / PDF s.24–33. Bu metin özgün bir Türkçe çalışma uyarlamasıdır. Kitabın tanımları, Örnek 1.1–1.3 ve serbest düşüş anlatımı esas alınmıştır. Ek karşı örnekler ayrıca belirtilmiştir.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 1.2, basılı s.6–15 / PDF s.24–33. Bu metin özgün bir Türkçe çalışma uyarlamasıdır. Kitabın tanımları, Örnek 1.1–1.3 ve serbest düşüş anlatımı esas alınmıştır. Ek karşı örnekler ayrıca belirtilmiştir.
 
 ## Bu konudaki çalışma planın
 
@@ -71,7 +71,7 @@ $$
 
 Bu bölümde kitap, sıfır fonksiyonunu çözüm kabul eden denklemi homojen olarak tanımlar. **Doğrusal standart biçimde** bu, f(x)≡0 demektir. Yalnızca tek bir noktada f(x₀)=0 olması yetmez. y′+y−1=0 yazımında sağda 0 olsa da standart biçim y′+y=1'dir ve denklem homojen değildir.
 
-Laboratuvardaki homojenlik ve katsayı etiketleri doğrusal sınıflandırma içindir; doğrusal olmayan örnekte “bu sınıflandırmada uygulanmaz” seçilir. “Homojen” sözcüğünün §2.2'de farklı bir anlamla da kullanıldığını unutma.
+Laboratuvardaki homojenlik ve katsayı etiketleri doğrusal sınıflandırma içindir; doğrusal olmayan örnekte “bu sınıflandırmada uygulanmaz” seçilir. “Homojen” sözcüğünün 2.2'de farklı bir anlamla da kullanıldığını unutma.
 
 ## 3. Kısmi türevli denklemler · s.8
 
@@ -332,7 +332,7 @@ Laboratuvar bu nedenle üç ayrı sonuç gösterir: denklem özdeşliği, uç ko
 
 Bir denklemi sınıflandırırken bilinmeyeni ve aralığı söyle. Bir çözümü kontrol ederken türevlenebilirliği, bütün aralıktaki özdeşliği ve verilmiş koşulları ayrı ayrı doğrula. Varlık–teklik konusunda “yeterli koşul sağlanmadı” sonucundan kesin bir hüküm çıkarma.
 
-Bu adım yalnızca §1.2'yi tamamlar. Sonraki konu, bu çalışma incelendikten sonra ele alınacaktır.
+Bu adım yalnızca 1.2'yi tamamlar. Sonraki konu, bu çalışma incelendikten sonra ele alınacaktır.
 
 
 ---

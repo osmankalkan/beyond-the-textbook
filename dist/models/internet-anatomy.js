@@ -1,6 +1,6 @@
 /**
  * Pure analytical and discrete-state model for Kurose & Ross (8th Ed., 2021)
- * Section 1.1: What Is the Internet? (§1.1.1–§1.1.3, printed pp. 2–9, PDF pp. 13–20).
+ * Section 1.1: What Is the Internet? (1.1.1–1.1.3, printed pp. 2–9, PDF pp. 13–20).
  *
  * Covers:
  * - Figure 1.1: Nuts-and-bolts Internet topology (hosts/end systems, access switches,
@@ -8,7 +8,7 @@
  * - Packet segmentation & header overhead arithmetic (K packets, overhead ratio, efficiency).
  * - Figure 1.2: Human protocol vs. TCP/HTTP network protocol discrete message state machine
  *   (format, order, and actions on send/receive/timeout/error).
- * - §1.1.2 Services description & socket interface mapping (postal service analogy).
+ * - 1.1.2 Services description & socket interface mapping (postal service analogy).
  *
  * Zero DOM dependencies. Pure ES module.
  */

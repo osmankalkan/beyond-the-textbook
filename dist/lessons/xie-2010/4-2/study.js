@@ -10,7 +10,7 @@ const sqrt = s => `<msqrt>${r(s)}</msqrt>`;
 const ex = exp(x), emx = exp(minus + x), e2x = exp(two + x), em2x = exp(minus + two + x);
 const rt2x = sqrt(two) + x;
 
-/** Display metadata for the §4.2 complementary-solution workshop. */
+/** Display metadata for the 4.2 complementary-solution workshop. */
 export const complementaryFamilies = {
   'distinct-real': {
     name: '(D² − 3D + 2)y = 0 · λ = 1, 2',

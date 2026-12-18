@@ -1,6 +1,6 @@
 /**
  * Pure analytical model for Kurose & Ross (8th Ed., 2021)
- * Section 2.4: DNS—The Internet’s Directory Service (§2.4.1–§2.4.3,
+ * Section 2.4: DNS—The Internet’s Directory Service (2.4.1–2.4.3,
  * printed pp. 122–136, PDF pp. 133–147; Figures 2.17–2.21;
  * Review Questions R19–R20; Problems P18–P21).
  *
@@ -121,7 +121,7 @@ export function evaluateDnsLookup({
 }
 
 /**
- * Rotate a list of IPv4 addresses for DNS load distribution (§2.4.1).
+ * Rotate a list of IPv4 addresses for DNS load distribution (2.4.1).
  */
 export function rotateDnsAddresses(ips = DNS_ROTATION_IPS, queryNumber = 0) {
   const n = ips.length;

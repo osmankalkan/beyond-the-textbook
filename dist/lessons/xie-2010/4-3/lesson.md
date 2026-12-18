@@ -1,18 +1,18 @@
-# §4.3 · Özel çözümler: belirsiz katsayılar, D-operatörü ve parametrelerin değişimi
+# 4.3 · Özel çözümler: belirsiz katsayılar, D-operatörü ve parametrelerin değişimi
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §4.3, basılı s.153–177 / PDF s.171–195. Örnek 4.12–4.29. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 4.3, basılı s.153–177 / PDF s.171–195. Örnek 4.12–4.29. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 
 - Bir fiziksel sistemi zorlayan dış kuvvet \(F(x)\) varken genel çözümün neden \(y(x) = y_C(x) + y_P(x)\) olarak ikiye ayrıldığını.
-- **Belirsiz katsayılar yöntemi (§4.3.1):** Sağ taraftaki fonksiyonun türev ailesine bakarak \(y_P\) taslağını tahmin etmeyi, Tablo 4.1 deneme kalıplarını kurmayı ve sistemin doğal frekansıyla çakışma (rezonans) durumunda \(x^p\) düzeltme kuralını uygulamayı (Örnek 4.12–4.18).
-- **\(D\)-operatörü yöntemi (§4.3.2):** Çok sayıda türev alıp denklem sistemi çözmek yerine ters operatör \(\frac{1}{\phi(D)}F(x)\) ile cebirsel kısayolları kullanmayı: Teorem 1 (üstel kuralı), Teorem 2 (üstel öteleme ve polinom serisi), Teorem 3 (sinüzoidal \(D^2\to -\beta^2\) kuralı) ve Teorem 4 (rezonans türev kuralı) (Örnek 4.19–4.26).
-- **Parametrelerin değişimi yöntemi (§4.3.3):** Sağ tarafta \(\ln x, \tan x, \sec x, \csc x\) gibi türevi sonlu kalmayan vahşi fonksiyonlar olduğunda veya katsayılar değişken olduğunda Temel çözümler \(y_1, y_2\) doğrusal bağımsız olduğundan Wronskian determinantı ile her zaman çalışan genel çözüme ulaşmayı (Örnek 4.27–4.29).
+- **Belirsiz katsayılar yöntemi (4.3.1):** Sağ taraftaki fonksiyonun türev ailesine bakarak \(y_P\) taslağını tahmin etmeyi, Tablo 4.1 deneme kalıplarını kurmayı ve sistemin doğal frekansıyla çakışma (rezonans) durumunda \(x^p\) düzeltme kuralını uygulamayı (Örnek 4.12–4.18).
+- **\(D\)-operatörü yöntemi (4.3.2):** Çok sayıda türev alıp denklem sistemi çözmek yerine ters operatör \(\frac{1}{\phi(D)}F(x)\) ile cebirsel kısayolları kullanmayı: Teorem 1 (üstel kuralı), Teorem 2 (üstel öteleme ve polinom serisi), Teorem 3 (sinüzoidal \(D^2\to -\beta^2\) kuralı) ve Teorem 4 (rezonans türev kuralı) (Örnek 4.19–4.26).
+- **Parametrelerin değişimi yöntemi (4.3.3):** Sağ tarafta \(\ln x, \tan x, \sec x, \csc x\) gibi türevi sonlu kalmayan vahşi fonksiyonlar olduğunda veya katsayılar değişken olduğunda Temel çözümler \(y_1, y_2\) doğrusal bağımsız olduğundan Wronskian determinantı ile her zaman çalışan genel çözüme ulaşmayı (Örnek 4.27–4.29).
 
 ## Karar haritası: 3 yöntemin zihinsel mantığı
 
 Doğrusal bir diferansiyel denklemi bir araba süspansiyonu gibi düşünebilirsin:
-- **Eşitliğin sol tarafı (\(\phi(D)y = 0\)):** Sistemin kendi iç yapısıdır (kütle, yay sertliği, amortisör). Bunun çözümü olan **tamamlayıcı çözüm \(y_C(x)\)**, sisteme dışarıdan hiçbir kuvvet uygulanmadığında sistemin kendiliğinden nasıl salınıp söndüğünü anlatır (§4.2).
+- **Eşitliğin sol tarafı (\(\phi(D)y = 0\)):** Sistemin kendi iç yapısıdır (kütle, yay sertliği, amortisör). Bunun çözümü olan **tamamlayıcı çözüm \(y_C(x)\)**, sisteme dışarıdan hiçbir kuvvet uygulanmadığında sistemin kendiliğinden nasıl salınıp söndüğünü anlatır (4.2).
 - **Eşitliğin sağ tarafı (\(F(x)\)):** Sisteme dışarıdan etki eden zorlayıcı kuvvettir (yol tümsekleri, motor titreşimi, rüzgar). Bunun çözümü olan **özel çözüm \(y_P(x)\)**, sistemin bu dış kuvvete boyun eğerek yaptığı zorunlu harekettir.
 - **Genel çözüm:** Sistemin tam davranışı bu iki hareketin toplamıdır: \(y(x) = y_C(x) + y_P(x)\).
 
@@ -20,16 +20,16 @@ Sağ taraftaki \(F(x)\) kuvvetine bakarak en hızlı ve güvenli yolu şu mantı
 
 | Sağ taraf \(F(x)\) tipi | Önerilen yöntem | Zihinsel mantık ve kural |
 | --- | --- | --- |
-| Polinom, üstel, \(\cos\beta x, \sin\beta x\) | Belirsiz katsayılar (§4.3.1) veya \(D\)-operatörü (§4.3.2) | Türevleri kendi ailesinde kalır; Tablo 4.1 kalıbını yaz. Rezonans varsa \(x^p\) ile çarp. |
+| Polinom, üstel, \(\cos\beta x, \sin\beta x\) | Belirsiz katsayılar (4.3.1) veya \(D\)-operatörü (4.3.2) | Türevleri kendi ailesinde kalır; Tablo 4.1 kalıbını yaz. Rezonans varsa \(x^p\) ile çarp. |
 | Saf üstel \(e^{ax}\) veya kaydırılmış polinom \(e^{ax}P_m(x)\) | \(D\)-operatörü (Teorem 1, 2) | \(\phi(a)\neq 0\) ise tek adımda \(\frac{e^{ax}}{\phi(a)}\); polinomda seriyi \(D^m\)'de kes. |
 | Sinüzoidal dalgalar \(\sin\beta x, \cos\beta x\) | \(D\)-operatörü (Teorem 3, 4) | \(D^2\to -\beta^2\) koy; paydada kalan \(p+qD\) ifadesini eşlenikle rasyonelleştir. |
-| \(\ln x, \tan x, \sec x, \csc x\) veya değişken katsayı | Parametrelerin değişimi (§4.3.3) | Türev ailesi sonsuzdur, tahmin tutmaz! Wronskian ile kesin integrale git. |
+| \(\ln x, \tan x, \sec x, \csc x\) veya değişken katsayı | Parametrelerin değişimi (4.3.3) | Türev ailesi sonsuzdur, tahmin tutmaz! Wronskian ile kesin integrale git. |
 
 > **Altın kural.** Belirsiz katsayılar ve \(D\)-operatörü kısayolları yalnız **sabit katsayılı** denklemlerde ve türevleri kendi ailesi içinde dönüp duran **uysal fonksiyonlarda** çalışır. Parametrelerin değişimi ise homojen çözümler bilindiği sürece **istisnasız her doğrusal denklemde** çalışır; ancak integralleri zahmetli olabileceği için uysal sağ taraflarda operatör yöntemleri çok daha hızlıdır.
 
 ---
 
-## 1. Belirsiz katsayılar yöntemi (§4.3.1) · "Tahmin et ve eşitle"
+## 1. Belirsiz katsayılar yöntemi · "Tahmin et ve eşitle"
 
 Sabit katsayılı doğrusal diferansiyel denklemi operatör biçiminde yazalım:
 
@@ -103,7 +103,7 @@ $$ y_P(x) = x(A\sinh 2x + B\cosh 2x) + x^2(Ex^2 + Fx + G) = \frac{1}{32}x\cosh 2
 
 ---
 
-## 2. D-operatörü yöntemi (§4.3.2) · "Cebirsel hız sanatı"
+## 2. D-operatörü yöntemi · "Cebirsel hız sanatı"
 
 Belirsiz katsayılar yönteminde uzun türevler alıp büyük denklem sistemleri çözmek zahmetlidir. \(D\)-operatörü yöntemi ise diferansiyel denklemi sanki basit bir kesirmiş gibi tersine çevirerek çözer:
 
@@ -159,7 +159,7 @@ $$ \frac{1}{D^2+9}e^{i3x} = \frac{x}{6i}e^{i3x} = -\frac{ix}{6}(\cos 3x + i\sin 
 
 ---
 
-## 3. Parametrelerin değişimi yöntemi (§4.3.3) · "Her kapıyı açan çilingir"
+## 3. Parametrelerin değişimi yöntemi · "Her kapıyı açan çilingir"
 
 Sağ tarafta \(\ln x, \tan x, \sec x, \csc x\) gibi fonksiyonlar olduğunda ne türevler sonlu kalır ne de operatör kısayolları çalışır. Bu durumda evrensel yöntem **parametrelerin değişimi** devreye girer.
 

@@ -1,6 +1,6 @@
-# §2.2 · Transformation of variables
+# 2.2 · Transformation of variables
 
-**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.2, printed pp.20–30 / PDF pp.38–48, Examples 2.4–2.12. This is an original English study adaptation.
+**Source:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.2, printed pp.20–30 / PDF pp.38–48, Examples 2.4–2.12. This is an original English study adaptation.
 
 ## What you will learn
 

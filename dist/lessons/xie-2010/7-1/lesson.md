@@ -1,8 +1,8 @@
-# §7.1 Giriş: Düzlemde Parçacık Hareketi ve Çok Katlı Kesme Binası
+# 7.1 Giriş: Düzlemde Parçacık Hareketi ve Çok Katlı Kesme Binası
 
 Şimdiye kadar çoğu problemi tek bir bağımsız değişken \(t\) ve tek bir bağımlı değişken \(x(t)\) veya \(y(t)\) ile yazdık. Gerçek mühendislik sistemlerinde ise aynı anda birden çok büyüklük değişir: düzlemde hareket eden bir parçacığın yatay ve düşey konumu, çok katlı bir binanın her katının yer değiştirmesi, bir elektrik devresindeki birden çok akım. Bu durumda bilinmeyenler tek bir fonksiyon değil, bir fonksiyon ailesidir.
 
-§7.1'in amacı bu geçişi iki motive edici örnekle göstermektir:
+7.1'in amacı bu geçişi iki motive edici örnekle göstermektir:
 
 1. **Düzlemde parçacık:** Aynı hareket, dikdörtgen koordinatlarda iki basit denklem, kutupsal koordinatlarda ise birbirine bağlı ve lineer olmayan iki denklem üretir.
 2. **n katlı kesme binası:** Her katın serbest cisim diyagramı ayrı ayrı yazılır; sonra bu denklemler tek bir matris denkleminde birleştirilir.

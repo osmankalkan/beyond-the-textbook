@@ -1,6 +1,6 @@
-# §2.7 · Özet: yöntem seçme sanatı
+# 2.7 · Özet: yöntem seçme sanatı
 
-**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), §2.7, basılı s.74 / PDF s.92–96. Bu, özgün Türkçe çalışma uyarlamasıdır.
+**Kaynak:** Wei-Chau Xie, *Differential Equations for Engineers* (2010), 2.7, basılı s.74 / PDF s.92–96. Bu, özgün Türkçe çalışma uyarlamasıdır.
 
 ## Bu bölümde ne öğreneceksin
 
