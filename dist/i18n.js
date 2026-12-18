@@ -1700,7 +1700,23 @@ export const UI_STRINGS = {
     net45AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 4.5 Ara Kutular (Middleboxes).",
     net45GoToClinic: "4.5 Sınav kliniğine geç →",
     net46AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 4.6 Bölüm 4 Özeti.",
-    net46GoToClinic: "4.6 Sınav kliniğine geç →"
+    net46GoToClinic: "4.6 Sınav kliniğine geç →",
+    net51AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.1 Denetim Düzlemi Giriş.",
+    net51GoToClinic: "5.1 Sınav kliniğine geç →",
+    net52AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.2 Yönlendirme Algoritmaları.",
+    net52GoToClinic: "5.2 Sınav kliniğine geç →",
+    net53AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.3 OSPF.",
+    net53GoToClinic: "5.3 Sınav kliniğine geç →",
+    net54AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.4 BGP.",
+    net54GoToClinic: "5.4 Sınav kliniğine geç →",
+    net55AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.5 SDN Denetim Düzlemi.",
+    net55GoToClinic: "5.5 Sınav kliniğine geç →",
+    net56AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.6 ICMP.",
+    net56GoToClinic: "5.6 Sınav kliniğine geç →",
+    net57AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.7 SNMP & NETCONF/YANG.",
+    net57GoToClinic: "5.7 Sınav kliniğine geç →",
+    net58AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.8 Bölüm 5 Özeti.",
+    net58GoToClinic: "5.8 Sınav kliniğine geç →"
   },
   en: {
     retroLibrary: 'Library',
@@ -3367,6 +3383,22 @@ export const UI_STRINGS = {
     net45AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 4.5 Middleboxes.",
     net45GoToClinic: "Go to 4.5 exam clinic →",
     net46AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 4.6 Chapter 4 Summary.",
-    net46GoToClinic: "Go to 4.6 exam clinic →"
+    net46GoToClinic: "Go to 4.6 exam clinic →",
+    net51AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.1 Control Plane Intro.",
+    net51GoToClinic: "Go to 5.1 exam clinic →",
+    net52AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.2 Routing Algorithms.",
+    net52GoToClinic: "Go to 5.2 exam clinic →",
+    net53AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.3 OSPF.",
+    net53GoToClinic: "Go to 5.3 exam clinic →",
+    net54AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.4 BGP.",
+    net54GoToClinic: "Go to 5.4 exam clinic →",
+    net55AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.5 SDN Control Plane.",
+    net55GoToClinic: "Go to 5.5 exam clinic →",
+    net56AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.6 ICMP.",
+    net56GoToClinic: "Go to 5.6 exam clinic →",
+    net57AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.7 SNMP & NETCONF/YANG.",
+    net57GoToClinic: "Go to 5.7 exam clinic →",
+    net58AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.8 Chapter 5 Summary.",
+    net58GoToClinic: "Go to 5.8 exam clinic →"
   }
 };

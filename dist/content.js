@@ -54,6 +54,14 @@ import {ipAddressingLesson} from './lessons/kurose-ross-8e/4-3/content.js';
 import {generalizedSdnLesson} from './lessons/kurose-ross-8e/4-4/content.js';
 import {middleboxesLesson} from './lessons/kurose-ross-8e/4-5/content.js';
 import {dataplaneReviewLesson} from './lessons/kurose-ross-8e/4-6/content.js';
+import {kurose51Lesson} from './lessons/kurose-ross-8e/5-1/content.js';
+import {kurose52Lesson} from './lessons/kurose-ross-8e/5-2/content.js';
+import {kurose53Lesson} from './lessons/kurose-ross-8e/5-3/content.js';
+import {kurose54Lesson} from './lessons/kurose-ross-8e/5-4/content.js';
+import {kurose55Lesson} from './lessons/kurose-ross-8e/5-5/content.js';
+import {kurose56Lesson} from './lessons/kurose-ross-8e/5-6/content.js';
+import {kurose57Lesson} from './lessons/kurose-ross-8e/5-7/content.js';
+import {kurose58Lesson} from './lessons/kurose-ross-8e/5-8/content.js';
 import { deepLocalize, normalizeLang } from './i18n.js';
 
 export const LEGACY_LESSON_ID = 'xie-2010:3.1';
@@ -1176,7 +1184,15 @@ export const BOOKS = [
       ipAddressingLesson,
       generalizedSdnLesson,
       middleboxesLesson,
-      dataplaneReviewLesson
+      dataplaneReviewLesson,
+      kurose51Lesson,
+      kurose52Lesson,
+      kurose53Lesson,
+      kurose54Lesson,
+      kurose55Lesson,
+      kurose56Lesson,
+      kurose57Lesson,
+      kurose58Lesson
     ],
     chapters: [
       [

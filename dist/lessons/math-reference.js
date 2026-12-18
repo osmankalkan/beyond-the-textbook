@@ -480,6 +480,70 @@ export const MATH_REFERENCE={
       rule('Modern tampon kuralı','Modern buffer rule',v('B')+eq+f(v('RTT')+v('·')+v('C'),v('√N')))
     ]
   },
+  'kurose-ross-8e:5.1':{
+    derivative:[
+      rule('Denetim düzlemi','Control plane',v('Control')+eq+v('Per-Router / SDN'))
+    ],
+    integral:[
+      rule('Tablo köprüsü','Table bridge',v('Control')+v('→')+v('Table')+v('→')+v('Data'))
+    ]
+  },
+  'kurose-ross-8e:5.2':{
+    derivative:[
+      rule('Bellman-Ford denklemi','Bellman-Ford equation',sub(v('d'),v('x'))+v('(y)')+eq+v('min{c(x,v)+')+sub(v('d'),v('v'))+v('(y)}'))
+    ],
+    integral:[
+      rule('Dijkstra karmaşıklığı','Dijkstra complexity',v('O(n²)')+v(' / ')+v('O(n log n)'))
+    ]
+  },
+  'kurose-ross-8e:5.3':{
+    derivative:[
+      rule('OSPF ters bant genişliği','OSPF inverse bandwidth cost',v('Cost')+eq+f(sub(v('BW'),v('ref')),v('BW')))
+    ],
+    integral:[
+      rule('OSPF taşıma katmanı','OSPF encapsulation',v('OSPF')+eq+v('IP proto 89'))
+    ]
+  },
+  'kurose-ross-8e:5.4':{
+    derivative:[
+      rule('BGP seçim sırası','BGP selection order',v('LP')+v('→')+v('AS-PATH')+v('→')+v('Hot-Potato'))
+    ],
+    integral:[
+      rule('BGP oturum portu','BGP session port',v('BGP')+eq+v('TCP 179'))
+    ]
+  },
+  'kurose-ross-8e:5.5':{
+    derivative:[
+      rule('OpenFlow portu','OpenFlow port',v('OpenFlow')+eq+v('TCP 6653'))
+    ],
+    integral:[
+      rule('SDN katmanları','SDN layers',v('Apps')+v('↔')+v('State')+v('↔')+v('OpenFlow'))
+    ]
+  },
+  'kurose-ross-8e:5.6':{
+    derivative:[
+      rule('Ping ICMP kodları','Ping ICMP codes',v('Req: 8/0')+v(' · ')+v('Rep: 0/0'))
+    ],
+    integral:[
+      rule('Traceroute ICMP kodları','Traceroute ICMP codes',v('Hop: 11/0')+v(' · ')+v('End: 3/3'))
+    ]
+  },
+  'kurose-ross-8e:5.7':{
+    derivative:[
+      rule('SNMP portları','SNMP ports',v('Poll: UDP 161')+v(' · ')+v('Trap: 162'))
+    ],
+    integral:[
+      rule('NETCONF / YANG taşıması','NETCONF / YANG transport',v('SSH/TLS')+v(' + ')+v('XML RPC'))
+    ]
+  },
+  'kurose-ross-8e:5.8':{
+    derivative:[
+      rule('Bellman-Ford denklemi','Bellman-Ford equation',sub(v('d'),v('x'))+v('(y)')+eq+v('min{c(x,v)+')+sub(v('d'),v('v'))+v('(y)}'))
+    ],
+    integral:[
+      rule('BGP seçim sırası','BGP selection order',v('LP')+v('→')+v('AS-PATH')+v('→')+v('Hot-Potato'))
+    ]
+  },
   '7.5':{
     derivative:[dProduct,dExpChain,dSin,dCos,dOperatorDet,dCramerOperator,dLaplacePrime,dLaplaceSecond,dHeavisideShift,dDiracLaplace,dJordanChain,dFundamentalMatrixEq],
     integral:[iExpA,iParts,iInversePartialFrac,iInverseConvolution,iMatrixVariation,iStateTransition]

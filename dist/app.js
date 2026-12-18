@@ -1141,7 +1141,15 @@ const labHost=createLabHost({
   'ip-addressing':()=>import('./labs/ip-addressing/controller.js'),
   'generalized-sdn':()=>import('./labs/generalized-sdn/controller.js'),
   'middleboxes':()=>import('./labs/middleboxes/controller.js'),
-  'dataplane-review':()=>import('./labs/dataplane-review/controller.js')
+  'dataplane-review':()=>import('./labs/dataplane-review/controller.js'),
+  'control-overview':()=>import('./labs/control-overview/controller.js'),
+  'routing-algorithms':()=>import('./labs/routing-algorithms/controller.js'),
+  'ospf-routing':()=>import('./labs/ospf-routing/controller.js'),
+  'bgp-routing':()=>import('./labs/bgp-routing/controller.js'),
+  'sdn-control':()=>import('./labs/sdn-control/controller.js'),
+  'icmp-diagnostics':()=>import('./labs/icmp-diagnostics/controller.js'),
+  'network-management':()=>import('./labs/network-management/controller.js'),
+  'controlplane-review':()=>import('./labs/controlplane-review/controller.js')
 });
 const studyGuide=createStudyGuide(document.querySelector('#lesson-guide'));
 async function activateLab(){
