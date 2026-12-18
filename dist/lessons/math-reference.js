@@ -113,24 +113,24 @@ const iMatrixVariation=rule('Matris parametre değişimi','Matrix variation of p
 const iTanIntegral=rule('Tanjant integrali','Tangent integral',integral(fn('tan',v('t'))+v('d')+v('t'))+eq+minus+fn('ln',abs(fn('cos',v('t')))));
 const iModalTransform=rule('Modal koordinat dönüşümü','Modal transformation',x+p(v('t'))+eq+v('Φ')+v('q')+p(v('t')));
 
-/* §4.4 is taught within §4.5; keep its substitution and domain explicit. */
+/* 4.4 is taught within 4.5; keep its substitution and domain explicit. */
 const dEulerFirst=rule('Euler dönüşümü: z = ln x, x > 0; 𝒟 = d/dz','Euler substitution: z = ln x, x > 0; 𝒟 = d/dz',x+prime('y')+eq+v('𝒟')+y);
 const dEulerThird=rule('Euler üçüncü türev dönüşümü (x > 0)','Euler third derivative transformation (x > 0)',pow(x,n(3))+prime('y',3)+eq+v('𝒟')+p(v('𝒟')+minus+n(1))+p(v('𝒟')+minus+n(2))+y);
 const iEulerSub=rule('Logaritmik değişkenle integral (x > 0, z = ln x)','Integration in the logarithmic variable (x > 0, z = ln x)',integral(fn('g',fn('ln',x))+f(dx,x))+eq+integral(fn('g',v('z'))+v('d')+v('z')));
 
-/* Kurose & Ross §1.1: Packetization, header overhead, efficiency, and 2-RTT protocol exchange. */
+/* Kurose & Ross 1.1: Packetization, header overhead, efficiency, and 2-RTT protocol exchange. */
 const dNetPktCount=rule('Paket sayısı (F bayt veri, P_data yük)','Packet count (F-byte data, P_data payload)',v('K')+eq+o('⌈')+f(v('F'),sub(v('P'),v('data')))+o('⌉'));
 const dNetPktLen=rule('Dolu paket uzunluğu (H bayt başlık)','Full packet size (H-byte header)',v('L')+eq+sub(v('P'),v('data'))+plus+v('H'));
 const iNetEff=rule('Protokol verimliliği (η)','Protocol efficiency (η)',v('η')+eq+f(v('F'),v('F')+plus+v('K')+o('·')+v('H')));
 const iNetTwoRtt=rule('İki gidiş-dönüşlü Web isteği (Şekil 1.2)','Two-RTT Web exchange (Figure 1.2)',sub(v('T'),v('exchange'))+eq+n(2)+o('·')+v('RTT')+plus+f(sub(v('L'),v('file')),v('R')));
 
-/* Kurose & Ross §1.2: Shared access rate, file transfer time, OC-n optical carrier, and satellite delay. */
+/* Kurose & Ross 1.2: Shared access rate, file transfer time, OC-n optical carrier, and satellite delay. */
 const dNetSharedRate=rule('Paylaşımlı erişim hızı (HFC / PON / WiFi)','Shared access rate (HFC / PON / WiFi)',sub(v('R'),v('user'))+eq+f(sub(v('R'),v('down')),sub(v('N'),v('active'))));
 const dNetOcSpeed=rule('Optik taşıyıcı hızı (OC-n, Mbps)','Optical carrier speed (OC-n, Mbps)',sub(v('R'),v('OC-n'))+eq+v('n')+o('·')+n('51.8'));
 const iNetSatProp=rule('Uydu tek yön yayılma gecikmesi (2h/c)','Satellite one-way propagation delay (2h/c)',sub(v('d'),v('prop,sat'))+o('≈')+f(n(2)+o('·')+v('h'),v('c')));
 const iNetTransfer=rule('Dosya aktarım süresi (F MB → 8F Mbit)','File transfer duration (F MB → 8F Mbits)',sub(v('T'),v('transfer'))+eq+f(n(8)+o('·')+sub(v('F'),v('MB')),sub(v('R'),v('eff'))));
 
-/* Kurose & Ross §1.4: Packet delay, store-and-forward pipelining, BDP, and throughput relations. */
+/* Kurose & Ross 1.4: Packet delay, store-and-forward pipelining, BDP, and throughput relations. */
 const dNetTrans=rule('İletim gecikmesi (L bit, R bps)','Transmission delay (L bits, R bps)',sub(v('d'),v('trans'))+eq+f(v('L'),v('R')));
 const dNetProp=rule('Yayılma gecikmesi (d metre, v m/sn)','Propagation delay (d meters, v m/s)',sub(v('d'),v('prop'))+eq+f(v('d'),v('v')));
 const dNetNodal=rule('Toplam düğüm gecikmesi','Total nodal delay',sub(v('d'),v('nodal'))+eq+sub(v('d'),v('proc'))+plus+sub(v('d'),v('queue'))+plus+sub(v('d'),v('trans'))+plus+sub(v('d'),v('prop')));
@@ -333,6 +333,31 @@ export const MATH_REFERENCE={
     ],
     integral:[
       rule('Tam örgü (Mesh) overlay kenar sayısı (P25)','Full-mesh overlay edge count (P25)',v('E')+eq+f(v('N')+p(v('N')+minus+n(1)),n(2)))
+    ]
+  },
+  'kurose-ross-8e:2.6':{
+    derivative:[
+      rule('Video depolama / trafik boyutu','Video storage / traffic size',sub(v('S'),v('video'))+eq+f(sub(v('R'),v('vid'))+o('·')+v('T'),n(8)))
+    ],
+    integral:[
+      rule('DASH birleşik (N²) vs ayrı (2N) dosya (P27)','DASH muxed (N²) vs. separate (2N) files (P27)',sub(v('F'),v('muxed'))+eq+pow(v('N'),n(2))+o(' vs ')+sub(v('F'),v('sep'))+eq+n(2)+v('N'))
+    ]
+  },
+  'kurose-ross-8e:2.7':{
+    derivative:[
+      rule('n eşzamanlı istemcide TCP sunucu soketi (R26)','TCP server sockets for n concurrent clients (R26)',sub(v('N'),v('TCP'))+eq+n(1)+plus+v('n'))
+    ],
+    integral:[
+      rule('n eşzamanlı istemcide UDP sunucu soketi (R26)','UDP server sockets for n concurrent clients (R26)',sub(v('N'),v('UDP'))+eq+n(1))
+    ]
+  },
+  'kurose-ross-8e:2.8':{
+    derivative:[
+      rule('Uçtan uca DNS + HTTP sayfa gecikmesi','End-to-end DNS + HTTP page latency',sub(v('T'),v('total'))+eq+sub(v('T'),v('DNS'))+plus+sub(v('T'),v('HTTP')))
+    ],
+    integral:[
+      rule('İstemci–sunucu dosya dağıtım sınırı','Client–server distribution bound',cs),
+      rule('P2P dosya dağıtım sınırı','P2P distribution bound',p2p)
     ]
   },
   '7.5':{

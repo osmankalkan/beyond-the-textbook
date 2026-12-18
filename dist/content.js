@@ -36,6 +36,9 @@ import {webHttpLesson} from './lessons/kurose-ross-8e/2-2/content.js';
 import {electronicMailLesson} from './lessons/kurose-ross-8e/2-3/content.js';
 import {dnsDirectoryLesson} from './lessons/kurose-ross-8e/2-4/content.js';
 import {p2pDistributionLesson} from './lessons/kurose-ross-8e/2-5/content.js';
+import {videoCdnLesson} from './lessons/kurose-ross-8e/2-6/content.js';
+import {socketProgrammingLesson} from './lessons/kurose-ross-8e/2-7/content.js';
+import {appReviewLesson} from './lessons/kurose-ross-8e/2-8/content.js';
 import { deepLocalize, normalizeLang } from './i18n.js';
 
 export const LEGACY_LESSON_ID = 'xie-2010:3.1';
@@ -122,8 +125,8 @@ export const BOOKS = [
           en: 'E.g., What key steps should I watch out for when choosing the t = 0 reference or computing steady-state amplitude on an exam?'
         },
         sourceSummary: {
-          tr: 'Bu sürüm, §3.1 Heating and Cooling, basılı s.87–90 (PDF s.105–108) ve Bölüm 3 sonu problemleri (basılı s.130, Problem 3.1–3.2) temelinde hazırlanmış kapsamlı bir çalışma ve sınav hazırlık modülüdür. §2.1 (değişkenleri ayırma) ve §2.4 (birinci mertebe doğrusal denklemler / integral çarpanı) yöntemlerini birleştirir.',
-          en: 'This module is a comprehensive interactive study and exam-prep adaptation based on §3.1 Heating and Cooling, printed pp. 87–90 (PDF pp. 105–108), and Chapter 3 end-of-chapter problems (printed p. 130, Problems 3.1–3.2). It connects §2.1 (separation of variables) and §2.4 (linear first-order equations / integrating factors).'
+          tr: 'Bu sürüm, 3.1 Heating and Cooling, basılı s.87–90 (PDF s.105–108) ve Bölüm 3 sonu problemleri (basılı s.130, Problem 3.1–3.2) temelinde hazırlanmış kapsamlı bir çalışma ve sınav hazırlık modülüdür. 2.1 (değişkenleri ayırma) ve 2.4 (birinci mertebe doğrusal denklemler / integral çarpanı) yöntemlerini birleştirir.',
+          en: 'This module is a comprehensive interactive study and exam-prep adaptation based on 3.1 Heating and Cooling, printed pp. 87–90 (PDF pp. 105–108), and Chapter 3 end-of-chapter problems (printed p. 130, Problems 3.1–3.2). It connects 2.1 (separation of variables) and 2.4 (linear first-order equations / integrating factors).'
         },
         modelLimits: {
           tr: 'Soğuma deneyi, sabit ortam ve sabit k varsayımıyla tek sıcaklıklı (Biot sayısı Bi ≪ 1) bir cisim modeli kullanır. Bina modelinde sabit katsayılar ve sınırsız doğrusal ısıtıcı tepkisi varsayılır. Gösterilen genlik ve faz kartları kalıcı rejime aittir; grafikte başlangıç geçişini içeren tam çözüm (geçici + kalıcı) çizilir.',
@@ -273,8 +276,8 @@ export const BOOKS = [
               },
               {
                 title: {
-                  tr: '2. Denge Çözümü ve Değişkenlerin Ayrılması (§2.1)',
-                  en: '2. Equilibrium Solution and Separation of Variables (§2.1)'
+                  tr: '2. Denge Çözümü ve Değişkenlerin Ayrılması (2.1)',
+                  en: '2. Equilibrium Solution and Separation of Variables (2.1)'
                 },
                 why: {
                   tr: 'Neden T − Tₘ’ye bölmeden önce T = Tₘ durumunu kontrol etmeliyiz?',
@@ -356,8 +359,8 @@ export const BOOKS = [
               },
               {
                 title: {
-                  tr: '2. Sapma Değişkeni θ = T_B − T_S ve Standart Doğrusal Form (§2.4)',
-                  en: '2. Deviation Variable θ = T_B − T_S and Standard Linear Form (§2.4)'
+                  tr: '2. Sapma Değişkeni θ = T_B − T_S ve Standart Doğrusal Form (2.4)',
+                  en: '2. Deviation Variable θ = T_B − T_S and Standard Linear Form (2.4)'
                 },
                 why: {
                   tr: 'Denklemi neden θ = T_B − T_S, τ = c/K₁ ve r = K₂/K₁ ile yeniden yazarız?',
@@ -429,8 +432,8 @@ export const BOOKS = [
                 en: '01 · Identify the ODE Type'
               },
               detail: {
-                tr: 'Ortam sıcaklığı Tₘ sabit mi, yoksa T_A(t) zamana bağlı mı? Sabitse değişkenleri ayır (§2.1); zamana bağlıysa standart doğrusal forma dT/dt + p(t)T = q(t) getirip integral çarpanı μ(t) = e^(∫p dt) kullan (§2.4).',
-                en: 'Is the ambient temperature Tₘ constant, or does T_A(t) vary with time? If constant, separate variables (§2.1); if time-varying, put into standard linear form dT/dt + p(t)T = q(t) and use the integrating factor μ(t) = e^(∫p dt) (§2.4).'
+                tr: 'Ortam sıcaklığı Tₘ sabit mi, yoksa T_A(t) zamana bağlı mı? Sabitse değişkenleri ayır (2.1); zamana bağlıysa standart doğrusal forma dT/dt + p(t)T = q(t) getirip integral çarpanı μ(t) = e^(∫p dt) kullan (2.4).',
+                en: 'Is the ambient temperature Tₘ constant, or does T_A(t) vary with time? If constant, separate variables (2.1); if time-varying, put into standard linear form dT/dt + p(t)T = q(t) and use the integrating factor μ(t) = e^(∫p dt) (2.4).'
               }
             },
             {
@@ -951,8 +954,8 @@ export const BOOKS = [
             },
             answer: 2,
             feedback: {
-              tr: 'Doğru! Tₘ(t) zamana bağlı olduğunda T − Tₘ(t) ifadesi yalnızca T’nin fonksiyonu değildir; değişkenler ayrılamaz, §2.4’teki integral çarpanı yöntemi zorunludur.',
-              en: 'Correct! Because Tₘ(t) depends on t, T − Tₘ(t) is not a function of T alone; the equation is not separable and requires the integrating factor method (§2.4).'
+              tr: 'Doğru! Tₘ(t) zamana bağlı olduğunda T − Tₘ(t) ifadesi yalnızca T’nin fonksiyonu değildir; değişkenler ayrılamaz, 2.4’teki integral çarpanı yöntemi zorunludur.',
+              en: 'Correct! Because Tₘ(t) depends on t, T − Tₘ(t) is not a function of T alone; the equation is not separable and requires the integrating factor method (2.4).'
             },
             solutionSummary: {
               tr: 'dT/dt + kT = 20k·e^(−0,02t) denklemi birinci mertebe doğrusal ve sabit olmayan sağ taraflı bir denklemdir; μ(t) = e^(kt) ile çarpılarak d/dt[T·e^(kt)] = 20k·e^((k−0,02)t) üzerinden çözülür.',
@@ -1103,7 +1106,7 @@ export const BOOKS = [
         en: 'Every packet carries an end-to-end story of protocols and timing.'
       },
       mathReferenceOpen: {
-        tr: 'Hızlı ağ başvurusu',
+        tr: 'Formül özeti',
         en: 'Networking quick reference'
       },
       mathReferenceOpenHint: {
@@ -1140,7 +1143,10 @@ export const BOOKS = [
       webHttpLesson,
       electronicMailLesson,
       dnsDirectoryLesson,
-      p2pDistributionLesson
+      p2pDistributionLesson,
+      videoCdnLesson,
+      socketProgrammingLesson,
+      appReviewLesson
     ],
     chapters: [
       [

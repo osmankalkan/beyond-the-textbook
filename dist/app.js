@@ -262,9 +262,9 @@ function applyActiveContext(){
   $('#study-pill-practice-count').textContent=t('studyPill3Sub',currentLesson.questions.length);
   $('#exam-clinic-all-btn').textContent=t('goToAllQuestionsBtn',currentLesson.questions.length);
   $('#nav-map-count').textContent=String(currentBook.chapters.length);
-  $('#sidebar-source-line').textContent=`§${currentLesson.section} · ${t('printedPagesPrefix')} ${currentLesson.pages}`;
+  $('#sidebar-source-line').textContent=`${currentLesson.section} · ${t('printedPagesPrefix')} ${currentLesson.pages}`;
   $('#breadcrumb-book').textContent=currentBook.shortTitle;
-  $('#breadcrumb-chapter').textContent=`${currentLesson.chapterNumber} · §${currentLesson.section}`;
+  $('#breadcrumb-chapter').textContent=`${currentLesson.chapterNumber} · ${currentLesson.section}`;
   $('#heading-chapter-pill').textContent=t('chapterBadge',currentLesson.chapterNumber);
   $('#heading-chapter-title').textContent=currentLesson.chapterTitle.toLocaleUpperCase(localeCode());
   $('#heading-lesson-title').innerHTML=`${escape(currentLesson.title)}<span>.</span>`;
@@ -272,13 +272,14 @@ function applyActiveContext(){
   $('#heading-download').href=currentLesson.lessonPath;
   $('#heading-download').setAttribute('download',currentLesson.downloadName);
   $('#lesson-highlights').innerHTML=currentLesson.highlights.map(h=>`<p>${escape(h)}</p>`).join('');
-  $('#lesson-source-note').innerHTML=`${escape(t('sourceBoxTitle'))}<br><strong>§${escape(currentLesson.section)} · ${escape(currentLesson.pages)}</strong><br>${escape(t('pdfPagesLabel',currentLesson.pdfPages))}`;
+  const sourceLabel=lang==='en'?'Source':'Kaynak';
+  $('#lesson-source-note').innerHTML=`<details class="source-note-disclosure"><summary>${escape(sourceLabel)}</summary><div class="source-note-body"><strong>${escape(currentLesson.section)} · ${escape(currentLesson.pages)}</strong><br>${escape(t('pdfPagesLabel',currentLesson.pdfPages))}</div></details>`;
   renderMathReference();
   $('#practice-disclaimer').textContent=t('practiceDisclaimer',currentLesson.questions.length,currentLesson.section);
-  $('#notes-label').textContent=`§${currentLesson.section} · ${currentLesson.title.toLocaleUpperCase(localeCode())} · ${t('notesLabelSuffix')}`;
+  $('#notes-label').textContent=`${currentLesson.section} · ${currentLesson.title.toLocaleUpperCase(localeCode())} · ${t('notesLabelSuffix')}`;
   $('#notes').placeholder=currentLesson.notesPlaceholder;
   $('#notes').value=notesByLesson[currentLesson.id]??'';
-  const readySections=currentBook.lessons.map(l=>'§'+l.section).join(', ');
+  const readySections=currentBook.lessons.map(l=>l.section).join(', ');
   $('#map-intro').textContent=t('mapIntro',currentBook.chapters.length,readySections);
   $('#source-book-meta').innerHTML=`<strong>${escape(currentBook.author)} · ${escape(currentBook.title)}</strong><br>${escape(currentBook.publisher)}, ${currentBook.year}. ${escape(t('sourceBookPages',currentBook.pdfPages))}`;
   $('#source-lesson-summary').textContent=currentLesson.sourceSummary;
@@ -288,7 +289,7 @@ function applyActiveContext(){
   const bookUi=currentBook.uiPresentation||{};
   $('#chapter-search').setAttribute('placeholder',bookUi.mapSearchPlaceholder||t('mapSearchPlaceholder'));
   $('#footer-motto').textContent=bookUi.footerMotto||t('footerMotto');
-  $('#footer-source').textContent=`${t('footerSourcePrefix')} ${currentBook.author.split(' ').at(-1)} · §${currentLesson.section} ↗`;
+  $('#footer-source').textContent=`${t('footerSourcePrefix')} ${currentBook.author.split(' ').at(-1)} · ${currentLesson.section} ↗`;
   const presentation=currentLesson.presentation||{};
   $('#meta-description').setAttribute('content',currentLesson.subtitle);
   $('#nav-label-lab').textContent=presentation.lab||t('navLab');
@@ -414,7 +415,7 @@ function renderLibrary(){
         const isCurrent=lesson.id===currentLesson.id;
         return `<div class="library-lesson-card ${isCurrent?'active-lesson':''}">
           <div class="library-lesson-main">
-            <div class="library-lesson-meta"><span class="chapter-pill">${escape(t('chapterBadge',lesson.chapterNumber))} · §${escape(lesson.section)}</span><span>${escape(t('printedAndPdfPages',lesson.pages,lesson.pdfPages))}</span></div>
+            <div class="library-lesson-meta"><span class="chapter-pill">${escape(t('chapterBadge',lesson.chapterNumber))} · ${escape(lesson.section)}</span><span>${escape(t('printedAndPdfPages',lesson.pages,lesson.pdfPages))}</span></div>
             <h4>${escape(lesson.title)}</h4>
             <p>${escape(lesson.subtitle)}</p>
           </div>
@@ -990,7 +991,7 @@ $('#notes').addEventListener('input',()=>{
 });
 $('#export-notes').addEventListener('click',()=>{
   const fileSlug=`${t('notesFilePrefix')}-${currentLesson.section.replace('.','-')}.md`;
-  download(fileSlug,`# §${currentLesson.section} · ${currentLesson.title}\n\n${t('notesExportSourceLine',currentBook.author,currentLesson.pages)}\n\n`+$('#notes').value);
+  download(fileSlug,`# ${currentLesson.section} · ${currentLesson.title}\n\n${t('notesExportSourceLine',currentBook.author,currentLesson.pages)}\n\n`+$('#notes').value);
   toast(t('toastExportNotes'));
 });
 
@@ -1028,6 +1029,27 @@ $('#chapter-list').addEventListener('click',e=>{
 });
 
 let lessonRequest=0;
+function collapseLessonSourceBlocks(container,language){
+  const label=language==='en'?'Source':'Kaynak';
+  const candidates=Array.from(container.children).slice(0,4);
+  for(const el of candidates){
+    if(el.tagName!=='BLOCKQUOTE'&&el.tagName!=='P')continue;
+    const rawText=(el.textContent||'').trim();
+    if(!/^(KAYNAK|Kaynak|SOURCE|Source)\s*:/.test(rawText))continue;
+    const details=document.createElement('details');
+    details.className='lesson-source-disclosure';
+    const summary=document.createElement('summary');
+    summary.textContent=label;
+    const body=document.createElement('div');
+    body.className='lesson-source-body';
+    const inner=el.tagName==='BLOCKQUOTE'?el.innerHTML:el.outerHTML;
+    body.innerHTML=inner.replace(/(<p>\s*)?(<strong>\s*)?(KAYNAK|Kaynak|SOURCE|Source)\s*:\s*(<\/strong>\s*)?/,'$1');
+    details.append(summary,body);
+    el.replaceWith(details);
+    break;
+  }
+}
+
 const lessonRepository=createLessonRepository();
 async function loadLesson(){
   const lesson=currentLesson, selectedLanguage=lang, targetKey=`${lesson.id}:${selectedLanguage}`;
@@ -1043,7 +1065,9 @@ async function loadLesson(){
     const prepared=markdown.replace(/\$\$\s*([\s\S]*?)\s*\$\$/g,(_,latex)=>`<div class="formula">${formulas[latex.trim()]}<details><summary>${escape(t('latexSourceLabel'))}</summary><code>${escape(latex.trim())}</code></details></div>`);
     const typeset=prepared.replace(/\\\((.+?)\\\)/g,(whole,latex)=>inline&&inline[latex.trim()]?`<span class="imath">${inline[latex.trim()]}</span>`:whole);
     const html=marked.parse(typeset);
-    $('#lesson-content').innerHTML=html.replace(/<table>([\s\S]*?)<\/table>/g,'<div class="table-wrap"><table>$1</table></div>');
+    const lessonRoot=$('#lesson-content');
+    lessonRoot.innerHTML=html.replace(/<table>([\s\S]*?)<\/table>/g,'<div class="table-wrap"><table>$1</table></div>');
+    collapseLessonSourceBlocks(lessonRoot,selectedLanguage);
     loadedLessonKey=targetKey;
   }catch(error){
     if(request!==lessonRequest||currentLesson.id!==lesson.id||lang!==selectedLanguage)return;
@@ -1099,7 +1123,10 @@ const labHost=createLabHost({
   'web-http':()=>import('./labs/web-http/controller.js'),
   'electronic-mail':()=>import('./labs/electronic-mail/controller.js'),
   'dns-directory':()=>import('./labs/dns-directory/controller.js'),
-  'p2p-distribution':()=>import('./labs/p2p-distribution/controller.js')
+  'p2p-distribution':()=>import('./labs/p2p-distribution/controller.js'),
+  'video-cdn':()=>import('./labs/video-cdn/controller.js'),
+  'socket-programming':()=>import('./labs/socket-programming/controller.js'),
+  'app-review':()=>import('./labs/app-review/controller.js')
 });
 const studyGuide=createStudyGuide(document.querySelector('#lesson-guide'));
 async function activateLab(){
