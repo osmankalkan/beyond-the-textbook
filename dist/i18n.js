@@ -1716,7 +1716,23 @@ export const UI_STRINGS = {
     net57AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.7 SNMP & NETCONF/YANG.",
     net57GoToClinic: "5.7 Sınav kliniğine geç →",
     net58AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 5.8 Bölüm 5 Özeti.",
-    net58GoToClinic: "5.8 Sınav kliniğine geç →"
+    net58GoToClinic: "5.8 Sınav kliniğine geç →",
+    net61AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.1 Bağlantı Katmanına Giriş.",
+    net61GoToClinic: "6.1 Sınav kliniğine geç →",
+    net62AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.2 Hata Sezme ve CRC.",
+    net62GoToClinic: "6.2 Sınav kliniğine geç →",
+    net63AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.3 Çoklu Erişim Protokolleri.",
+    net63GoToClinic: "6.3 Sınav kliniğine geç →",
+    net64AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.4 Anahtarlamalı LAN’lar.",
+    net64GoToClinic: "6.4 Sınav kliniğine geç →",
+    net65AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.5 MPLS.",
+    net65GoToClinic: "6.5 Sınav kliniğine geç →",
+    net66AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.6 Veri Merkezi Ağları.",
+    net66GoToClinic: "6.6 Sınav kliniğine geç →",
+    net67AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.7 Bir Web İsteğinin Günü.",
+    net67GoToClinic: "6.7 Sınav kliniğine geç →",
+    net68AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.8 Bölüm 6 Özeti.",
+    net68GoToClinic: "6.8 Sınav kliniğine geç →"
   },
   en: {
     retroLibrary: 'Library',
@@ -3399,6 +3415,22 @@ export const UI_STRINGS = {
     net57AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.7 SNMP & NETCONF/YANG.",
     net57GoToClinic: "Go to 5.7 exam clinic →",
     net58AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 5.8 Chapter 5 Summary.",
-    net58GoToClinic: "Go to 5.8 exam clinic →"
+    net58GoToClinic: "Go to 5.8 exam clinic →",
+    net61AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.1 Intro to Link Layer.",
+    net61GoToClinic: "Go to 6.1 exam clinic →",
+    net62AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.2 Error Detection & CRC.",
+    net62GoToClinic: "Go to 6.2 exam clinic →",
+    net63AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.3 Multiple Access Protocols.",
+    net63GoToClinic: "Go to 6.3 exam clinic →",
+    net64AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.4 Switched LANs.",
+    net64GoToClinic: "Go to 6.4 exam clinic →",
+    net65AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.5 MPLS.",
+    net65GoToClinic: "Go to 6.5 exam clinic →",
+    net66AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.6 Data Center Networking.",
+    net66GoToClinic: "Go to 6.6 exam clinic →",
+    net67AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.7 Day in the Life of a Web Request.",
+    net67GoToClinic: "Go to 6.7 exam clinic →",
+    net68AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.8 Chapter 6 Summary.",
+    net68GoToClinic: "Go to 6.8 exam clinic →"
   }
 };

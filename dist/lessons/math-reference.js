@@ -544,6 +544,70 @@ export const MATH_REFERENCE={
       rule('BGP seçim sırası','BGP selection order',v('LP')+v('→')+v('AS-PATH')+v('→')+v('Hot-Potato'))
     ]
   },
+  'kurose-ross-8e:6.1':{
+    derivative:[
+      rule('Bağ katmanı veri birimi','Link-layer data unit',v('L2')+eq+v('Frame'))
+    ],
+    integral:[
+      rule('Bağ katmanı donanımı','Link-layer hardware',v('NIC')+eq+v('Framing + MAC + CRC'))
+    ]
+  },
+  'kurose-ross-8e:6.2':{
+    derivative:[
+      rule('CRC temel denklemi','CRC core equation',v('D·2^r ⊕ R')+eq+v('n·G'))
+    ],
+    integral:[
+      rule('CRC kalan uzunluğu','CRC remainder length',v('r')+eq+v('|G| − 1'))
+    ]
+  },
+  'kurose-ross-8e:6.3':{
+    derivative:[
+      rule('Slotted / Pure ALOHA maks.','Slotted / Pure ALOHA max',v('1/e ≈ 0.37')+v(' · ')+v('1/2e ≈ 0.18'))
+    ],
+    integral:[
+      rule('CSMA/CD verimliliği','CSMA/CD efficiency',v('η')+eq+f(n(1),n(1)+plus+n(5)+v('·')+f(sub(v('d'),v('prop')),sub(v('d'),v('trans')))))
+    ]
+  },
+  'kurose-ross-8e:6.4':{
+    derivative:[
+      rule('MAC adres uzunluğu','MAC address length',v('MAC')+eq+v('48 bit'))
+    ],
+    integral:[
+      rule('802.1Q VLAN etiketi','802.1Q VLAN tag',v('Tag')+eq+v('4 B (12-bit VID)'))
+    ]
+  },
+  'kurose-ross-8e:6.5':{
+    derivative:[
+      rule('MPLS başlık boyutu','MPLS header size',v('MPLS')+eq+v('32 bit (20-bit Label)'))
+    ],
+    integral:[
+      rule('MPLS katman konumu','MPLS layer position',v('L2')+v(' → ')+v('MPLS')+v(' → ')+v('L3'))
+    ]
+  },
+  'kurose-ross-8e:6.6':{
+    derivative:[
+      rule('Clos paralel yol','Clos multipath',v('Tier-2')+v(' × ')+v('Tier-1'))
+    ],
+    integral:[
+      rule('Aşırı abonelik hedefi','Oversubscription target',v('Clos')+eq+v('1 : 1'))
+    ]
+  },
+  'kurose-ross-8e:6.7':{
+    derivative:[
+      rule('Web isteği protokol sırası','Web request protocol order',v('DHCP→ARP→DNS→TCP→HTTP'))
+    ],
+    integral:[
+      rule('DNS çerçevesi adresleri','DNS frame addresses',v('IP: DNS')+v(' · ')+v('MAC: Gateway'))
+    ]
+  },
+  'kurose-ross-8e:6.8':{
+    derivative:[
+      rule('CRC temel denklemi','CRC core equation',v('D·2^r ⊕ R')+eq+v('n·G'))
+    ],
+    integral:[
+      rule('CSMA/CD verimliliği','CSMA/CD efficiency',v('η')+eq+f(n(1),n(1)+plus+n(5)+v('·')+f(sub(v('d'),v('prop')),sub(v('d'),v('trans')))))
+    ]
+  },
   '7.5':{
     derivative:[dProduct,dExpChain,dSin,dCos,dOperatorDet,dCramerOperator,dLaplacePrime,dLaplaceSecond,dHeavisideShift,dDiracLaplace,dJordanChain,dFundamentalMatrixEq],
     integral:[iExpA,iParts,iInversePartialFrac,iInverseConvolution,iMatrixVariation,iStateTransition]

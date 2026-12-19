@@ -62,6 +62,14 @@ import {kurose55Lesson} from './lessons/kurose-ross-8e/5-5/content.js';
 import {kurose56Lesson} from './lessons/kurose-ross-8e/5-6/content.js';
 import {kurose57Lesson} from './lessons/kurose-ross-8e/5-7/content.js';
 import {kurose58Lesson} from './lessons/kurose-ross-8e/5-8/content.js';
+import {kurose61Lesson} from './lessons/kurose-ross-8e/6-1/content.js';
+import {kurose62Lesson} from './lessons/kurose-ross-8e/6-2/content.js';
+import {kurose63Lesson} from './lessons/kurose-ross-8e/6-3/content.js';
+import {kurose64Lesson} from './lessons/kurose-ross-8e/6-4/content.js';
+import {kurose65Lesson} from './lessons/kurose-ross-8e/6-5/content.js';
+import {kurose66Lesson} from './lessons/kurose-ross-8e/6-6/content.js';
+import {kurose67Lesson} from './lessons/kurose-ross-8e/6-7/content.js';
+import {kurose68Lesson} from './lessons/kurose-ross-8e/6-8/content.js';
 import { deepLocalize, normalizeLang } from './i18n.js';
 
 export const LEGACY_LESSON_ID = 'xie-2010:3.1';
@@ -1192,7 +1200,15 @@ export const BOOKS = [
       kurose55Lesson,
       kurose56Lesson,
       kurose57Lesson,
-      kurose58Lesson
+      kurose58Lesson,
+      kurose61Lesson,
+      kurose62Lesson,
+      kurose63Lesson,
+      kurose64Lesson,
+      kurose65Lesson,
+      kurose66Lesson,
+      kurose67Lesson,
+      kurose68Lesson
     ],
     chapters: [
       [

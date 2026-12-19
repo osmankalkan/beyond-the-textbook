@@ -1149,7 +1149,15 @@ const labHost=createLabHost({
   'sdn-control':()=>import('./labs/sdn-control/controller.js'),
   'icmp-diagnostics':()=>import('./labs/icmp-diagnostics/controller.js'),
   'network-management':()=>import('./labs/network-management/controller.js'),
-  'controlplane-review':()=>import('./labs/controlplane-review/controller.js')
+  'controlplane-review':()=>import('./labs/controlplane-review/controller.js'),
+  'link-intro':()=>import('./labs/link-intro/controller.js'),
+  'error-detection':()=>import('./labs/error-detection/controller.js'),
+  'multiple-access':()=>import('./labs/multiple-access/controller.js'),
+  'switched-lans':()=>import('./labs/switched-lans/controller.js'),
+  'mpls-virtualization':()=>import('./labs/mpls-virtualization/controller.js'),
+  'datacenter-networks':()=>import('./labs/datacenter-networks/controller.js'),
+  'web-request-day':()=>import('./labs/web-request-day/controller.js'),
+  'linklayer-review':()=>import('./labs/linklayer-review/controller.js')
 });
 const studyGuide=createStudyGuide(document.querySelector('#lesson-guide'));
 async function activateLab(){
