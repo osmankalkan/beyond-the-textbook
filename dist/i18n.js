@@ -1732,7 +1732,23 @@ export const UI_STRINGS = {
     net67AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.7 Bir Web İsteğinin Günü.",
     net67GoToClinic: "6.7 Sınav kliniğine geç →",
     net68AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 6.8 Bölüm 6 Özeti.",
-    net68GoToClinic: "6.8 Sınav kliniğine geç →"
+    net68GoToClinic: "6.8 Sınav kliniğine geç →",
+    net71AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.1 Kablosuz Ağlara Giriş.",
+    net71GoToClinic: "7.1 Sınav kliniğine geç →",
+    net72AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.2 Kablosuz Özellikler ve CDMA.",
+    net72GoToClinic: "7.2 Sınav kliniğine geç →",
+    net73AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.3 WiFi (802.11).",
+    net73GoToClinic: "7.3 Sınav kliniğine geç →",
+    net74AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.4 4G LTE ve 5G NR.",
+    net74GoToClinic: "7.4 Sınav kliniğine geç →",
+    net75AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.5 Hareketlilik İlkeleri.",
+    net75GoToClinic: "7.5 Sınav kliniğine geç →",
+    net76AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.6 4G Handover & Mobile IP.",
+    net76GoToClinic: "7.6 Sınav kliniğine geç →",
+    net77AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.7 Kablosuzun TCP’ye Etkisi.",
+    net77GoToClinic: "7.7 Sınav kliniğine geç →",
+    net78AttributionFooter: "Özgün SVG uyarlaması · Kaynak: Kurose & Ross 8. Baskı (Pearson, 2021), 7.8 Bölüm 7 Özeti.",
+    net78GoToClinic: "7.8 Sınav kliniğine geç →"
   },
   en: {
     retroLibrary: 'Library',
@@ -3431,6 +3447,22 @@ export const UI_STRINGS = {
     net67AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.7 Day in the Life of a Web Request.",
     net67GoToClinic: "Go to 6.7 exam clinic →",
     net68AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 6.8 Chapter 6 Summary.",
-    net68GoToClinic: "Go to 6.8 exam clinic →"
+    net68GoToClinic: "Go to 6.8 exam clinic →",
+    net71AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.1 Intro to Wireless.",
+    net71GoToClinic: "Go to 7.1 exam clinic →",
+    net72AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.2 Wireless Links & CDMA.",
+    net72GoToClinic: "Go to 7.2 exam clinic →",
+    net73AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.3 WiFi (802.11).",
+    net73GoToClinic: "Go to 7.3 exam clinic →",
+    net74AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.4 4G LTE & 5G NR.",
+    net74GoToClinic: "Go to 7.4 exam clinic →",
+    net75AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.5 Mobility Principles.",
+    net75GoToClinic: "Go to 7.5 exam clinic →",
+    net76AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.6 4G Handover & Mobile IP.",
+    net76GoToClinic: "Go to 7.6 exam clinic →",
+    net77AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.7 Wireless Impact on TCP.",
+    net77GoToClinic: "Go to 7.7 exam clinic →",
+    net78AttributionFooter: "Original SVG adaptation · Source: Kurose & Ross 8th Ed. (Pearson, 2021), 7.8 Chapter 7 Summary.",
+    net78GoToClinic: "Go to 7.8 exam clinic →"
   }
 };
