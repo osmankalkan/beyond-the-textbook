@@ -70,8 +70,10 @@ function getPredictionScenarios(){
 }
 
 function renderExamClinicSection(){
-  const blueprint=currentLesson.guidedTools?.examBlueprint||[];
-  const clinic=currentLesson.guidedTools?.examClinic||[];
+  const rawBlueprint=currentLesson.guidedTools?.examBlueprint;
+  const blueprint=Array.isArray(rawBlueprint)?rawBlueprint:[];
+  const rawClinic=currentLesson.guidedTools?.examClinic;
+  const clinic=Array.isArray(rawClinic)?rawClinic:[];
   const bpHtml=blueprint.map(item=>`<div class="blueprint-card"><strong>${escape(item.step)}</strong><p>${escape(item.detail)}</p></div>`).join('');
   const clinicHtml=clinic.map((c,idx)=>`<article class="clinic-card">
     <span class="clinic-badge">${escape(c.badge)}</span>
@@ -1057,9 +1059,10 @@ async function loadLesson(){
   const request=++lessonRequest;
   $('#lesson-content').innerHTML=`<p>${escape(t('lessonLoading'))}</p>`;
   try{
+    const inlineFile=lesson.inlinePath||lesson.inlineMathPath;
     const [{markdown,formulas},inline]=await Promise.all([
       lessonRepository.load(lesson),
-      lesson.inlinePath?lessonRepository.loadMath(lesson.inlinePath).catch(()=>null):null
+      inlineFile?lessonRepository.loadMath(inlineFile).catch(()=>null):null
     ]);
     if(request!==lessonRequest||currentLesson.id!==lesson.id||lang!==selectedLanguage)return;
     const prepared=markdown.replace(/\$\$\s*([\s\S]*?)\s*\$\$/g,(_,latex)=>`<div class="formula">${formulas[latex.trim()]}<details><summary>${escape(t('latexSourceLabel'))}</summary><code>${escape(latex.trim())}</code></details></div>`);
@@ -1157,7 +1160,25 @@ const labHost=createLabHost({
   'mpls-virtualization':()=>import('./labs/mpls-virtualization/controller.js'),
   'datacenter-networks':()=>import('./labs/datacenter-networks/controller.js'),
   'web-request-day':()=>import('./labs/web-request-day/controller.js'),
-  'linklayer-review':()=>import('./labs/linklayer-review/controller.js')
+  'linklayer-review':()=>import('./labs/linklayer-review/controller.js'),
+  'wireless-intro':()=>import('./labs/wireless-intro/controller.js'),
+  'wireless-cdma':()=>import('./labs/wireless-cdma/controller.js'),
+  'wifi-80211':()=>import('./labs/wifi-80211/controller.js'),
+  'cellular-4g-5g':()=>import('./labs/cellular-4g-5g/controller.js'),
+  'mobility-principles':()=>import('./labs/mobility-principles/controller.js'),
+  'mobility-practice':()=>import('./labs/mobility-practice/controller.js'),
+  'wireless-tcp':()=>import('./labs/wireless-tcp/controller.js'),
+  'wireless-review':()=>import('./labs/wireless-review/controller.js'),
+  'security-intro':()=>import('./labs/security-intro/controller.js'),
+  'crypto-principles':()=>import('./labs/crypto-principles/controller.js'),
+  'integrity-signatures':()=>import('./labs/integrity-signatures/controller.js'),
+  'endpoint-auth':()=>import('./labs/endpoint-auth/controller.js'),
+  'email-pgp':()=>import('./labs/email-pgp/controller.js'),
+  'tls-security':()=>import('./labs/tls-security/controller.js'),
+  'ipsec-vpn':()=>import('./labs/ipsec-vpn/controller.js'),
+  'wireless-security':()=>import('./labs/wireless-security/controller.js'),
+  'firewalls-ids':()=>import('./labs/firewalls-ids/controller.js'),
+  'security-review':()=>import('./labs/security-review/controller.js')
 });
 const studyGuide=createStudyGuide(document.querySelector('#lesson-guide'));
 async function activateLab(){

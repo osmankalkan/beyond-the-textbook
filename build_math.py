@@ -96,6 +96,24 @@ AUTO_BLOCK_SETS = [
     ('lessons/kurose-ross-8e/6-6/lesson.md', 'lessons/kurose-ross-8e/6-6/lesson-en.md', 'lessons/kurose-ross-8e/6-6/math.json'),
     ('lessons/kurose-ross-8e/6-7/lesson.md', 'lessons/kurose-ross-8e/6-7/lesson-en.md', 'lessons/kurose-ross-8e/6-7/math.json'),
     ('lessons/kurose-ross-8e/6-8/lesson.md', 'lessons/kurose-ross-8e/6-8/lesson-en.md', 'lessons/kurose-ross-8e/6-8/math.json'),
+    ('lessons/kurose-ross-8e/7-1/lesson.md', 'lessons/kurose-ross-8e/7-1/lesson-en.md', 'lessons/kurose-ross-8e/7-1/math.json'),
+    ('lessons/kurose-ross-8e/7-2/lesson.md', 'lessons/kurose-ross-8e/7-2/lesson-en.md', 'lessons/kurose-ross-8e/7-2/math.json'),
+    ('lessons/kurose-ross-8e/7-3/lesson.md', 'lessons/kurose-ross-8e/7-3/lesson-en.md', 'lessons/kurose-ross-8e/7-3/math.json'),
+    ('lessons/kurose-ross-8e/7-4/lesson.md', 'lessons/kurose-ross-8e/7-4/lesson-en.md', 'lessons/kurose-ross-8e/7-4/math.json'),
+    ('lessons/kurose-ross-8e/7-5/lesson.md', 'lessons/kurose-ross-8e/7-5/lesson-en.md', 'lessons/kurose-ross-8e/7-5/math.json'),
+    ('lessons/kurose-ross-8e/7-6/lesson.md', 'lessons/kurose-ross-8e/7-6/lesson-en.md', 'lessons/kurose-ross-8e/7-6/math.json'),
+    ('lessons/kurose-ross-8e/7-7/lesson.md', 'lessons/kurose-ross-8e/7-7/lesson-en.md', 'lessons/kurose-ross-8e/7-7/math.json'),
+    ('lessons/kurose-ross-8e/7-8/lesson.md', 'lessons/kurose-ross-8e/7-8/lesson-en.md', 'lessons/kurose-ross-8e/7-8/math.json'),
+    ('lessons/kurose-ross-8e/8-1/lesson.md', 'lessons/kurose-ross-8e/8-1/lesson-en.md', 'lessons/kurose-ross-8e/8-1/math.json'),
+    ('lessons/kurose-ross-8e/8-2/lesson.md', 'lessons/kurose-ross-8e/8-2/lesson-en.md', 'lessons/kurose-ross-8e/8-2/math.json'),
+    ('lessons/kurose-ross-8e/8-3/lesson.md', 'lessons/kurose-ross-8e/8-3/lesson-en.md', 'lessons/kurose-ross-8e/8-3/math.json'),
+    ('lessons/kurose-ross-8e/8-4/lesson.md', 'lessons/kurose-ross-8e/8-4/lesson-en.md', 'lessons/kurose-ross-8e/8-4/math.json'),
+    ('lessons/kurose-ross-8e/8-5/lesson.md', 'lessons/kurose-ross-8e/8-5/lesson-en.md', 'lessons/kurose-ross-8e/8-5/math.json'),
+    ('lessons/kurose-ross-8e/8-6/lesson.md', 'lessons/kurose-ross-8e/8-6/lesson-en.md', 'lessons/kurose-ross-8e/8-6/math.json'),
+    ('lessons/kurose-ross-8e/8-7/lesson.md', 'lessons/kurose-ross-8e/8-7/lesson-en.md', 'lessons/kurose-ross-8e/8-7/math.json'),
+    ('lessons/kurose-ross-8e/8-8/lesson.md', 'lessons/kurose-ross-8e/8-8/lesson-en.md', 'lessons/kurose-ross-8e/8-8/math.json'),
+    ('lessons/kurose-ross-8e/8-9/lesson.md', 'lessons/kurose-ross-8e/8-9/lesson-en.md', 'lessons/kurose-ross-8e/8-9/math.json'),
+    ('lessons/kurose-ross-8e/8-10/lesson.md', 'lessons/kurose-ross-8e/8-10/lesson-en.md', 'lessons/kurose-ross-8e/8-10/math.json'),
 ]
 
 # Optional named formula registries let activities use IDs rather than JSON order.
@@ -453,6 +471,96 @@ INLINE_SETS = {
     'lessons/kurose-ross-8e/6-8/lesson.md': (
         'lessons/kurose-ross-8e/6-8/lesson-en.md',
         'lessons/kurose-ross-8e/6-8/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-1/lesson.md': (
+        'lessons/kurose-ross-8e/7-1/lesson-en.md',
+        'lessons/kurose-ross-8e/7-1/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-2/lesson.md': (
+        'lessons/kurose-ross-8e/7-2/lesson-en.md',
+        'lessons/kurose-ross-8e/7-2/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-3/lesson.md': (
+        'lessons/kurose-ross-8e/7-3/lesson-en.md',
+        'lessons/kurose-ross-8e/7-3/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-4/lesson.md': (
+        'lessons/kurose-ross-8e/7-4/lesson-en.md',
+        'lessons/kurose-ross-8e/7-4/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-5/lesson.md': (
+        'lessons/kurose-ross-8e/7-5/lesson-en.md',
+        'lessons/kurose-ross-8e/7-5/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-6/lesson.md': (
+        'lessons/kurose-ross-8e/7-6/lesson-en.md',
+        'lessons/kurose-ross-8e/7-6/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-7/lesson.md': (
+        'lessons/kurose-ross-8e/7-7/lesson-en.md',
+        'lessons/kurose-ross-8e/7-7/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/7-8/lesson.md': (
+        'lessons/kurose-ross-8e/7-8/lesson-en.md',
+        'lessons/kurose-ross-8e/7-8/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-1/lesson.md': (
+        'lessons/kurose-ross-8e/8-1/lesson-en.md',
+        'lessons/kurose-ross-8e/8-1/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-2/lesson.md': (
+        'lessons/kurose-ross-8e/8-2/lesson-en.md',
+        'lessons/kurose-ross-8e/8-2/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-3/lesson.md': (
+        'lessons/kurose-ross-8e/8-3/lesson-en.md',
+        'lessons/kurose-ross-8e/8-3/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-4/lesson.md': (
+        'lessons/kurose-ross-8e/8-4/lesson-en.md',
+        'lessons/kurose-ross-8e/8-4/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-5/lesson.md': (
+        'lessons/kurose-ross-8e/8-5/lesson-en.md',
+        'lessons/kurose-ross-8e/8-5/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-6/lesson.md': (
+        'lessons/kurose-ross-8e/8-6/lesson-en.md',
+        'lessons/kurose-ross-8e/8-6/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-7/lesson.md': (
+        'lessons/kurose-ross-8e/8-7/lesson-en.md',
+        'lessons/kurose-ross-8e/8-7/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-8/lesson.md': (
+        'lessons/kurose-ross-8e/8-8/lesson-en.md',
+        'lessons/kurose-ross-8e/8-8/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-9/lesson.md': (
+        'lessons/kurose-ross-8e/8-9/lesson-en.md',
+        'lessons/kurose-ross-8e/8-9/inline.json',
+        None,
+    ),
+    'lessons/kurose-ross-8e/8-10/lesson.md': (
+        'lessons/kurose-ross-8e/8-10/lesson-en.md',
+        'lessons/kurose-ross-8e/8-10/inline.json',
         None,
     ),
 }

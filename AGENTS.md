@@ -2,7 +2,7 @@
 
 Kanonik proje bu klasördür. Başlamadan README.md, ARCHITECTURE.md, docs/PROJE-DURUMU.md ve docs/DEVIR-NOTU.md oku; git durumunu kontrol et. ARCHITECTURE.md bağlayıcı katman ve yaşam döngüsü sözleşmesidir. Kullanıcının açık talimatı önceliklidir.
 
-- Hazır dersler Xie (2010) 1.1, 1.2, 2.1–2.7, 3.1, 4.1–4.5, 6.1–6.7 ve 7.1–7.5 (26 ders) ile Kurose & Ross (8. Baskı, 2021) 1.1–1.8 (1. ünite), 2.1–2.8 (2. ünite), 3.1–3.9 (3. ünite), 4.1–4.6 (4. ünite), 5.1–5.8 (5. ünite) ve 6.1–6.8 (6. ünite — toplam 47 ders); diğer başlıklar haritadır. Her konu sonrası inceleme bekle.
+- Hazır dersler Xie (2010) 1.1, 1.2, 2.1–2.7, 3.1, 4.1–4.5, 6.1–6.7 ve 7.1–7.5 (26 ders) ile Kurose & Ross (8. Baskı, 2021) 1.1–1.8, 2.1–2.8, 3.1–3.9, 4.1–4.6, 5.1–5.8, 6.1–6.8, 7.1–7.8 ve 8.1–8.10 (8/8 ünite — 65 ders; toplam 91 hazır ders). Her konu sonrası inceleme bekle.
 - Tüm kitaplar ve yeni dersler [Çalışma masası arayüz standardına](docs/UI-STANDARD.md) uyar. Not, rehber, lab, alıştırma ve haritada ortak pencere, tipografi ve kontrol stillerini kullan.
 - Sade ve kafa karıştırmayan görünüm kuralı: kullanıcıya açık arayüzde `§` şablon simgesi kullanma; uzun kaynak künyelerini varsayılan kapalı ufak `Kaynak` / `Source` açılır etiketinde tut; sağ panel maddelerini 2–4 kelimelik kısa özetler yap; başlıklara ve şekil/kod alt yazılarına `(basılı s. ..., PDF s. ...)`, `(SOCK_STREAM, 2.7.2, Şekil ...)` gibi parantez kalabalığı doldurma; kod/tablo/SVG taşmalarını engelle.
 - §3.1 derinliğini referans al: gerekçeli tahmin, ara işlemleri olan türetim, anlamlı deney, tam sınav çözümü, ipucu ve doğrulama. Yeni konuyu yüzeysel kartlarla tamamlanmış sayma.

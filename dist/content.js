@@ -70,6 +70,24 @@ import {kurose65Lesson} from './lessons/kurose-ross-8e/6-5/content.js';
 import {kurose66Lesson} from './lessons/kurose-ross-8e/6-6/content.js';
 import {kurose67Lesson} from './lessons/kurose-ross-8e/6-7/content.js';
 import {kurose68Lesson} from './lessons/kurose-ross-8e/6-8/content.js';
+import {kurose71Lesson} from './lessons/kurose-ross-8e/7-1/content.js';
+import {kurose72Lesson} from './lessons/kurose-ross-8e/7-2/content.js';
+import {kurose73Lesson} from './lessons/kurose-ross-8e/7-3/content.js';
+import {kurose74Lesson} from './lessons/kurose-ross-8e/7-4/content.js';
+import {kurose75Lesson} from './lessons/kurose-ross-8e/7-5/content.js';
+import {kurose76Lesson} from './lessons/kurose-ross-8e/7-6/content.js';
+import {kurose77Lesson} from './lessons/kurose-ross-8e/7-7/content.js';
+import {kurose78Lesson} from './lessons/kurose-ross-8e/7-8/content.js';
+import {kurose81Lesson} from './lessons/kurose-ross-8e/8-1/content.js';
+import {kurose82Lesson} from './lessons/kurose-ross-8e/8-2/content.js';
+import {kurose83Lesson} from './lessons/kurose-ross-8e/8-3/content.js';
+import {kurose84Lesson} from './lessons/kurose-ross-8e/8-4/content.js';
+import {kurose85Lesson} from './lessons/kurose-ross-8e/8-5/content.js';
+import {kurose86Lesson} from './lessons/kurose-ross-8e/8-6/content.js';
+import {kurose87Lesson} from './lessons/kurose-ross-8e/8-7/content.js';
+import {kurose88Lesson} from './lessons/kurose-ross-8e/8-8/content.js';
+import {kurose89Lesson} from './lessons/kurose-ross-8e/8-9/content.js';
+import {kurose810Lesson} from './lessons/kurose-ross-8e/8-10/content.js';
 import { deepLocalize, normalizeLang } from './i18n.js';
 
 export const LEGACY_LESSON_ID = 'xie-2010:3.1';
@@ -1208,7 +1226,25 @@ export const BOOKS = [
       kurose65Lesson,
       kurose66Lesson,
       kurose67Lesson,
-      kurose68Lesson
+      kurose68Lesson,
+      kurose71Lesson,
+      kurose72Lesson,
+      kurose73Lesson,
+      kurose74Lesson,
+      kurose75Lesson,
+      kurose76Lesson,
+      kurose77Lesson,
+      kurose78Lesson,
+      kurose81Lesson,
+      kurose82Lesson,
+      kurose83Lesson,
+      kurose84Lesson,
+      kurose85Lesson,
+      kurose86Lesson,
+      kurose87Lesson,
+      kurose88Lesson,
+      kurose89Lesson,
+      kurose810Lesson
     ],
     chapters: [
       [

@@ -608,6 +608,150 @@ export const MATH_REFERENCE={
       rule('CSMA/CD verimliliği','CSMA/CD efficiency',v('η')+eq+f(n(1),n(1)+plus+n(5)+v('·')+f(sub(v('d'),v('prop')),sub(v('d'),v('trans')))))
     ]
   },
+  'kurose-ross-8e:7.1':{
+    derivative:[
+      rule('Kablosuz eksenleri','Wireless taxonomy axes',v('Hops')+v(' × ')+v('Infrastructure'))
+    ],
+    integral:[
+      rule('Altyapı erişimi','Infrastructure access',v('Host')+v(' ↔ ')+v('Base Station'))
+    ]
+  },
+  'kurose-ross-8e:7.2':{
+    derivative:[
+      rule('CDMA çözme formülü','CDMA decoding formula',sub(v('d'),v('i'))+eq+f(n(1),v('M'))+v(' Σ Z·c'))
+    ],
+    integral:[
+      rule('CDMA ortogonallik','CDMA orthogonality',sub(v('c'),n(1))+v(' · ')+sub(v('c'),n(2))+eq+n(0))
+    ]
+  },
+  'kurose-ross-8e:7.3':{
+    derivative:[
+      rule('802.11 çerçeve önceliği','802.11 ACK priority',v('SIFS')+v(' < ')+v('DIFS'))
+    ],
+    integral:[
+      rule('802.11 adres alanları','802.11 address fields',v('A1:AP')+v(' · ')+v('A2:H1')+v(' · ')+v('A3:R1'))
+    ]
+  },
+  'kurose-ross-8e:7.4':{
+    derivative:[
+      rule('4G GTP tünellemesi','4G GTP tunneling',v('eNodeB')+v(' ↔ ')+v('S-GW')+v(' ↔ ')+v('P-GW'))
+    ],
+    integral:[
+      rule('5G çekirdek ayrışımı','5G core disaggregation',v('MME')+v(' → ')+v('AMF + SMF'))
+    ]
+  },
+  'kurose-ross-8e:7.5':{
+    derivative:[
+      rule('Dolaylı gecikme','Indirect delay',sub(v('D'),v('ind'))+eq+sub(v('d'),v('CH'))+plus+sub(v('d'),v('HV')))
+    ],
+    integral:[
+      rule('Üçgen cezası','Triangle penalty',v('Δ')+eq+sub(v('D'),v('ind'))+v(' − ')+sub(v('d'),v('CV')))
+    ]
+  },
+  'kurose-ross-8e:7.6':{
+    derivative:[
+      rule('4G devir tüneli','4G handover tunnel',v('Source')+v(' → X2 → ')+v('Target'))
+    ],
+    integral:[
+      rule('S-GW yol değişimi','S-GW path switch',v('Target')+v(' → MME → ')+v('S-GW'))
+    ]
+  },
+  'kurose-ross-8e:7.7':{
+    derivative:[
+      rule('Kablosuz kurtarma','Wireless recovery',v('ARQ / HARQ')+v(' → ')+v('cwnd'))
+    ],
+    integral:[
+      rule('Bölünmüş bağlantı riski','Split-connection risk',v('Base Station ACK')+v(' ≠ ')+v('End-to-End'))
+    ]
+  },
+  'kurose-ross-8e:7.8':{
+    derivative:[
+      rule('CDMA çözme formülü','CDMA decoding formula',sub(v('d'),v('i'))+eq+f(n(1),v('M'))+v(' Σ Z·c'))
+    ],
+    integral:[
+      rule('802.11 çerçeve önceliği','802.11 ACK priority',v('SIFS')+v(' < ')+v('DIFS'))
+    ]
+  },
+  'kurose-ross-8e:8.1':{
+    derivative:[
+      rule('Gizlilik şifrelemesi','Confidentiality encryption',v('c')+eq+sub(v('K'),v('S'))+v('(m)'))
+    ],
+    integral:[
+      rule('Bütünlük etiketi','Integrity tag',v('MAC')+eq+v('H(m + s)'))
+    ]
+  },
+  'kurose-ross-8e:8.2':{
+    derivative:[
+      rule('RSA modülü ve totient','RSA modulus and totient',v('n')+eq+v('p·q')+v(' , ')+v('z')+eq+v('(p−1)(q−1)'))
+    ],
+    integral:[
+      rule('RSA şifreleme ve çözme','RSA encrypt and decrypt',v('c')+eq+v('mᵉ mod n')+v(' , ')+v('e·d mod z')+eq+n(1))
+    ]
+  },
+  'kurose-ross-8e:8.3':{
+    derivative:[
+      rule('Dijital imza oluşturma','Digital signature creation',v('Sig')+eq+v('K⁻_A(H(m))'))
+    ],
+    integral:[
+      rule('Dijital imza doğrulama','Digital signature check',v('K⁺_A(Sig)')+eq+v('H(m)'))
+    ]
+  },
+  'kurose-ross-8e:8.4':{
+    derivative:[
+      rule('ap4.0 Nonce yanıtı','ap4.0 Nonce response',v('Alice → Bob: ')+v('K_A-B(R)'))
+    ],
+    integral:[
+      rule('Açık anahtarlı doğrulama','Public-key auth',v('K⁺_A(K⁻_A(R))')+eq+v('R'))
+    ]
+  },
+  'kurose-ross-8e:8.5':{
+    derivative:[
+      rule('PGP tam güvenlik paketi','Full PGP bundle',v('K_S(m + K⁻_A(H(m))) + K⁺_B(K_S)'))
+    ],
+    integral:[
+      rule('PGP anahtar sayısı','PGP key count',v('3: K⁻_A, K_S, K⁺_B'))
+    ]
+  },
+  'kurose-ross-8e:8.6':{
+    derivative:[
+      rule('TLS 4 simetrik anahtar','TLS 4 symmetric keys',v('E_c, M_c, E_s, M_s'))
+    ],
+    integral:[
+      rule('TLS kayıt doğrulaması','TLS record MAC',v('MAC(M, data + seq#)'))
+    ]
+  },
+  'kurose-ross-8e:8.7':{
+    derivative:[
+      rule('IPsec ESP tünel kipi','IPsec ESP tunnel mode',v('Outer IP | ESP | Enc(Inner IP + Data) | Auth'))
+    ],
+    integral:[
+      rule('Çift yönlü VPN SA sayısı','Bidirectional VPN SAs',v('2 SA (R1→R2, R2→R1)'))
+    ]
+  },
+  'kurose-ross-8e:8.8':{
+    derivative:[
+      rule('802.11i anahtar türetimi','802.11i key hierarchy',v('EAP → PMK → 4-Way → PTK'))
+    ],
+    integral:[
+      rule('4G/5G AKA doğrulama','4G/5G AKA check',v('UE: AUTN · MME: RES == XRES'))
+    ]
+  },
+  'kurose-ross-8e:8.9':{
+    derivative:[
+      rule('Durumlu filtre kuralı','Stateful filter rule',v('ACK=1 ∧ Active Table → Allow'))
+    ],
+    integral:[
+      rule('IDS ve IPS farkı','IDS vs IPS role',v('IDS: Alert · IPS: Drop/Block'))
+    ]
+  },
+  'kurose-ross-8e:8.10':{
+    derivative:[
+      rule('RSA ters bağıntısı','RSA inverse relation',v('e·d mod (p−1)(q−1)')+eq+n(1))
+    ],
+    integral:[
+      rule('Katmanlı güvenlik özeti','Layered security stack',v('PGP · TLS · IPsec · 802.11i/AKA · FW'))
+    ]
+  },
   '7.5':{
     derivative:[dProduct,dExpChain,dSin,dCos,dOperatorDet,dCramerOperator,dLaplacePrime,dLaplaceSecond,dHeavisideShift,dDiracLaplace,dJordanChain,dFundamentalMatrixEq],
     integral:[iExpA,iParts,iInversePartialFrac,iInverseConvolution,iMatrixVariation,iStateTransition]
