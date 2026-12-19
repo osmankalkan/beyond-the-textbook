@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.6 sorularında ToR anahtarının rolünü, yük dengeleyicinin NAT-benzeri çevirisini ve ağaç vs Clos farkını netleştir.', 'On 6.6 questions, clearly distinguish ToR switches, load-balancer NAT-like translation, and Tree vs Clos topologies.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.6 sorularında ToR anahtarının rolünü, yük dengeleyicinin NAT-benzeri çevirisini ve ağaç vs Clos farkını netleştir.', 'On 6.6 questions, clearly distinguish ToR switches, load-balancer NAT-like translation, and Tree vs Clos topologies.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

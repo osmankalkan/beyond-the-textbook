@@ -41,19 +41,15 @@ A large AS is partitioned into **Local Areas** interconnected through a single c
       <rect x="200" y="14" width="320" height="58" fill="#0f766e"/>
       <text x="360" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Backbone Area (Area 0)</text>
       <text x="360" y="56" text-anchor="middle" font-size="8.6" fill="#dcfce7">Boundary Router (connects to other ASes via BGP)</text>
-
       <rect x="24" y="104" width="200" height="56" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="124" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Local Area 1</text>
       <text x="124" y="146" text-anchor="middle" font-size="8.4" fill="#92400e">LSA flooding stays inside Area 1</text>
-
       <rect x="260" y="104" width="200" height="56" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="360" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Local Area 2</text>
       <text x="360" y="146" text-anchor="middle" font-size="8.4" fill="#92400e">Internal routers see Area 2 only</text>
-
       <rect x="496" y="104" width="200" height="56" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="596" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Local Area 3</text>
       <text x="596" y="146" text-anchor="middle" font-size="8.4" fill="#92400e">Connects to Area 0 via ABR</text>
-
       <line x1="250" y1="72" x2="124" y2="104" stroke="#181a14" stroke-width="1.8"/>
       <line x1="360" y1="72" x2="360" y2="104" stroke="#181a14" stroke-width="1.8"/>
       <line x1="470" y1="72" x2="596" y2="104" stroke="#181a14" stroke-width="1.8"/>

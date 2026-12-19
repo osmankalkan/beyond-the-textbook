@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.1 sorularında bağ katmanının tek atlama kapsamını, NIC donanım/yazılım ayrımını ve WiFi vs Ethernet güvenilirlik farkını netleştir.', 'On 6.1 questions, emphasize single-hop scope, NIC hardware vs driver split, and WiFi vs Ethernet reliability.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.1 sorularında bağ katmanının tek atlama kapsamını, NIC donanım/yazılım ayrımını ve WiFi vs Ethernet güvenilirlik farkını netleştir.', 'On 6.1 questions, emphasize single-hop scope, NIC hardware vs driver split, and WiFi vs Ethernet reliability.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

@@ -26,18 +26,15 @@ In OpenFlow, a remote **SDN controller** computes and installs a **flow table** 
       <text x="135" y="68" text-anchor="middle" font-size="8.8" fill="#181a14">Ingress Port + L2 (MAC, VLAN)</text>
       <text x="135" y="88" text-anchor="middle" font-size="8.8" fill="#181a14">L3 (Src/Dst IP, Proto, TOS)</text>
       <text x="135" y="108" text-anchor="middle" font-size="8.8" fill="#92400e">L4 (TCP/UDP Port) · Wildcard (*) + Priority</text>
-
       <rect x="275" y="20" width="160" height="114" fill="#f8fafc" stroke="#181a14" stroke-width="1.5"/>
       <text x="355" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">2. Counters</text>
       <text x="355" y="74" text-anchor="middle" font-size="8.8" fill="#181a14">Matched packet count</text>
       <text x="355" y="96" text-anchor="middle" font-size="8.8" fill="#181a14">Byte count &amp; duration</text>
-
       <rect x="460" y="20" width="240" height="114" fill="#0f766e"/>
       <text x="580" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">3. Actions</text>
       <text x="580" y="68" text-anchor="middle" font-size="8.8" fill="#ffffff">Forward(port) · Broadcast · Multicast</text>
       <text x="580" y="88" text-anchor="middle" font-size="8.8" fill="#fef3c7">Drop (no action) · Send to Controller</text>
       <text x="580" y="108" text-anchor="middle" font-size="8.8" fill="#dcfce7">Modify-field (rewrite 10 header fields)</text>
-
       <line x1="250" y1="77" x2="275" y2="77" stroke="#181a14" stroke-width="1.8"/>
       <line x1="435" y1="77" x2="460" y2="77" stroke="#181a14" stroke-width="1.8"/>
     </svg>

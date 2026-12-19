@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.7 tam yığın sentez sorularında DHCP → ARP → DNS → TCP → HTTP sırasını ve her adımda hangi L2/L3/L4 başlıklarının kullanıldığını eksiksiz yaz.', 'On 6.7 full-stack synthesis questions, trace DHCP → ARP → DNS → TCP → HTTP and identify L2/L3/L4 headers at each stage.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.7 tam yığın sentez sorularında DHCP → ARP → DNS → TCP → HTTP sırasını ve her adımda hangi L2/L3/L4 başlıklarının kullanıldığını eksiksiz yaz.', 'On 6.7 full-stack synthesis questions, trace DHCP → ARP → DNS → TCP → HTTP and identify L2/L3/L4 headers at each stage.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

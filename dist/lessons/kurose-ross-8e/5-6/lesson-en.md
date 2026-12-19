@@ -35,23 +35,18 @@ Architecturally, ICMP sits right above IP: **ICMP messages are carried as the pa
       <rect x="20" y="50" width="110" height="54" fill="#0f766e"/>
       <text x="75" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">Source</text>
       <text x="75" y="92" text-anchor="middle" font-size="8.2" fill="#dcfce7">Traceroute</text>
-
       <rect x="210" y="50" width="100" height="54" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="260" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">R1</text>
       <text x="260" y="92" text-anchor="middle" font-size="8.2" fill="#92400e">TTL=1 → 0</text>
-
       <rect x="390" y="50" width="100" height="54" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="440" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">R2</text>
       <text x="440" y="92" text-anchor="middle" font-size="8.2" fill="#92400e">TTL=2 → 0</text>
-
       <rect x="570" y="50" width="130" height="54" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="635" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Dest Host</text>
       <text x="635" y="92" text-anchor="middle" font-size="8.2" fill="#059669">Closed UDP Port!</text>
-
       <line x1="130" y1="62" x2="210" y2="62" stroke="#181a14" stroke-width="1.6"/>
       <line x1="310" y1="62" x2="390" y2="62" stroke="#181a14" stroke-width="1.6"/>
       <line x1="490" y1="62" x2="570" y2="62" stroke="#181a14" stroke-width="1.6"/>
-
       <text x="260" y="34" text-anchor="middle" font-size="8.6" font-weight="700" fill="#92400e">← ICMP 11/0 (TTL Expired)</text>
       <text x="440" y="34" text-anchor="middle" font-size="8.6" font-weight="700" fill="#92400e">← ICMP 11/0 (TTL Expired)</text>
       <text x="615" y="132" text-anchor="middle" font-size="8.8" font-weight="700" fill="#059669">← ICMP 3/3 (Port Unreachable → STOP)</text>

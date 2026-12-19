@@ -13,7 +13,7 @@ export const kurose54Lesson = {
   pdfPages: '410–421',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-4/lesson.md', en: 'lessons/kurose-ross-8e/5-4/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-4/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-4/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-4/inline.json',
   downloadName: { tr: 'issler-arasi-yonlendirme-bgp.md', en: 'inter-as-routing-bgp.md' },
   labFamily: 'bgp-routing',
   highlights: {

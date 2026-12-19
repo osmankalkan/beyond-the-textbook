@@ -29,17 +29,14 @@ Aynı LAN’daki `A` bilgisayarı `B`’nin IP adresini biliyor ama MAC adresini
       <text x="85" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Uç Sistem A</text>
       <text x="85" y="78" text-anchor="middle" font-size="8.4" fill="#181a14">IP: 111.111.111.111</text>
       <text x="85" y="96" text-anchor="middle" font-size="8.2" fill="#92400e">MAC: 74-29-...-55</text>
-
       <rect x="290" y="34" width="140" height="86" fill="#0f766e"/>
       <text x="360" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Yönlendirici R</text>
       <text x="360" y="78" text-anchor="middle" font-size="8.2" fill="#fef3c7">Sol MAC: E6-E9-...-4B</text>
       <text x="360" y="96" text-anchor="middle" font-size="8.2" fill="#dcfce7">Sağ MAC: 1A-23-...-9B</text>
-
       <rect x="570" y="34" width="130" height="86" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="635" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Uç Sistem B</text>
       <text x="635" y="78" text-anchor="middle" font-size="8.4" fill="#181a14">IP: 222.222.222.222</text>
       <text x="635" y="96" text-anchor="middle" font-size="8.2" fill="#059669">MAC: 49-BD-...-2A</text>
-
       <line x1="150" y1="77" x2="290" y2="77" stroke="#181a14" stroke-width="2"/>
       <line x1="430" y1="77" x2="570" y2="77" stroke="#181a14" stroke-width="2"/>
       <text x="220" y="26" text-anchor="middle" font-size="8.2" font-weight="700" fill="#92400e">MAC: A → R(sol)</text>

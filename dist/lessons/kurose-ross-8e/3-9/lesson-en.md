@@ -22,12 +22,10 @@ In Chapter 3, we stepped beneath the socket door and built **logical process-to-
       <text x="129" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">UDP</text>
       <text x="129" y="72" text-anchor="middle" font-size="8.8" fill="#181a14">8 B header · 2-tuple demux</text>
       <text x="129" y="92" text-anchor="middle" font-size="8.8" fill="#92400e">DNS, SNMP, VoIP</text>
-
       <rect x="255" y="20" width="210" height="94" fill="#0f766e"/>
       <text x="360" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">TCP</text>
       <text x="360" y="72" text-anchor="middle" font-size="8.8" fill="#ffffff">4-tuple demux · EWMA · rwnd</text>
       <text x="360" y="92" text-anchor="middle" font-size="8.8" fill="#dcfce7">AIMD · CUBIC · 3-way SYN</text>
-
       <rect x="486" y="20" width="210" height="94" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="591" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">QUIC (HTTP/3)</text>
       <text x="591" y="72" text-anchor="middle" font-size="8.8" fill="#181a14">Over UDP · 1-RTT encrypted</text>

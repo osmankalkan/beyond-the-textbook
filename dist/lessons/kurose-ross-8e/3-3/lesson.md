@@ -29,7 +29,6 @@ Bir uygulamanın TCP yerine UDP’yi seçmesinin dört temel nedeni vardır:
       <text x="184" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">UDP (RFC 768)</text>
       <text x="184" y="70" text-anchor="middle" font-size="9.5" fill="#181a14">Başlık: 8 bayt · El sıkışma: 0 RTT</text>
       <text x="184" y="92" text-anchor="middle" font-size="9" fill="#92400e">Durumsuz · Tıkanıklık denetimi yok</text>
-
       <rect x="376" y="22" width="320" height="96" fill="#0f766e"/>
       <text x="536" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">TCP</text>
       <text x="536" y="70" text-anchor="middle" font-size="9.5" fill="#ffffff">Başlık: 20 bayt · 3 yollu el sıkışma</text>
@@ -58,12 +57,10 @@ $$L_{\mathrm{UDP}} = 8 + L_{\mathrm{data}}$$
       <line x1="360" y1="14" x2="360" y2="48" stroke="#181a14" stroke-width="1.5"/>
       <text x="235" y="35" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Kaynak port no (16 bit)</text>
       <text x="485" y="35" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Hedef port no (16 bit)</text>
-
       <rect x="110" y="48" width="500" height="34" fill="#dcfce7" stroke="#181a14" stroke-width="1.5"/>
       <line x1="360" y1="48" x2="360" y2="82" stroke="#181a14" stroke-width="1.5"/>
       <text x="235" y="69" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Uzunluk (16 bit)</text>
       <text x="485" y="69" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Checksum (16 bit)</text>
-
       <rect x="110" y="82" width="500" height="62" fill="#fef3c7" stroke="#181a14" stroke-width="1.5"/>
       <text x="360" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">Uygulama verisi (mesaj)</text>
     </svg>
@@ -101,16 +98,13 @@ Alıcı gelen tüm sözcükleri checksum ile birlikte toplar. Hata yoksa toplam 
       <text x="126" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Gönderici</text>
       <text x="126" y="74" text-anchor="middle" font-size="8.8" fill="#181a14">16-bit topla + wraparound</text>
       <text x="126" y="90" text-anchor="middle" font-size="8.8" fill="#92400e">1’e tümleyen → Checksum</text>
-
       <rect x="268" y="38" width="184" height="52" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.5"/>
       <text x="360" y="61" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">Ağ / Yönlendirici</text>
       <text x="360" y="78" text-anchor="middle" font-size="8.5" fill="#181a14">Gürültü veya bellek hatası</text>
-
       <rect x="491" y="26" width="205" height="76" fill="#0f766e"/>
       <text x="593" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Alıcı Kontrolü</text>
       <text x="593" y="74" text-anchor="middle" font-size="8.8" fill="#ffffff">Tüm sözcükler + Checksum</text>
       <text x="593" y="90" text-anchor="middle" font-size="8.8" fill="#dcfce7">1111...1111 ⇒ Temiz</text>
-
       <line x1="229" y1="64" x2="268" y2="64" stroke="#181a14" stroke-width="2"/>
       <line x1="452" y1="64" x2="491" y2="64" stroke="#181a14" stroke-width="2"/>
     </svg>

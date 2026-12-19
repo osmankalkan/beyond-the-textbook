@@ -13,7 +13,7 @@ export const kurose61Lesson = {
   pdfPages: '461–464',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-1/lesson.md', en: 'lessons/kurose-ross-8e/6-1/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-1/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-1/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-1/inline.json',
   downloadName: { tr: 'baglanti-katmanina-giris.md', en: 'intro-to-link-layer.md' },
   labFamily: 'link-intro',
   highlights: {

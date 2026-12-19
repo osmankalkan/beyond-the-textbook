@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.3 sınavlarında ALOHA (1/e vs 1/2e), CSMA/CD verim formülü ve ikili üstel geri çekilme (2^m − 1) hesaplarını hızla yap.', 'On 6.3 exams, calculate ALOHA bounds (1/e vs 1/2e), CSMA/CD efficiency, and binary exponential backoff (2^m − 1) cleanly.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.3 sınavlarında ALOHA (1/e vs 1/2e), CSMA/CD verim formülü ve ikili üstel geri çekilme (2^m − 1) hesaplarını hızla yap.', 'On 6.3 exams, calculate ALOHA bounds (1/e vs 1/2e), CSMA/CD efficiency, and binary exponential backoff (2^m − 1) cleanly.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

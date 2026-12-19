@@ -13,7 +13,7 @@ export const kurose64Lesson = {
   pdfPages: '488–511',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-4/lesson.md', en: 'lessons/kurose-ross-8e/6-4/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-4/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-4/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-4/inline.json',
   downloadName: { tr: 'anahtarlamali-lan-mac-arp-ethernet-vlan.md', en: 'switched-lans-mac-arp-ethernet-vlan.md' },
   labFamily: 'switched-lans',
   highlights: {

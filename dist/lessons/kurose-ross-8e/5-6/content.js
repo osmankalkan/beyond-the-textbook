@@ -13,7 +13,7 @@ export const kurose56Lesson = {
   pdfPages: '434–435',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-6/lesson.md', en: 'lessons/kurose-ross-8e/5-6/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-6/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-6/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-6/inline.json',
   downloadName: { tr: 'icmp-ve-traceroute.md', en: 'icmp-and-traceroute.md' },
   labFamily: 'icmp-diagnostics',
   highlights: {

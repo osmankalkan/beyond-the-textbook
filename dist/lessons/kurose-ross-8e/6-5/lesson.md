@@ -19,20 +19,16 @@ MPLS destekli bir yönlendiriciye **Etiket Anahtarlı Yönlendirici (LSR — Lab
       <text x="65" y="38" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">R1 (Lbl 10)</text>
       <rect x="20" y="88" width="90" height="36" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="65" y="110" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">R6 (Lbl 12)</text>
-
       <rect x="190" y="48" width="110" height="44" fill="#0f766e"/>
       <text x="245" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">LSR R2</text>
       <text x="245" y="84" text-anchor="middle" font-size="8" fill="#fef3c7">10→6 (Üst) · 12→8 (Alt)</text>
-
       <rect x="380" y="16" width="95" height="36" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="427" y="38" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">R3 (Üst)</text>
       <rect x="380" y="88" width="95" height="36" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="427" y="110" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">R4 (Alt)</text>
-
       <rect x="570" y="48" width="126" height="44" fill="#181a14"/>
       <text x="633" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">R5 → Hedef A</text>
       <text x="633" y="84" text-anchor="middle" font-size="8" fill="#dcfce7">Etiket çıkarılır (Pop)</text>
-
       <line x1="110" y1="34" x2="190" y2="64" stroke="#181a14" stroke-width="1.8"/>
       <line x1="110" y1="106" x2="190" y2="76" stroke="#181a14" stroke-width="1.8"/>
       <line x1="300" y1="62" x2="380" y2="34" stroke="#059669" stroke-width="2"/>

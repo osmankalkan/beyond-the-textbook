@@ -18,11 +18,9 @@ Bir SDN denetleyicisi (ör. **OpenDaylight / ODL** veya **ONOS**) işletim siste
       <rect x="60" y="10" width="600" height="42" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="360" y="28" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Ağ Denetim Uygulamaları (Beyin): Yönlendirme (Dijkstra) · Güvenlik Duvarı · Yük Dengeleyici</text>
       <text x="360" y="44" text-anchor="middle" font-size="8.6" fill="#92400e">↕ Kuzey Yönlü Arayüz (Northbound API — REST / Intent) ↕</text>
-
       <rect x="60" y="64" width="600" height="48" fill="#0f766e"/>
       <text x="360" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Ağ Geneli Durum Yönetimi (Network-Wide State Layer)</text>
       <text x="360" y="102" text-anchor="middle" font-size="8.6" fill="#dcfce7">Dağıtık Topoloji Veritabanı · Bağ Durumu Yöneticisi · Akış Tablosu Yöneticisi</text>
-
       <rect x="60" y="124" width="600" height="48" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="360" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">İletişim Katmanı — Güney Yönlü Arayüz (Southbound: OpenFlow / TCP 6653)</text>
       <text x="360" y="162" text-anchor="middle" font-size="8.6" fill="#059669">Anahtar → Denetleyici: Packet-in, Port-status · Denetleyici → Anahtar: Flow-mod, Packet-out</text>

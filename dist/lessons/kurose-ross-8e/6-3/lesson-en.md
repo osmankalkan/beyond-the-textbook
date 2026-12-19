@@ -44,17 +44,14 @@ Notice: as \(d_{\text{prop}} \to 0\) or \(d_{\text{trans}} \to \infty\), efficie
       <text x="97" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Pure ALOHA</text>
       <text x="97" y="74" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">1 / (2e) ≈ 18%</text>
       <text x="97" y="98" text-anchor="middle" font-size="8.2" fill="#181a14">No slot sync</text>
-
       <rect x="195" y="22" width="155" height="98" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="272" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Slotted ALOHA</text>
       <text x="272" y="74" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">1 / e ≈ 37%</text>
       <text x="272" y="98" text-anchor="middle" font-size="8.2" fill="#181a14">Slot boundaries</text>
-
       <rect x="370" y="22" width="160" height="98" fill="#0f766e"/>
       <text x="450" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">CSMA / CD</text>
       <text x="450" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fef3c7">→ near 100%</text>
       <text x="450" y="98" text-anchor="middle" font-size="8.2" fill="#dcfce7">Sense + Abort on Collide</text>
-
       <rect x="550" y="22" width="150" height="98" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="625" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Taking-Turns</text>
       <text x="625" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="#059669">Polling / Token</text>

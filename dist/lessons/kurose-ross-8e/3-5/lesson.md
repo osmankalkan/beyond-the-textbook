@@ -20,19 +20,14 @@ TCP veriyi bağımsız mesajlar yerine **sıralı bir bayt akışı** olarak gö
       <line x1="360" y1="10" x2="360" y2="38" stroke="#181a14"/>
       <text x="225" y="28" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Kaynak Port (16 bit)</text>
       <text x="495" y="28" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Hedef Port (16 bit)</text>
-
       <rect x="90" y="38" width="540" height="26" fill="#dcfce7" stroke="#181a14" stroke-width="1.3"/>
       <text x="360" y="55" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">Sıra Numarası / Sequence Number (32 bit)</text>
-
       <rect x="90" y="64" width="540" height="26" fill="#dcfce7" stroke="#181a14" stroke-width="1.3"/>
       <text x="360" y="81" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">Onay Numarası / Acknowledgment Number (32 bit)</text>
-
       <rect x="90" y="90" width="540" height="28" fill="#fef3c7" stroke="#181a14" stroke-width="1.3"/>
       <text x="360" y="108" text-anchor="middle" font-size="9" font-weight="700" fill="#181a14">Başlık Uzunluğu · Bayraklar (SYN, ACK, FIN, RST) · Alıcı Penceresi (rwnd)</text>
-
       <rect x="90" y="118" width="540" height="26" fill="#e6ead8" stroke="#181a14" stroke-width="1.3"/>
       <text x="360" y="135" text-anchor="middle" font-size="9" font-weight="700" fill="#181a14">Checksum (16 bit) · Urgent Data Pointer (16 bit)</text>
-
       <rect x="90" y="144" width="540" height="24" fill="#fff9ea" stroke="#181a14" stroke-width="1.3"/>
       <text x="360" y="160" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">Uygulama Verisi (en çok MSS bayt)</text>
     </svg>
@@ -71,18 +66,14 @@ Bağlantı **3 yollu el sıkışma** (`SYN` → `SYNACK` → `ACK`) ile kurulur 
       <text x="105" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">TCP İstemci</text>
       <text x="105" y="74" text-anchor="middle" font-size="9" fill="#181a14">SYN_SENT</text>
       <text x="105" y="108" text-anchor="middle" font-size="9" font-weight="700" fill="#0f766e">ESTABLISHED</text>
-
       <rect x="540" y="18" width="150" height="118" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="615" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">TCP Sunucu</text>
       <text x="615" y="74" text-anchor="middle" font-size="9" fill="#181a14">SYN_RCVD</text>
       <text x="615" y="108" text-anchor="middle" font-size="9" font-weight="700" fill="#0f766e">ESTABLISHED</text>
-
       <line x1="180" y1="42" x2="540" y2="54" stroke="#0f766e" stroke-width="2"/>
       <text x="360" y="38" text-anchor="middle" font-size="9" font-weight="700" fill="#0f766e">1. SYN=1, seq=client_isn</text>
-
       <line x1="540" y1="80" x2="180" y2="92" stroke="#92400e" stroke-width="2"/>
       <text x="360" y="76" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">2. SYN=1, ACK=1, seq=server_isn, ack=client_isn+1</text>
-
       <line x1="180" y1="114" x2="540" y2="124" stroke="#0f766e" stroke-width="2"/>
       <text x="360" y="110" text-anchor="middle" font-size="9" font-weight="700" fill="#0f766e">3. SYN=0, ACK=1, ack=server_isn+1 (veri taşıyabilir)</text>
     </svg>

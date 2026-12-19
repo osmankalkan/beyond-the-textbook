@@ -25,12 +25,10 @@ A transport-layer protocol provides **logical communication between application 
       <text x="109" y="104" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">Transport (TCP / UDP)</text>
       <rect x="44" y="118" width="130" height="32" fill="#e6ead8" stroke="#3f4a3c"/>
       <text x="109" y="138" text-anchor="middle" font-size="8.5" font-weight="700" fill="#181a14">Network (IP) · Link · Phys</text>
-
       <rect x="280" y="96" width="160" height="68" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.5"/>
       <text x="360" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Intermediate Routers</text>
       <text x="360" y="138" text-anchor="middle" font-size="8.5" fill="#181a14">Only IP · Link · Physical</text>
       <text x="360" y="152" text-anchor="middle" font-size="8" fill="#92400e">Ignore transport headers</text>
-
       <rect x="526" y="24" width="170" height="140" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="611" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Receiver End System</text>
       <rect x="546" y="58" width="130" height="24" fill="#fef3c7" stroke="#92400e"/>
@@ -39,7 +37,6 @@ A transport-layer protocol provides **logical communication between application 
       <text x="611" y="104" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">Transport (TCP / UDP)</text>
       <rect x="546" y="118" width="130" height="32" fill="#e6ead8" stroke="#3f4a3c"/>
       <text x="611" y="138" text-anchor="middle" font-size="8.5" font-weight="700" fill="#181a14">Network (IP) · Link · Phys</text>
-
       <line x1="174" y1="100" x2="546" y2="100" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
       <text x="360" y="70" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f766e">Logical end-to-end transport</text>
       <line x1="194" y1="134" x2="280" y2="134" stroke="#181a14" stroke-width="2"/>
@@ -83,17 +80,14 @@ If Ann and Bill go on vacation and **Susan and Harvey** take over, the service m
       <text x="116" y="66" text-anchor="middle" font-size="9" fill="#181a14">12 cousins (processes)</text>
       <rect x="44" y="80" width="145" height="36" fill="#0f766e"/>
       <text x="116" y="102" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Ann (Transport)</text>
-
       <rect x="268" y="42" width="184" height="72" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.5"/>
       <text x="360" y="72" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Postal Service (IP)</text>
       <text x="360" y="92" text-anchor="middle" font-size="8.5" fill="#181a14">House-to-house only</text>
-
       <rect x="511" y="20" width="185" height="114" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="603" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">East Coast House (Host B)</text>
       <text x="603" y="66" text-anchor="middle" font-size="9" fill="#181a14">12 cousins (processes)</text>
       <rect x="531" y="80" width="145" height="36" fill="#0f766e"/>
       <text x="603" y="102" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Bill (Transport)</text>
-
       <line x1="209" y1="78" x2="268" y2="78" stroke="#181a14" stroke-width="2"/>
       <line x1="452" y1="78" x2="511" y2="78" stroke="#181a14" stroke-width="2"/>
     </svg>
@@ -124,11 +118,9 @@ The Internet’s network-layer protocol is **IP**, a **best-effort** service: it
     <svg viewBox="0 0 720 140" role="img" aria-label="UDP and TCP service stack atop IP">
       <rect x="30" y="92" width="660" height="32" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.5"/>
       <text x="360" y="112" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">IP · Host → Host · Best-effort (unreliable)</text>
-
       <rect x="30" y="28" width="310" height="52" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="185" y="50" text-anchor="middle" font-size="11" font-weight="700" fill="#181a14">UDP</text>
       <text x="185" y="68" text-anchor="middle" font-size="8.8" fill="#181a14">Mux/demux + error checking (unreliable)</text>
-
       <rect x="380" y="28" width="310" height="52" fill="#0f766e"/>
       <text x="535" y="50" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">TCP</text>
       <text x="535" y="68" text-anchor="middle" font-size="8.8" fill="#ffffff">Reliable delivery + flow &amp; congestion control</text>

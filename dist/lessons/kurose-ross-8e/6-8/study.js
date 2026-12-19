@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.8 özet sınavında CRC modulo-2 bölmesini, CSMA/CD verimini, Switch/Router farkını ve DHCP→ARP→DNS→TCP→HTTP zincirini tek bakışta pekiştir.', 'On the 6.8 summary exam, consolidate CRC division, CSMA/CD efficiency, Switch vs Router, and DHCP→ARP→DNS→TCP→HTTP.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.8 özet sınavında CRC modulo-2 bölmesini, CSMA/CD verimini, Switch/Router farkını ve DHCP→ARP→DNS→TCP→HTTP zincirini tek bakışta pekiştir.', 'On the 6.8 summary exam, consolidate CRC division, CSMA/CD efficiency, Switch vs Router, and DHCP→ARP→DNS→TCP→HTTP.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

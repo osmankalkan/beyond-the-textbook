@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.5 sorularında MPLS başlığının yerini (L2–L3 arası), LSR’nin IP’ye bakmadığını ve trafik mühendisliği üstünlüğünü vurgula.', 'On 6.5 questions, highlight MPLS’s Layer 2.5 placement, IP-free LSR forwarding, and traffic engineering power.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.5 sorularında MPLS başlığının yerini (L2–L3 arası), LSR’nin IP’ye bakmadığını ve trafik mühendisliği üstünlüğünü vurgula.', 'On 6.5 questions, highlight MPLS’s Layer 2.5 placement, IP-free LSR forwarding, and traffic engineering power.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

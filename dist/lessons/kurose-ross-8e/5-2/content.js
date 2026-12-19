@@ -13,7 +13,7 @@ export const kurose52Lesson = {
   pdfPages: '391–405',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-2/lesson.md', en: 'lessons/kurose-ross-8e/5-2/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-2/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-2/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-2/inline.json',
   downloadName: { tr: 'yonlendirme-algoritmalari-ls-dv.md', en: 'routing-algorithms-ls-dv.md' },
   labFamily: 'routing-algorithms',
   highlights: {

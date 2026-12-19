@@ -31,23 +31,18 @@ Bölüm 4’teki kavramlar birbirinden kopuk değildir; tek bir zincir oluşturu
       <rect x="14" y="28" width="124" height="62" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="76" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">4.1 Düzlemler</text>
       <text x="76" y="72" text-anchor="middle" font-size="8.2" fill="#92400e">İletme vs Yönlendirme</text>
-
       <rect x="156" y="28" width="124" height="62" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="218" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">4.2 Donanım</text>
       <text x="218" y="72" text-anchor="middle" font-size="8.2" fill="#92400e">LPM · Doku · Kuyruk</text>
-
       <rect x="298" y="28" width="124" height="62" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="360" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">4.3 IPv4 / IPv6</text>
       <text x="360" y="72" text-anchor="middle" font-size="8.2" fill="#059669">CIDR · DHCP · NAT</text>
-
       <rect x="440" y="28" width="124" height="62" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="502" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">4.4 OpenFlow</text>
       <text x="502" y="72" text-anchor="middle" font-size="8.2" fill="#059669">Eşle + Eylem · SDN</text>
-
       <rect x="582" y="28" width="124" height="62" fill="#0f766e"/>
       <text x="644" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">4.5 Ara Kutular</text>
       <text x="644" y="72" text-anchor="middle" font-size="8.2" fill="#dcfce7">Kum Saati · Uçtan Uca</text>
-
       <line x1="138" y1="59" x2="156" y2="59" stroke="#181a14" stroke-width="1.8"/>
       <line x1="280" y1="59" x2="298" y2="59" stroke="#181a14" stroke-width="1.8"/>
       <line x1="422" y1="59" x2="440" y2="59" stroke="#181a14" stroke-width="1.8"/>

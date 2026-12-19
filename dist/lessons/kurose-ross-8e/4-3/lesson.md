@@ -76,20 +76,17 @@ DHCP yalnızca IP adresi vermez; cihazın İnternet’e çıkabilmesi için gere
       <text x="103" y="78" text-anchor="middle" font-size="8.8" fill="#181a14">İstemci: 10.0.0.1:3345</text>
       <text x="103" y="98" text-anchor="middle" font-size="8.5" fill="#92400e">Çıkış → Hedef: 128.119.40.186:80</text>
       <text x="103" y="114" text-anchor="middle" font-size="8.2" fill="#181a14">Dönüş ← 10.0.0.1:3345</text>
-
       <rect x="245" y="18" width="230" height="124" fill="#0f766e"/>
       <text x="360" y="40" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">NAT Çeviri Tablosu</text>
       <text x="360" y="64" text-anchor="middle" font-size="8.8" fill="#fef3c7">WAN: 138.76.29.7 : 5001</text>
       <text x="360" y="84" text-anchor="middle" font-size="8.8" fill="#ffffff">↕ eşler ↕</text>
       <text x="360" y="104" text-anchor="middle" font-size="8.8" fill="#dcfce7">LAN: 10.0.0.1 : 3345</text>
       <text x="360" y="128" text-anchor="middle" font-size="8" fill="#ffffff">Kaynak IP + Port yeniden yazılır</text>
-
       <rect x="529" y="34" width="175" height="92" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="616" y="58" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Dış Sunucu (WAN)</text>
       <text x="616" y="78" text-anchor="middle" font-size="8.8" fill="#181a14">128.119.40.186:80</text>
       <text x="616" y="98" text-anchor="middle" font-size="8.5" fill="#059669">Gelen: 138.76.29.7:5001</text>
       <text x="616" y="114" text-anchor="middle" font-size="8.2" fill="#181a14">Yanıt → 138.76.29.7:5001</text>
-
       <line x1="191" y1="80" x2="245" y2="80" stroke="#181a14" stroke-width="2"/>
       <line x1="475" y1="80" x2="529" y2="80" stroke="#181a14" stroke-width="2"/>
     </svg>

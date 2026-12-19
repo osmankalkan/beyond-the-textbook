@@ -13,7 +13,7 @@ export const kurose53Lesson = {
   pdfPages: '406–409',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-3/lesson.md', en: 'lessons/kurose-ross-8e/5-3/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-3/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-3/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-3/inline.json',
   downloadName: { tr: 'as-ici-yonlendirme-ospf.md', en: 'intra-as-routing-ospf.md' },
   labFamily: 'ospf-routing',
   highlights: {

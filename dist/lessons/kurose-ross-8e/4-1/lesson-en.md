@@ -30,7 +30,6 @@ Kurose & Ross illustrate the distinction with a **road trip from Pennsylvania to
       <text x="184" y="84" text-anchor="middle" font-size="9.5" fill="#181a14">Timescale: Nanoseconds · Hardware</text>
       <text x="184" y="106" text-anchor="middle" font-size="9.2" fill="#92400e">Header (0110) → Table lookup → Output port 2</text>
       <text x="184" y="130" text-anchor="middle" font-size="9" font-weight="700" fill="#181a14">Analogy: Taking the right ramp at one interchange</text>
-
       <rect x="372" y="16" width="328" height="136" fill="#0f766e"/>
       <text x="536" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">Control Plane · Routing</text>
       <text x="536" y="64" text-anchor="middle" font-size="9.5" fill="#ffffff">Scope: Network-wide (end-to-end path)</text>
@@ -77,7 +76,6 @@ The textbook offers a revealing **thought experiment**: what if human operators 
       <line x1="164" y1="72" x2="202" y2="72" stroke="#181a14" stroke-width="1.6"/>
       <text x="183" y="114" text-anchor="middle" font-size="8.8" fill="#181a14">Routers exchange protocol messages</text>
       <text x="183" y="130" text-anchor="middle" font-size="8.8" fill="#181a14">to compute tables in a distributed way</text>
-
       <rect x="374" y="16" width="326" height="134" fill="#f8fafc" stroke="#0f766e" stroke-width="1.5"/>
       <text x="537" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">SDN: Logically Centralized Controller</text>
       <rect x="457" y="48" width="160" height="28" fill="#0f766e"/>

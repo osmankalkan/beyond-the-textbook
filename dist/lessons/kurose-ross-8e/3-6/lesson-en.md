@@ -23,12 +23,10 @@ $$\lambda_{\mathrm{out}} \le \frac{R}{2}$$
       <text x="127" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">1. Exploding Delay</text>
       <text x="127" y="70" text-anchor="middle" font-size="8.8" fill="#181a14">As λ_in → R/2</text>
       <text x="127" y="90" text-anchor="middle" font-size="8.8" fill="#92400e">Queuing delay → ∞</text>
-
       <rect x="252" y="20" width="215" height="104" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.4"/>
       <text x="359" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">2. Wasted Retransmits</text>
       <text x="359" y="70" text-anchor="middle" font-size="8.8" fill="#181a14">Drops &amp; early timeouts</text>
       <text x="359" y="90" text-anchor="middle" font-size="8.8" fill="#181a14">λ′_in rises, goodput falls</text>
-
       <rect x="484" y="20" width="215" height="104" fill="#0f766e"/>
       <text x="591" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">3. Multi-Hop Collapse</text>
       <text x="591" y="70" text-anchor="middle" font-size="8.8" fill="#ffffff">Downstream drop</text>
@@ -51,7 +49,6 @@ $$\lambda_{\mathrm{out}} \le \frac{R}{2}$$
       <rect x="24" y="22" width="324" height="84" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="186" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">End-to-End (Classic TCP)</text>
       <text x="186" y="74" text-anchor="middle" font-size="9" fill="#181a14">Loss &amp; timeout → inferred congestion</text>
-
       <rect x="372" y="22" width="324" height="84" fill="#0f766e"/>
       <text x="534" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Network-Assisted (ECN)</text>
       <text x="534" y="74" text-anchor="middle" font-size="9" fill="#dcfce7">Router marks IP ECN → receiver echoes ECE</text>

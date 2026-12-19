@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T("5.3 sorularında OSPF’nin Link-State + doğrudan IP yapısını ve Hiyerarşik OSPF’deki ABR / Alan 0 rollerini net tut.", "On 5.3 questions, keep OSPF’s Link-State + direct-over-IP design and Hierarchical OSPF Area 0 / ABR roles clear."),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T("5.3 sorularında OSPF’nin Link-State + doğrudan IP yapısını ve Hiyerarşik OSPF’deki ABR / Alan 0 rollerini net tut.", "On 5.3 questions, keep OSPF’s Link-State + direct-over-IP design and Hierarchical OSPF Area 0 / ABR roles clear.") },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

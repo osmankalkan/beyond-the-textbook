@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T("5.4 sınav sorularında 4 adımlı BGP rota seçim sırasını, Sıcak Patates hesabını ve A-B-C-W-X-Y vadi-serbest politika kuralını hatasız uygula.", "On 5.4 exams, apply the 4-step BGP selection rule, Hot-Potato tie-breaking, and the A-B-C-W-X-Y valley-free policy cleanly."),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T("5.4 sınav sorularında 4 adımlı BGP rota seçim sırasını, Sıcak Patates hesabını ve A-B-C-W-X-Y vadi-serbest politika kuralını hatasız uygula.", "On 5.4 exams, apply the 4-step BGP selection rule, Hot-Potato tie-breaking, and the A-B-C-W-X-Y valley-free policy cleanly.") },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

@@ -23,12 +23,10 @@ $$\lambda_{\mathrm{out}} \le \frac{R}{2}$$
       <text x="127" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">1. Büyük Gecikme</text>
       <text x="127" y="70" text-anchor="middle" font-size="8.8" fill="#181a14">λ_in → R/2 iken</text>
       <text x="127" y="90" text-anchor="middle" font-size="8.8" fill="#92400e">Kuyruk gecikmesi → ∞</text>
-
       <rect x="252" y="20" width="215" height="104" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.4"/>
       <text x="359" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">2. Boşa Tekrarlar</text>
       <text x="359" y="70" text-anchor="middle" font-size="8.8" fill="#181a14">Kayıp &amp; erken timeout</text>
       <text x="359" y="90" text-anchor="middle" font-size="8.8" fill="#181a14">λ′_in artar, iyi verim düşer</text>
-
       <rect x="484" y="20" width="215" height="104" fill="#0f766e"/>
       <text x="591" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">3. Çok Atlamalı Çöküş</text>
       <text x="591" y="70" text-anchor="middle" font-size="8.8" fill="#ffffff">2. yönlendiricide kayıp</text>
@@ -51,7 +49,6 @@ $$\lambda_{\mathrm{out}} \le \frac{R}{2}$$
       <rect x="24" y="22" width="324" height="84" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="186" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Uçtan Uca (Klasik TCP)</text>
       <text x="186" y="74" text-anchor="middle" font-size="9" fill="#181a14">Kayıp &amp; zaman aşımı → tıkanıklık çıkarımı</text>
-
       <rect x="372" y="22" width="324" height="84" fill="#0f766e"/>
       <text x="534" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Ağ Destekli (ECN)</text>
       <text x="534" y="74" text-anchor="middle" font-size="9" fill="#dcfce7">Yönlendirici IP’de ECN işaretler → alıcı ECE ile bildirir</text>

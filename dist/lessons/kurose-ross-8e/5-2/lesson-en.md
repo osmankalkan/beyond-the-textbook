@@ -40,7 +40,6 @@ Trace of Dijkstra from source `u` on the classic 6-node textbook graph (`u, v, w
       <line x1="410" y1="34" x2="410" y2="142" stroke="#0f766e" stroke-width="2.6"/>
       <line x1="410" y1="34" x2="610" y2="88" stroke="#181a14" stroke-width="1.6"/>
       <line x1="410" y1="142" x2="610" y2="88" stroke="#0f766e" stroke-width="2.6"/>
-
       <circle cx="90" cy="88" r="18" fill="#0f766e"/>
       <text x="90" y="93" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">u</text>
       <circle cx="230" cy="34" r="17" fill="#fef3c7" stroke="#92400e" stroke-width="1.6"/>
@@ -53,7 +52,6 @@ Trace of Dijkstra from source `u` on the classic 6-node textbook graph (`u, v, w
       <text x="410" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#181a14">y</text>
       <circle cx="610" cy="88" r="17" fill="#dcfce7" stroke="#059669" stroke-width="1.6"/>
       <text x="610" y="93" text-anchor="middle" font-size="12" font-weight="700" fill="#181a14">z</text>
-
       <text x="150" y="54" font-size="10" font-weight="700" fill="#181a14">2</text>
       <text x="150" y="128" font-size="10" font-weight="700" fill="#0f766e">1</text>
       <text x="250" y="50" font-size="9.5" font-weight="700" fill="#92400e">5 (u-w)</text>

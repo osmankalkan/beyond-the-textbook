@@ -13,7 +13,7 @@ export const kurose51Lesson = {
   pdfPages: '389–390',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-1/lesson.md', en: 'lessons/kurose-ross-8e/5-1/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-1/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-1/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-1/inline.json',
   downloadName: { tr: 'ag-katmani-denetim-duzlemi-giris.md', en: 'network-layer-control-plane-intro.md' },
   labFamily: 'control-overview',
   highlights: {

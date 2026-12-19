@@ -13,7 +13,7 @@ export const kurose63Lesson = {
   pdfPages: '472–487',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-3/lesson.md', en: 'lessons/kurose-ross-8e/6-3/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-3/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-3/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-3/inline.json',
   downloadName: { tr: 'coklu-erisim-protokolleri.md', en: 'multiple-access-protocols.md' },
   labFamily: 'multiple-access',
   highlights: {

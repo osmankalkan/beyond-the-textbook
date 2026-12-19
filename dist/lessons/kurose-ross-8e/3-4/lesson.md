@@ -26,23 +26,18 @@ Güvenilir veri aktarımı protokolünü (rdt) kanalı zorlaştırarak inşa ede
       <rect x="16" y="34" width="120" height="70" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.4"/>
       <text x="76" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">rdt1.0</text>
       <text x="76" y="80" text-anchor="middle" font-size="8.5" fill="#181a14">Kusursuz kanal</text>
-
       <rect x="158" y="34" width="120" height="70" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
       <text x="218" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">rdt2.0</text>
       <text x="218" y="80" text-anchor="middle" font-size="8.5" fill="#181a14">Checksum+ACK/NAK</text>
-
       <rect x="300" y="34" width="120" height="70" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
       <text x="360" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">rdt2.1</text>
       <text x="360" y="80" text-anchor="middle" font-size="8.5" fill="#181a14">0/1 sıra no</text>
-
       <rect x="442" y="34" width="120" height="70" fill="#dcfce7" stroke="#059669" stroke-width="1.4"/>
       <text x="502" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">rdt2.2</text>
       <text x="502" y="80" text-anchor="middle" font-size="8.5" fill="#181a14">Yinelenen ACK</text>
-
       <rect x="584" y="34" width="120" height="70" fill="#0f766e"/>
       <text x="644" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">rdt3.0</text>
       <text x="644" y="80" text-anchor="middle" font-size="8.5" fill="#dcfce7">+ Zamanlayıcı</text>
-
       <line x1="136" y1="69" x2="158" y2="69" stroke="#181a14" stroke-width="1.8"/>
       <line x1="278" y1="69" x2="300" y2="69" stroke="#181a14" stroke-width="1.8"/>
       <line x1="420" y1="69" x2="442" y2="69" stroke="#181a14" stroke-width="1.8"/>
@@ -69,7 +64,6 @@ $$U_{\mathrm{sender}} = \frac{N \cdot (L/R)}{\mathrm{RTT} + L/R}$$
       <rect x="24" y="20" width="672" height="40" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.3"/>
       <rect x="24" y="20" width="24" height="40" fill="#92400e"/>
       <text x="64" y="44" font-size="9.5" font-weight="700" fill="#181a14">Dur-Bekle (N = 1): 0,008 ms gönder, 30 ms bekle → U = 0,00027</text>
-
       <rect x="24" y="76" width="672" height="40" fill="#e6ead8" stroke="#3f4a3c" stroke-width="1.3"/>
       <rect x="24" y="76" width="24" height="40" fill="#0f766e"/>
       <rect x="50" y="76" width="24" height="40" fill="#0f766e"/>
@@ -104,7 +98,6 @@ Boru hattı hatalarını yönetmenin iki klasik yolu vardır:
       <text x="186" y="66" text-anchor="middle" font-size="9" fill="#181a14">Alıcı pkt 3, 4, 5’i atar (tampon yok)</text>
       <text x="186" y="88" text-anchor="middle" font-size="9" fill="#92400e">Zaman aşımında: pkt 2, 3, 4, 5 tekrar!</text>
       <text x="186" y="114" text-anchor="middle" font-size="9" font-weight="700" fill="#181a14">Kısıt: N ≤ k − 1</text>
-
       <rect x="372" y="18" width="324" height="118" fill="#0f766e"/>
       <text x="534" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Selective Repeat (pkt 2 kayıp)</text>
       <text x="534" y="66" text-anchor="middle" font-size="9" fill="#ffffff">Alıcı pkt 3, 4, 5’i tamponlar &amp; ACK’ler</text>

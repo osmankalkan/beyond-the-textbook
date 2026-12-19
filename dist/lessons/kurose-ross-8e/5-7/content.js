@@ -13,7 +13,7 @@ export const kurose57Lesson = {
   pdfPages: '436–446',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-7/lesson.md', en: 'lessons/kurose-ross-8e/5-7/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-7/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-7/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-7/inline.json',
   downloadName: { tr: 'ag-yonetimi-snmp-netconf-yang.md', en: 'network-management-snmp-netconf-yang.md' },
   labFamily: 'network-management',
   highlights: {

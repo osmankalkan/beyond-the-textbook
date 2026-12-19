@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T("5.8 özet sınavında protokollerin taşıma katmanlarını (IP vs UDP vs TCP/SSH) ve her protokolün çözdüğü temel sorunu tek bakışta eşleştir.", "On the 5.8 summary exam, match each control-plane protocol to its transport (IP vs UDP vs TCP/SSH) and core problem."),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T("5.8 özet sınavında protokollerin taşıma katmanlarını (IP vs UDP vs TCP/SSH) ve her protokolün çözdüğü temel sorunu tek bakışta eşleştir.", "On the 5.8 summary exam, match each control-plane protocol to its transport (IP vs UDP vs TCP/SSH) and core problem.") },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

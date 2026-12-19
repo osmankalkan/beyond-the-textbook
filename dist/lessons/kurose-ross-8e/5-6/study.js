@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T("5.6 sorularında Ping (8/0, 0/0) ile Traceroute (11/0, 3/3) ICMP kodlarını ve ICMP’nin IP içinde taşındığını karıştırma.", "On 5.6 questions, keep Ping (8/0, 0/0) and Traceroute (11/0, 3/3) ICMP codes plus IP encapsulation sharp."),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T("5.6 sorularında Ping (8/0, 0/0) ile Traceroute (11/0, 3/3) ICMP kodlarını ve ICMP’nin IP içinde taşındığını karıştırma.", "On 5.6 questions, keep Ping (8/0, 0/0) and Traceroute (11/0, 3/3) ICMP codes plus IP encapsulation sharp.") },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

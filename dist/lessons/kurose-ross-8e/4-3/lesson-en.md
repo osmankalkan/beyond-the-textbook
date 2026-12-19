@@ -76,20 +76,17 @@ A **NAT router** rewrites IP addresses and transport port numbers on the fly usi
       <text x="103" y="78" text-anchor="middle" font-size="8.8" fill="#181a14">Host: 10.0.0.1:3345</text>
       <text x="103" y="98" text-anchor="middle" font-size="8.5" fill="#92400e">Out → Dest: 128.119.40.186:80</text>
       <text x="103" y="114" text-anchor="middle" font-size="8.2" fill="#181a14">In ← 10.0.0.1:3345</text>
-
       <rect x="245" y="18" width="230" height="124" fill="#0f766e"/>
       <text x="360" y="40" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">NAT Translation Table</text>
       <text x="360" y="64" text-anchor="middle" font-size="8.8" fill="#fef3c7">WAN: 138.76.29.7 : 5001</text>
       <text x="360" y="84" text-anchor="middle" font-size="8.8" fill="#ffffff">↕ maps to ↕</text>
       <text x="360" y="104" text-anchor="middle" font-size="8.8" fill="#dcfce7">LAN: 10.0.0.1 : 3345</text>
       <text x="360" y="128" text-anchor="middle" font-size="8" fill="#ffffff">Rewrites Source IP + Port</text>
-
       <rect x="529" y="34" width="175" height="92" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="616" y="58" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">Remote Server (WAN)</text>
       <text x="616" y="78" text-anchor="middle" font-size="8.8" fill="#181a14">128.119.40.186:80</text>
       <text x="616" y="98" text-anchor="middle" font-size="8.5" fill="#059669">Sees: 138.76.29.7:5001</text>
       <text x="616" y="114" text-anchor="middle" font-size="8.2" fill="#181a14">Reply → 138.76.29.7:5001</text>
-
       <line x1="191" y1="80" x2="245" y2="80" stroke="#181a14" stroke-width="2"/>
       <line x1="475" y1="80" x2="529" y2="80" stroke="#181a14" stroke-width="2"/>
     </svg>

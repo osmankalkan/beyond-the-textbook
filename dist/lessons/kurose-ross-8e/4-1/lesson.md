@@ -30,7 +30,6 @@ Kurose & Ross bu ayrımı **Pennsylvania’dan Florida’ya yapılan bir araba y
       <text x="184" y="84" text-anchor="middle" font-size="9.5" fill="#181a14">Zaman ölçeği: Nanosaniye · Uygulama: Donanım</text>
       <text x="184" y="106" text-anchor="middle" font-size="9.2" fill="#92400e">Gelen başlık (0110) → Tablo sorgusu → Çıkış portu 2</text>
       <text x="184" y="130" text-anchor="middle" font-size="9" font-weight="700" fill="#181a14">Benzetme: Tek kavşakta doğru çıkışa sapmak</text>
-
       <rect x="372" y="16" width="328" height="136" fill="#0f766e"/>
       <text x="536" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">Denetim Düzlemi · Yönlendirme (Routing)</text>
       <text x="536" y="64" text-anchor="middle" font-size="9.5" fill="#ffffff">Kapsam: Tüm ağ (uçtan uca rota)</text>
@@ -77,7 +76,6 @@ Kitap burada aydınlatıcı bir **düşünce deneyi** yapar: Ağdaki her yönlen
       <line x1="164" y1="72" x2="202" y2="72" stroke="#181a14" stroke-width="1.6"/>
       <text x="183" y="114" text-anchor="middle" font-size="8.8" fill="#181a14">Yönlendiriciler kendi aralarında</text>
       <text x="183" y="130" text-anchor="middle" font-size="8.8" fill="#181a14">mesajlaşarak tabloları dağıtık hesaplar</text>
-
       <rect x="374" y="16" width="326" height="134" fill="#f8fafc" stroke="#0f766e" stroke-width="1.5"/>
       <text x="537" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">SDN: Mantıksal Merkezi Uzak Denetleyici</text>
       <rect x="457" y="48" width="160" height="28" fill="#0f766e"/>

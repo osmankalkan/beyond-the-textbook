@@ -31,7 +31,6 @@ Binlerce yönlendiriciden, anahtardan, güvenlik duvarından ve sunucudan oluşa
       <text x="184" y="66" text-anchor="middle" font-size="9" fill="#181a14">İstek-Yanıt: GetRequest · GetNext · SetRequest</text>
       <text x="184" y="88" text-anchor="middle" font-size="9" fill="#92400e">Olay Bildirimi: Cihaz → Sunucu Trap (Port 162)</text>
       <text x="184" y="114" text-anchor="middle" font-size="8.6" font-weight="700" fill="#181a14">En iyi kullanım: Canlı izleme ve sayaç toplama</text>
-
       <rect x="372" y="18" width="328" height="124" fill="#0f766e"/>
       <text x="536" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">NETCONF / YANG (SSH · XML RPC)</text>
       <text x="536" y="66" text-anchor="middle" font-size="9" fill="#ffffff">Komutlar: &lt;get-config&gt; · &lt;edit-config&gt; · &lt;commit&gt;</text>

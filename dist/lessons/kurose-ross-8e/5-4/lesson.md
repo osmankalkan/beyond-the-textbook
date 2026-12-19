@@ -44,22 +44,16 @@ Kitaptaki meşhur **A, B, C (omurga sağlayıcıları) ve W, X, Y (müşteri ağ
     <svg viewBox="0 0 720 175" role="img" aria-label="BGP politika yönlendirmesi: A, B, C sağlayıcıları ve çift bağlantılı müşteri X">
       <rect x="280" y="14" width="160" height="36" fill="#0f766e"/>
       <text x="360" y="36" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">A (Omurga Sağlayıcı)</text>
-
       <rect x="80" y="70" width="160" height="36" fill="#0f766e"/>
       <text x="160" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">B (Sağlayıcı)</text>
-
       <rect x="480" y="70" width="160" height="36" fill="#0f766e"/>
       <text x="560" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">C (Sağlayıcı)</text>
-
       <rect x="24" y="130" width="130" height="32" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="89" y="150" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">W (Müşteri)</text>
-
       <rect x="280" y="130" width="160" height="32" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="360" y="150" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">X (Çift Bağlı Müşteri)</text>
-
       <rect x="566" y="130" width="130" height="32" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="631" y="150" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">Y (Müşteri)</text>
-
       <line x1="280" y1="32" x2="180" y2="70" stroke="#181a14" stroke-width="1.8"/>
       <line x1="440" y1="32" x2="540" y2="70" stroke="#181a14" stroke-width="1.8"/>
       <line x1="240" y1="88" x2="480" y2="88" stroke="#181a14" stroke-width="1.8"/>

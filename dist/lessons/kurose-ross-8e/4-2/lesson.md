@@ -25,22 +25,18 @@ Kurose & Ross yönlendiricinin içini bir **döner kavşağa (roundabout)** benz
       <line x1="290" y1="46" x2="120" y2="72" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="4 3"/>
       <line x1="430" y1="46" x2="600" y2="72" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="4 3"/>
       <text x="170" y="60" text-anchor="middle" font-size="8" fill="#0f766e">Gölge tablo kopyası</text>
-
       <rect x="20" y="72" width="190" height="84" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="115" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Giriş Portları</text>
       <text x="115" y="116" text-anchor="middle" font-size="8.8" fill="#181a14">Hat sonlandırma · L2</text>
       <text x="115" y="134" text-anchor="middle" font-size="8.8" fill="#92400e">LPM Sorgu + Giriş Kuyruğu</text>
-
       <rect x="265" y="72" width="190" height="84" fill="#181a14"/>
       <text x="360" y="104" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Anahtarlama Dokusu</text>
       <text x="360" y="124" text-anchor="middle" font-size="8.6" fill="#fef3c7">Bellek · Veri Yolu · Çapraz Çubuk</text>
       <text x="360" y="142" text-anchor="middle" font-size="8.4" fill="#dcfce7">(Donanım · Nanosaniye)</text>
-
       <rect x="510" y="72" width="190" height="84" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="605" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Çıkış Portları</text>
       <text x="605" y="116" text-anchor="middle" font-size="8.8" fill="#181a14">Tampon + Zamanlayıcı</text>
       <text x="605" y="134" text-anchor="middle" font-size="8.8" fill="#059669">L2 Sarmalama · Hat İletimi</text>
-
       <line x1="210" y1="114" x2="265" y2="114" stroke="#181a14" stroke-width="2"/>
       <line x1="455" y1="114" x2="510" y2="114" stroke="#181a14" stroke-width="2"/>
     </svg>

@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T("5.7 sınav sorularında SNMP (UDP, MIB, Trap, izleme) ile NETCONF/YANG (SSH/TLS, XML RPC, YANG şema, atomik işlem) ayrımını net yap.", "On 5.7 exams, clearly distinguish SNMP (UDP, MIB, Trap, monitoring) from NETCONF/YANG (SSH/TLS, XML RPC, YANG schemas, atomic transactions)."),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T("5.7 sınav sorularında SNMP (UDP, MIB, Trap, izleme) ile NETCONF/YANG (SSH/TLS, XML RPC, YANG şema, atomik işlem) ayrımını net yap.", "On 5.7 exams, clearly distinguish SNMP (UDP, MIB, Trap, monitoring) from NETCONF/YANG (SSH/TLS, XML RPC, YANG schemas, atomic transactions).") },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

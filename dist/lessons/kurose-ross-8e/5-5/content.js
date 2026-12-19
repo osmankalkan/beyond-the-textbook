@@ -13,7 +13,7 @@ export const kurose55Lesson = {
   pdfPages: '422–433',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-5/lesson.md', en: 'lessons/kurose-ross-8e/5-5/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-5/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-5/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-5/inline.json',
   downloadName: { tr: 'sdn-denetim-duzlemi.md', en: 'sdn-control-plane.md' },
   labFamily: 'sdn-control',
   highlights: {

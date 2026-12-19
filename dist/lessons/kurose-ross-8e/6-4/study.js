@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.4 sınav sorularında yönlendirici geçişinde IP vs MAC değişimini, kendi öğrenen anahtar tablosunu ve 802.1Q VLAN trunk etiketini hatasız uygula.', 'On 6.4 exams, nail IP vs MAC rewriting across routers, self-learning switch tables, and 802.1Q VLAN trunk tags.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.4 sınav sorularında yönlendirici geçişinde IP vs MAC değişimini, kendi öğrenen anahtar tablosunu ve 802.1Q VLAN trunk etiketini hatasız uygula.', 'On 6.4 exams, nail IP vs MAC rewriting across routers, self-learning switch tables, and 802.1Q VLAN trunk tags.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

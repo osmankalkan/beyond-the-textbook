@@ -31,7 +31,6 @@ Keeping a network of thousands of routers, switches, firewalls, and servers heal
       <text x="184" y="66" text-anchor="middle" font-size="9" fill="#181a14">Request-Response: GetRequest · GetNext · SetRequest</text>
       <text x="184" y="88" text-anchor="middle" font-size="9" fill="#92400e">Alerts: Device → Server Trap (Port 162)</text>
       <text x="184" y="114" text-anchor="middle" font-size="8.6" font-weight="700" fill="#181a14">Best for: Live monitoring and counter polling</text>
-
       <rect x="372" y="18" width="328" height="124" fill="#0f766e"/>
       <text x="536" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">NETCONF / YANG (SSH · XML RPC)</text>
       <text x="536" y="66" text-anchor="middle" font-size="9" fill="#ffffff">Operations: &lt;get-config&gt; · &lt;edit-config&gt; · &lt;commit&gt;</text>

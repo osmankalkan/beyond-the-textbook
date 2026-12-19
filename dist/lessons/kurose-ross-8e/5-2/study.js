@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T("5.2 sınav sorularında Dijkstra adım tablosunu (N’, D(v), p(v)) hatasız doldurmayı ve DV’de count-to-infinity ile Poisoned Reverse sınırını bilmeyi hedefle.", "For 5.2 exams, master Dijkstra step tables (N’, D(v), p(v)) and DV count-to-infinity plus Poisoned Reverse limits."),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T("5.2 sınav sorularında Dijkstra adım tablosunu (N’, D(v), p(v)) hatasız doldurmayı ve DV’de count-to-infinity ile Poisoned Reverse sınırını bilmeyi hedefle.", "For 5.2 exams, master Dijkstra step tables (N’, D(v), p(v)) and DV count-to-infinity plus Poisoned Reverse limits.") },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

@@ -29,7 +29,6 @@ In **Software-Defined Networking (SDN)**, the control plane is separated from ph
       <text x="183" y="86" text-anchor="middle" font-size="9.2" fill="#92400e">Peers exchange OSPF / BGP messages</text>
       <text x="183" y="110" text-anchor="middle" font-size="9" fill="#181a14">Local forwarding table computed inside box</text>
       <text x="183" y="132" text-anchor="middle" font-size="8.6" font-weight="700" fill="#181a14">Examples: Classic enterprise &amp; ISP routers</text>
-
       <rect x="372" y="16" width="330" height="134" fill="#0f766e"/>
       <text x="537" y="40" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2. Logically Centralized Control (SDN)</text>
       <text x="537" y="64" text-anchor="middle" font-size="9.2" fill="#ffffff">Remote software controller sees full topology</text>

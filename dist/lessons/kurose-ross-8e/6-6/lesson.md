@@ -24,21 +24,18 @@ Eski veri merkezleri tek bir **hiyerarşik ağaç** (Sınır Yönlendirici → E
       <text x="360" y="31" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Tier-1 (Spine 2)</text>
       <rect x="490" y="12" width="100" height="30" fill="#0f766e"/>
       <text x="540" y="31" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Tier-1 (Spine 3)</text>
-
       <rect x="80" y="68" width="110" height="30" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="135" y="87" text-anchor="middle" font-size="9.2" font-weight="700" fill="#181a14">Tier-2 (Leaf A)</text>
       <rect x="305" y="68" width="110" height="30" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="360" y="87" text-anchor="middle" font-size="9.2" font-weight="700" fill="#181a14">Tier-2 (Leaf B)</text>
       <rect x="530" y="68" width="110" height="30" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="585" y="87" text-anchor="middle" font-size="9.2" font-weight="700" fill="#181a14">Tier-2 (Leaf C)</text>
-
       <rect x="80" y="118" width="110" height="26" fill="#dcfce7" stroke="#059669" stroke-width="1.4"/>
       <text x="135" y="135" text-anchor="middle" font-size="8.6" font-weight="700" fill="#181a14">ToR + Kabin 1</text>
       <rect x="305" y="118" width="110" height="26" fill="#dcfce7" stroke="#059669" stroke-width="1.4"/>
       <text x="360" y="135" text-anchor="middle" font-size="8.6" font-weight="700" fill="#181a14">ToR + Kabin 2</text>
       <rect x="530" y="118" width="110" height="26" fill="#dcfce7" stroke="#059669" stroke-width="1.4"/>
       <text x="585" y="135" text-anchor="middle" font-size="8.6" font-weight="700" fill="#181a14">ToR + Kabin 3</text>
-
       <line x1="180" y1="42" x2="135" y2="68" stroke="#181a14" stroke-width="1.4"/>
       <line x1="180" y1="42" x2="360" y2="68" stroke="#181a14" stroke-width="1.4"/>
       <line x1="180" y1="42" x2="585" y2="68" stroke="#181a14" stroke-width="1.4"/>

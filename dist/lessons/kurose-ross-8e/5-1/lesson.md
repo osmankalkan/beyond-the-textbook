@@ -29,7 +29,6 @@ Geleneksel İnternet mimarisinde **her yönlendiricinin içinde** bir yönlendir
       <text x="183" y="86" text-anchor="middle" font-size="9.2" fill="#92400e">OSPF / BGP ile komşular arası mesajlaşma</text>
       <text x="183" y="110" text-anchor="middle" font-size="9" fill="#181a14">Yerel iletim tablosu kutunun içinde üretilir</text>
       <text x="183" y="132" text-anchor="middle" font-size="8.6" font-weight="700" fill="#181a14">Örnek: Klasik kurumsal &amp; İSS yönlendiricileri</text>
-
       <rect x="372" y="16" width="330" height="134" fill="#0f766e"/>
       <text x="537" y="40" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2. Mantıksal Merkezi Denetim (SDN)</text>
       <text x="537" y="64" text-anchor="middle" font-size="9.2" fill="#ffffff">Uzak yazılım denetleyicisi tüm topolojiyi görür</text>

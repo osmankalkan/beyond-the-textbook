@@ -13,7 +13,7 @@ export const kurose67Lesson = {
   pdfPages: '523–528',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-7/lesson.md', en: 'lessons/kurose-ross-8e/6-7/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-7/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-7/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-7/inline.json',
   downloadName: { tr: 'bir-web-isteginin-yasaminda-bir-gun.md', en: 'day-in-the-life-of-web-request.md' },
   labFamily: 'web-request-day',
   highlights: {

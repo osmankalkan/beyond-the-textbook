@@ -31,13 +31,11 @@ Bağlantı katmanı neredeyse tamamen **Ağ Arayüz Kartı (NIC — Network Inte
       <text x="144" y="68" text-anchor="middle" font-size="9" fill="#181a14">Uygulama · Taşıma (TCP/UDP) · Ağ (IP)</text>
       <text x="144" y="92" text-anchor="middle" font-size="8.8" fill="#92400e">Bağ Katmanı Yazılım Sürücüsü</text>
       <text x="144" y="114" text-anchor="middle" font-size="8.4" fill="#181a14">(Adresleme bilgisi &amp; üst katman arayüzü)</text>
-
       <rect x="330" y="20" width="366" height="114" fill="#0f766e"/>
       <text x="513" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Ağ Arayüz Kartı (NIC — Donanım Çipi)</text>
       <text x="513" y="70" text-anchor="middle" font-size="9" fill="#fef3c7">Bağ Katmanı Denetleyicisi: Çerçeveleme · MAC · CRC</text>
       <text x="513" y="94" text-anchor="middle" font-size="9" fill="#dcfce7">Fiziksel Katman: Bit → Elektrik / Radyo / Işık Sinyali</text>
       <text x="513" y="116" text-anchor="middle" font-size="8.4" fill="#ffffff">Sistem Veri Yolu (PCIe) ile CPU’ya bağlıdır</text>
-
       <line x1="264" y1="77" x2="330" y2="77" stroke="#181a14" stroke-width="2.2"/>
       <text x="297" y="68" text-anchor="middle" font-size="8.2" font-weight="700" fill="#181a14">PCIe</text>
     </svg>

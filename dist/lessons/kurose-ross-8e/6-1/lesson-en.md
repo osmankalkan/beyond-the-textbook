@@ -31,13 +31,11 @@ The link layer lives primarily inside a dedicated chip on the **Network Interfac
       <text x="144" y="68" text-anchor="middle" font-size="9" fill="#181a14">App · Transport (TCP/UDP) · Network (IP)</text>
       <text x="144" y="92" text-anchor="middle" font-size="8.8" fill="#92400e">Link-Layer Software Driver</text>
       <text x="144" y="114" text-anchor="middle" font-size="8.4" fill="#181a14">(Addressing setup &amp; IP handoff)</text>
-
       <rect x="330" y="20" width="366" height="114" fill="#0f766e"/>
       <text x="513" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Network Interface Card (NIC Hardware)</text>
       <text x="513" y="70" text-anchor="middle" font-size="9" fill="#fef3c7">Link Controller: Framing · MAC · CRC Check</text>
       <text x="513" y="94" text-anchor="middle" font-size="9" fill="#dcfce7">Physical Layer: Bits → Voltage / Radio / Light</text>
       <text x="513" y="116" text-anchor="middle" font-size="8.4" fill="#ffffff">Connected to host CPU via system bus (PCIe)</text>
-
       <line x1="264" y1="77" x2="330" y2="77" stroke="#181a14" stroke-width="2.2"/>
       <text x="297" y="68" text-anchor="middle" font-size="8.2" font-weight="700" fill="#181a14">PCIe</text>
     </svg>

@@ -13,7 +13,7 @@ export const kurose65Lesson = {
   pdfPages: '512–515',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-5/lesson.md', en: 'lessons/kurose-ross-8e/6-5/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-5/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-5/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-5/inline.json',
   downloadName: { tr: 'baglanti-sanallastirma-mpls.md', en: 'link-virtualization-mpls.md' },
   labFamily: 'mpls-virtualization',
   highlights: {

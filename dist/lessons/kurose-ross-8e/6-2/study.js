@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T('6.2 sınavlarında CRC modulo-2 bölmesini (D=101110, G=1001 → R=011) ve 1B vs 2B eşlik farkını hatasız yap.', 'On 6.2 exams, master CRC modulo-2 division (D=101110, G=1001 → R=011) and 1D vs 2D parity capabilities.'),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T('6.2 sınavlarında CRC modulo-2 bölmesini (D=101110, G=1001 → R=011) ve 1B vs 2B eşlik farkını hatasız yap.', 'On 6.2 exams, master CRC modulo-2 division (D=101110, G=1001 → R=011) and 1D vs 2D parity capabilities.') },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

@@ -51,10 +51,8 @@ The Internet protocol stack forms an **hourglass**: dozens of application and tr
       <polygon points="140,12 580,12 415,74 305,74" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="360" y="34" text-anchor="middle" font-size="10" font-weight="700" fill="#181a14">HTTP · SMTP · DNS · DASH · QUIC</text>
       <text x="360" y="56" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">TCP · UDP</text>
-
       <rect x="305" y="74" width="110" height="28" fill="#0f766e"/>
       <text x="360" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">IP (Narrow Waist)</text>
-
       <polygon points="305,102 415,102 580,164 140,164" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="360" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">Ethernet · WiFi · 5G/PDCP · Bluetooth · PPP</text>
       <text x="360" y="150" text-anchor="middle" font-size="9" fill="#059669">Copper · Radio · Fiber</text>

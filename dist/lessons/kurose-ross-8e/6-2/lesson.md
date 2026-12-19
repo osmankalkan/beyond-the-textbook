@@ -43,16 +43,13 @@ $$D \cdot 2^r + R = n G$$
       <text x="125" y="48" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Gönderici NIC</text>
       <text x="125" y="70" text-anchor="middle" font-size="9" fill="#181a14">D = 101110 · G = 1001 (r=3)</text>
       <text x="125" y="92" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">R = 101110000 mod₂ 1001 = 011</text>
-
       <rect x="275" y="42" width="170" height="56" fill="#0f766e"/>
       <text x="360" y="66" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">Gönderilen &lt;D, R&gt;</text>
       <text x="360" y="86" text-anchor="middle" font-size="10" font-weight="700" fill="#fef3c7">101110 | 011</text>
-
       <rect x="490" y="24" width="210" height="92" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="595" y="48" text-anchor="middle" font-size="10.5" font-weight="700" fill="#181a14">Alıcı NIC</text>
       <text x="595" y="70" text-anchor="middle" font-size="9" fill="#181a14">Gelen &lt;D,R&gt; ÷₂ G (1001)</text>
       <text x="595" y="92" text-anchor="middle" font-size="9" font-weight="700" fill="#059669">Kalan = 000 → Geçerli!</text>
-
       <line x1="230" y1="70" x2="275" y2="70" stroke="#181a14" stroke-width="2"/>
       <line x1="445" y1="70" x2="490" y2="70" stroke="#181a14" stroke-width="2"/>
     </svg>

@@ -13,7 +13,7 @@ export const kurose62Lesson = {
   pdfPages: '465–471',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-2/lesson.md', en: 'lessons/kurose-ross-8e/6-2/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-2/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-2/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-2/inline.json',
   downloadName: { tr: 'hata-sezme-ve-crc.md', en: 'error-detection-and-crc.md' },
   labFamily: 'error-detection',
   highlights: {

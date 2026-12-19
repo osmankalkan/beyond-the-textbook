@@ -13,7 +13,7 @@ export const kurose66Lesson = {
   pdfPages: '516–522',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-6/lesson.md', en: 'lessons/kurose-ross-8e/6-6/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-6/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-6/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-6/inline.json',
   downloadName: { tr: 'veri-merkezi-aglari.md', en: 'data-center-networking.md' },
   labFamily: 'datacenter-networks',
   highlights: {

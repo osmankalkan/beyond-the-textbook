@@ -13,7 +13,7 @@ export const kurose58Lesson = {
   pdfPages: '447',
   lessonPath: { tr: 'lessons/kurose-ross-8e/5-8/lesson.md', en: 'lessons/kurose-ross-8e/5-8/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/5-8/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/5-8/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/5-8/inline.json',
   downloadName: { tr: 'bolum-5-ozet-denetim-duzlemi.md', en: 'chapter-5-summary-control-plane.md' },
   labFamily: 'controlplane-review',
   highlights: {

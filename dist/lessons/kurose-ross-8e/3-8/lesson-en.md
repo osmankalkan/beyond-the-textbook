@@ -22,7 +22,6 @@ TCP and UDP have served the Internet for over 40 years, yet rolling out new kern
       <text x="184" y="66" text-anchor="middle" font-size="9" fill="#181a14">2–3 RTT separate setup</text>
       <text x="184" y="88" text-anchor="middle" font-size="9" fill="#92400e">Single TCP stream → HOL blocking</text>
       <text x="184" y="110" text-anchor="middle" font-size="8.5" fill="#181a14">Transport: TCP (OS kernel)</text>
-
       <rect x="376" y="18" width="320" height="108" fill="#0f766e"/>
       <text x="536" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">HTTP/3 (QUIC / UDP)</text>
       <text x="536" y="66" text-anchor="middle" font-size="9" fill="#ffffff">1 RTT combined setup (+crypto)</text>

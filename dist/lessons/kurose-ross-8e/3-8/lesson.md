@@ -22,7 +22,6 @@ QUIC (**Quick UDP Internet Connections**), HTTP/3’ün altındaki modern protok
       <text x="184" y="66" text-anchor="middle" font-size="9" fill="#181a14">2–3 RTT ayrı kurulum</text>
       <text x="184" y="88" text-anchor="middle" font-size="9" fill="#92400e">Tek TCP akışı → HOL engelleme var</text>
       <text x="184" y="110" text-anchor="middle" font-size="8.5" fill="#181a14">Alt taşıma: TCP (çekirdek)</text>
-
       <rect x="376" y="18" width="320" height="108" fill="#0f766e"/>
       <text x="536" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">HTTP/3 (QUIC / UDP)</text>
       <text x="536" y="66" text-anchor="middle" font-size="9" fill="#ffffff">1 RTT birleşik kurulum (+şifreleme)</text>

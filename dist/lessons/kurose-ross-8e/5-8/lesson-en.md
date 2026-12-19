@@ -24,23 +24,18 @@ In Chapter 5 we completed the network layer’s **control plane**—how routing 
       <rect x="14" y="28" width="124" height="62" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="76" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">5.2 Algorithms</text>
       <text x="76" y="72" text-anchor="middle" font-size="8.2" fill="#92400e">Dijkstra · Bellman-Ford</text>
-
       <rect x="156" y="28" width="124" height="62" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
       <text x="218" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">5.3 OSPF</text>
       <text x="218" y="72" text-anchor="middle" font-size="8.2" fill="#92400e">Intra-AS · Area 0</text>
-
       <rect x="298" y="28" width="124" height="62" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="360" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">5.4 BGP</text>
       <text x="360" y="72" text-anchor="middle" font-size="8.2" fill="#059669">Policy · Hot-Potato</text>
-
       <rect x="440" y="28" width="124" height="62" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
       <text x="502" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#181a14">5.5 SDN</text>
       <text x="502" y="72" text-anchor="middle" font-size="8.2" fill="#059669">3 Layers · OpenFlow</text>
-
       <rect x="582" y="28" width="124" height="62" fill="#0f766e"/>
       <text x="644" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">5.6–5.7 Ops</text>
       <text x="644" y="72" text-anchor="middle" font-size="8.2" fill="#dcfce7">ICMP · SNMP · YANG</text>
-
       <line x1="138" y1="59" x2="156" y2="59" stroke="#181a14" stroke-width="1.8"/>
       <line x1="280" y1="59" x2="298" y2="59" stroke="#181a14" stroke-width="1.8"/>
       <line x1="422" y1="59" x2="440" y2="59" stroke="#181a14" stroke-width="1.8"/>

@@ -29,7 +29,10 @@ export const studySupport = {
 };
 
 export const clinic = {
-  examBlueprint: T("5.5 sınav sorularında Kuzey/Güney yönlü arayüzleri ve OpenFlow mesaj yönlerini (Packet-in/Port-status vs Flow-mod/Packet-out) karıştırma.", "On 5.5 exams, never mix up Northbound vs Southbound interfaces or OpenFlow message directions (Packet-in/Port-status vs Flow-mod/Packet-out)."),
+  examBlueprint: [
+    { step: T('1. Ana kavram ve yöntem', '1. Core concept & method'), detail: T("5.5 sınav sorularında Kuzey/Güney yönlü arayüzleri ve OpenFlow mesaj yönlerini (Packet-in/Port-status vs Flow-mod/Packet-out) karıştırma.", "On 5.5 exams, never mix up Northbound vs Southbound interfaces or OpenFlow message directions (Packet-in/Port-status vs Flow-mod/Packet-out).") },
+    { step: T('2. Sık tuzak ve doğrulama', '2. Common trap & check'), detail: T('Terim, yön ve birimleri kontrol et; vaka çözümlerindeki tuzağa düşmeden yanıtını doğrula.', 'Verify terms, directions, and units; double-check against the exam trap before finalizing.') }
+  ],
   examClinic: [
     worked(
       10,

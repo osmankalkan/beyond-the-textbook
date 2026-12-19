@@ -13,7 +13,7 @@ export const kurose68Lesson = {
   pdfPages: '529',
   lessonPath: { tr: 'lessons/kurose-ross-8e/6-8/lesson.md', en: 'lessons/kurose-ross-8e/6-8/lesson-en.md' },
   mathPath: 'lessons/kurose-ross-8e/6-8/math.json',
-  inlineMathPath: 'lessons/kurose-ross-8e/6-8/inline.json',
+  inlinePath: 'lessons/kurose-ross-8e/6-8/inline.json',
   downloadName: { tr: 'bolum-6-ozet-baglanti-katmani.md', en: 'chapter-6-summary-link-layer.md' },
   labFamily: 'linklayer-review',
   highlights: {
