@@ -8,6 +8,7 @@ import {cooling, calibrateK, halfLife, targetTime, eulerCooling, building, build
 import {BOOKS, LEGACY_LESSON_ID, getBook, getLesson, localizeBook, findLessonBySection, migrateProgressStore, migrateNotesStore, countLessonProgress} from './content.js';
 import {normalizeLang, ui} from './i18n.js';
 import {createBookshelf} from './retro/bookshelf.js';
+import {createTutorWidget} from './core/tutor.js';
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let storageOK=true;
@@ -305,6 +306,7 @@ function applyActiveContext(){
   renderExamClinicSection();
   renderExercises();
   updateProgress();
+  if(tutorWidget)tutorWidget.updateContext();
 }
 
 function setLang(nextLang){
@@ -1053,6 +1055,26 @@ function collapseLessonSourceBlocks(container,language){
 }
 
 const lessonRepository=createLessonRepository();
+let tutorWidget=null;
+const tutorDialogEl=$('#tutor-dialog');
+if(tutorDialogEl){
+  tutorWidget=createTutorWidget({
+    dialog:tutorDialogEl,
+    trigger:$('#tutor-open-btn'),
+    t,
+    getContext:()=>({
+      lang,
+      lessonId:currentLesson.id,
+      lessonSection:currentLesson.section,
+      lessonTitle:currentLesson.title,
+      bookTitle:currentBook.title,
+      async getLessonMarkdown(){
+        const loaded=await lessonRepository.load(currentLesson);
+        return loaded?.markdown||'';
+      }
+    })
+  });
+}
 async function loadLesson(){
   const lesson=currentLesson, selectedLanguage=lang, targetKey=`${lesson.id}:${selectedLanguage}`;
   if(loadedLessonKey===targetKey)return;

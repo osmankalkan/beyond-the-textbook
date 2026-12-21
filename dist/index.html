@@ -150,6 +150,52 @@
     </div>
   </div>
 </dialog>
+<button type="button" class="tutor-fab" id="tutor-open-btn" aria-haspopup="dialog" aria-controls="tutor-dialog">
+  <span class="tutor-fab-bubble" data-tutor-trigger-label>Ders Asistanı</span>
+  <img class="tutor-fab-mascot" src="retro/tutor-cat.png" alt="" width="88" height="88" />
+</button>
+<dialog class="tutor-dialog" id="tutor-dialog" aria-labelledby="tutor-title">
+  <div class="tutor-sheet">
+    <header class="tutor-header">
+      <div class="tutor-header-left">
+        <img class="tutor-header-mascot" src="retro/tutor-cat.png" alt="" width="28" height="28" />
+        <div class="tutor-header-text">
+          <span id="tutor-title">Kütüphane Kedisi</span>
+          <small class="tutor-context-badge" id="tutor-context-badge">3.1</small>
+        </div>
+      </div>
+      <div class="tutor-header-actions">
+        <span class="tutor-status-dot" id="tutor-status-badge" title=""></span>
+        <button type="button" class="tutor-icon-btn" id="tutor-settings-toggle" aria-expanded="false" aria-controls="tutor-settings-panel" title="API Ayarları">⚙</button>
+        <button type="button" class="tutor-icon-btn" id="tutor-clear" title="Temizle">↺</button>
+        <button type="button" class="tutor-close" id="tutor-close" aria-label="Kapat">×</button>
+      </div>
+    </header>
+    <section class="tutor-settings-panel" id="tutor-settings-panel" hidden>
+      <p class="tutor-settings-hint" id="tutor-settings-hint"></p>
+      <div class="tutor-settings-row">
+        <label for="tutor-provider" id="tutor-provider-label">Sağlayıcı</label>
+        <select id="tutor-provider">
+          <option value="nvidia">NVIDIA NIM (build.nvidia.com · Llama 3.3 70B)</option>
+          <option value="gemini">Google Gemini (gemini-3.5-flash-lite)</option>
+        </select>
+      </div>
+      <div class="tutor-settings-row">
+        <label for="tutor-api-key" id="tutor-key-label">API Anahtarı</label>
+        <input type="password" id="tutor-api-key" autocomplete="off" spellcheck="false" placeholder="nvapi-... / AIza..." />
+      </div>
+      <div class="tutor-settings-actions">
+        <button type="button" class="button primary" id="tutor-key-save">Kaydet</button>
+        <button type="button" class="button secondary" id="tutor-key-clear">Anahtarı sil</button>
+      </div>
+    </section>
+    <div class="tutor-thread" id="tutor-thread" aria-live="polite"></div>
+    <form class="tutor-form" id="tutor-form">
+      <input type="text" id="tutor-input" autocomplete="off" placeholder="Bu dersle ilgili sorunu yaz…" required />
+      <button type="submit" class="button primary" id="tutor-send">Sor</button>
+    </form>
+  </div>
+</dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 <script type="module" src="retro/room.js"></script>
 <script type="module" src="app.js"></script>
