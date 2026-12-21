@@ -103,7 +103,7 @@
   box-shadow: var(--edge);
   color: var(--ink);
 }
-.map-search:focus-within { outline: 2px solid var(--green); outline-offset: 3px; }
+.map-search:focus-within { outline: none; border-color: var(--ink); }
 .chapter-list { gap: 18px; align-items: start; }
 .chapter-card { padding: 0; }
 .chapter-card summary {
