@@ -2,7 +2,14 @@ import { escapeHtml as escape } from './html.js';
 
 const STORAGE_KEY_API = 'btt-tutor-api-key';
 const STORAGE_KEY_PROVIDER = 'btt-tutor-provider';
+const STORAGE_KEY_MASCOT = 'btt-tutor-mascot';
 const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
+
+export const TUTOR_MASCOTS = {
+  mac: { id: 'mac', src: 'retro/tutor-mac.png', tr: 'Mini Mac', en: 'Mini Mac' },
+  cat: { id: 'cat', src: 'retro/tutor-cat.png', tr: 'Kütüphane Kedisi', en: 'Library Cat' },
+  book: { id: 'book', src: 'retro/tutor-book.png', tr: 'Konuşan Kitap', en: 'Study Book' }
+};
 
 function readStorage(key, fallback = '') {
   try {
@@ -160,15 +167,23 @@ export function createTutorWidget({ dialog, trigger, getContext, t }) {
 
   let userProvider = readStorage(STORAGE_KEY_PROVIDER, 'nvidia');
   let userApiKey = readStorage(STORAGE_KEY_API, '');
+  let userMascot = readStorage(STORAGE_KEY_MASCOT, 'mac');
+  if (!TUTOR_MASCOTS[userMascot]) userMascot = 'mac';
+
+  const getMascot = () => TUTOR_MASCOTS[userMascot] || TUTOR_MASCOTS.mac;
 
   const els = {
     title: dialog.querySelector('#tutor-title'),
+    headerMascot: dialog.querySelector('.tutor-header-mascot'),
+    fabMascot: trigger ? trigger.querySelector('.tutor-fab-mascot') : null,
     contextBadge: dialog.querySelector('#tutor-context-badge'),
     statusBadge: dialog.querySelector('#tutor-status-badge'),
     closeBtn: dialog.querySelector('#tutor-close'),
     clearBtn: dialog.querySelector('#tutor-clear'),
     settingsToggle: dialog.querySelector('#tutor-settings-toggle'),
     settingsPanel: dialog.querySelector('#tutor-settings-panel'),
+    mascotLabel: dialog.querySelector('#tutor-mascot-label'),
+    mascotPicker: dialog.querySelector('#tutor-mascot-picker'),
     settingsHint: dialog.querySelector('#tutor-settings-hint'),
     providerLabel: dialog.querySelector('#tutor-provider-label'),
     providerSelect: dialog.querySelector('#tutor-provider'),
@@ -240,15 +255,41 @@ export function createTutorWidget({ dialog, trigger, getContext, t }) {
         ];
   }
 
+  function renderMascotPicker() {
+    if (!els.mascotPicker) return;
+    const isEn = activeLang === 'en';
+    els.mascotPicker.innerHTML = Object.values(TUTOR_MASCOTS)
+      .map((m) => {
+        const label = isEn ? m.en : m.tr;
+        const active = m.id === userMascot;
+        return `<button type="button" class="tutor-mascot-opt${active ? ' is-active' : ''}" data-mascot="${m.id}" aria-pressed="${active}">
+          <img src="${m.src}" alt="" width="34" height="34" />
+          <span>${escape(label)}</span>
+        </button>`;
+      })
+      .join('');
+    els.mascotPicker.querySelectorAll('[data-mascot]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextId = btn.dataset.mascot;
+        if (TUTOR_MASCOTS[nextId]) {
+          userMascot = nextId;
+          writeStorage(STORAGE_KEY_MASCOT, userMascot);
+          renderChrome();
+        }
+      });
+    });
+  }
+
   function renderThread() {
     const tr = activeLang === 'tr';
+    const mascot = getMascot();
     if (!messages.length) {
       const prompts = getQuickPrompts();
       const chipsHtml = prompts
         .map((p, idx) => `<button type="button" class="tutor-chip" data-qidx="${idx}">${escape(p.label)}</button>`)
         .join('');
       els.thread.innerHTML = `<div class="tutor-welcome">
-        <img class="tutor-empty-mascot" src="retro/tutor-cat.png" alt="" width="72" height="72" />
+        <img class="tutor-empty-mascot" src="${mascot.src}" alt="" width="72" height="72" />
         <p class="tutor-welcome-text">${escape(
           tr
             ? 'Aktif ders notu önümde açık. Aklına takılanı sorabilir ya da aşağıdan bir başlangıç seçebilirsin.'
@@ -269,7 +310,7 @@ export function createTutorWidget({ dialog, trigger, getContext, t }) {
         const cls = m.role === 'user' ? 'tutor-msg is-user' : m.error ? 'tutor-msg is-error' : 'tutor-msg is-assistant';
         const body = m.role === 'user' ? `<p>${escape(m.text)}</p>` : formatTutorReply(m.text);
         const thinkingCls = m.loading ? ' is-thinking' : '';
-        const avatar = m.role === 'user' ? '' : `<img class="tutor-msg-avatar${thinkingCls}" src="retro/tutor-cat.png" alt="" width="30" height="30" />`;
+        const avatar = m.role === 'user' ? '' : `<img class="tutor-msg-avatar${thinkingCls}" src="${mascot.src}" alt="" width="30" height="30" />`;
         return `<article class="${cls}">${avatar}<div class="tutor-bubble">${body}</div></article>`;
       })
       .join('');
@@ -279,17 +320,22 @@ export function createTutorWidget({ dialog, trigger, getContext, t }) {
   function renderChrome() {
     const ctx = getContext();
     activeLang = ctx.lang === 'en' ? 'en' : 'tr';
+    const mascot = getMascot();
+    const mascotName = activeLang === 'en' ? mascot.en : mascot.tr;
     if (trigger) {
       trigger.querySelector('[data-tutor-trigger-label]').textContent = t('tutorOpenBtn');
       trigger.setAttribute('aria-label', t('tutorOpenBtn'));
     }
-    els.title.textContent = t('tutorOpenBtn');
+    if (els.fabMascot) els.fabMascot.src = mascot.src;
+    if (els.headerMascot) els.headerMascot.src = mascot.src;
+    els.title.textContent = mascotName;
     els.contextBadge.textContent = `${ctx.lessonSection} · ${ctx.lessonTitle}`;
     els.closeBtn.setAttribute('aria-label', t('retroClose'));
     els.clearBtn.title = t('tutorClearBtn');
     els.clearBtn.setAttribute('aria-label', t('tutorClearBtn'));
     els.settingsToggle.title = t('tutorSettingsLabel');
     els.settingsToggle.setAttribute('aria-label', t('tutorSettingsLabel'));
+    if (els.mascotLabel) els.mascotLabel.textContent = t('tutorMascotLabel');
     els.settingsHint.textContent = t('tutorSettingsHint');
     els.providerLabel.textContent = t('tutorProviderLabel');
     els.keyLabel.textContent = t('tutorKeyLabel');
@@ -301,6 +347,7 @@ export function createTutorWidget({ dialog, trigger, getContext, t }) {
     els.providerSelect.value = userProvider;
     els.keyInput.value = userApiKey;
     renderStatus();
+    renderMascotPicker();
     renderThread();
   }
 

@@ -1,8 +1,8 @@
 # Beyond the Textbook
 
-An interactive study desk for mathematics and computer networking, in English and Turkish. Pick a textbook, work through a derivation, then test your prediction in a lab. Your notes and progress stay in your browser.
+An interactive study desk that turns textbooks into bilingual (English & Turkish) web workspaces — starting with engineering mathematics and computer networking, with more subjects and books on the way. Pick a book, work through a derivation, test your prediction in a lab, or ask the Library Cat. Your notes and progress stay in your browser.
 
-![The study desktop with its two-book shelf, adjustable focus timer and quick note](docs/images/desktop.webp)
+![The study desktop with its two-book shelf, adjustable focus timer, quick note, and Library Cat assistant](docs/images/desktop.webp)
 
 ## On the shelf
 
@@ -10,8 +10,9 @@ An interactive study desk for mathematics and computer networking, in English an
 | --- | --- |
 | *Differential Equations for Engineers* · Wei-Chau Xie | 26 lessons, from first-order equations to Laplace transforms and linear systems |
 | *Computer Networking: A Top-Down Approach* · Kurose & Ross, 8th ed. | 65 lessons covering all 8 chapters (1.1–8.10) |
+| *More textbooks coming soon* | Planned across operating systems, algorithms, databases, and other core subjects |
 
-Each lesson pairs bilingual notes (English and Turkish) and inline diagrams with interactive labs, worked exam cases, practice questions, and an optional Study Tutor that answers questions grounded in the active lesson. Source references stay tucked inside collapsible `Source` / `Kaynak` toggles to keep the reading view focused.
+Each lesson pairs bilingual notes (English and Turkish) and inline diagrams with interactive labs, worked exam cases, practice questions, and an optional Library Cat assistant that answers questions grounded in the active lesson. Source references stay tucked inside collapsible `Source` / `Kaynak` toggles to keep the reading view focused.
 
 ![Networking lesson with an Internet topology diagram, lesson outline, and source references](docs/images/networking-lesson.webp)
 
@@ -22,7 +23,7 @@ With Node.js installed, run `npm start` and open the local address printed in th
 - Run `npm test` to check the models, lesson content, formulas, lab lifecycle, and tutor proxy (252 tests).
 - Run `python3 build_math.py` after editing LaTeX equations in lesson Markdown files.
 
-## Study Tutor (optional)
+## Library Cat (optional)
 
 Click the **Library Cat** icon in the bottom-right corner to ask questions about the active lesson.
 

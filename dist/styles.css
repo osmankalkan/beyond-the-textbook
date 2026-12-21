@@ -442,6 +442,22 @@ body.math-reference-open{overflow:hidden}
   font-size: 12.5px;
 }
 .tutor-settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.tutor-mascot-picker { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tutor-mascot-opt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 4px;
+  border: 1.5px solid #181816;
+  background: #fffdf7;
+  color: #181816;
+  font: 600 11px/1.15 var(--font-mono, ui-monospace, monospace);
+  cursor: pointer;
+}
+.tutor-mascot-opt img { image-rendering: pixelated; width: 34px; height: 34px; }
+.tutor-mascot-opt:hover { background: #fef3c7; }
+.tutor-mascot-opt.is-active { background: #dce7df; box-shadow: 2px 2px 0 #181816; }
 .tutor-thread {
   flex: 1 1 auto;
   width: 100%;
