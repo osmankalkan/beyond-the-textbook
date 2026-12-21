@@ -56,20 +56,21 @@ html[data-view="library"] :is(.desk-head, .page-footer) { display: none; }
 .library-side { display: grid; gap: 18px; padding-top: 24px; }
 .library-postcard {
   border: 1px solid var(--ink);
-  background: #f5d2b8 url('coast.png') center / 100% 100% no-repeat;
+  background: #f2c8b2 url('coast.png') center / cover no-repeat;
   image-rendering: pixelated;
   padding: 4% 5%;
   min-height: 195px;
-  aspect-ratio: 2.55;
+  aspect-ratio: 2.15;
 }
-.library-postcard .eyebrow { font: 700 11px var(--mono); text-transform: uppercase; color: var(--ink); }
+.library-postcard .eyebrow { font: 700 11px var(--mono); text-transform: uppercase; color: #36252c; }
 .library-postcard h1 {
   margin: 12px 0 0;
-  color: var(--ink);
+  color: #261b22;
   font: 400 clamp(47px, 6.4vw, 87px)/.84 Georgia, serif;
   letter-spacing: -.07em;
+  text-shadow: 0 1px 0 rgba(251, 247, 235, 0.45);
 }
-.library-postcard h1 span { color: #9b4a46; }
+.library-postcard h1 span { color: #a34d44; }
 #view-library .section-intro { margin: 0 14px; padding: 13px 0 8px; border-bottom: 1px solid var(--ink); }
 #view-library .section-intro h2 { font-size: 25px; margin: 0; }
 #view-library .section-intro > :is(p, #library-eyebrow) { display: none; }
