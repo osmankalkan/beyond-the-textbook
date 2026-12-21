@@ -1,6 +1,6 @@
 # Güncel proje durumu
 
-Son güncelleme: 24 Kasım 2026.
+Son güncelleme: 22 Aralık 2026.
 
 Xie kitabında yirmi altı çift dilli ders hazırdır: §1.1, §1.2, §2.1–§2.7, §3.1, §4.1–§4.5, §6.1–§6.7 ve §7.1–§7.5. Bölüm 1, 2, 4, 6 ve 7 eksiksiz tamamlanmıştır:
 
@@ -19,7 +19,7 @@ Her konu 11-14 soru, 4 çözümlü sınav vakası (20-22 puan), 2 rehberli düş
 
 Her hazır dersin okuma kenar çubuğunda bölüme özel bir “Türev & integral kuralları” düğmesi vardır. Düğme, sağdan açılan bir panelle yalnız o derste kullanılan türev ve integral alma kurallarını iki dilde gösterir; paneldeki formüller MathML olarak dizilir, klavye odağı panele taşınır ve Escape ile kapanır.
 
-Hesap veya LLM entegrasyonu yoktur. Notlar/ilerleme yerel tarayıcıda ders kimliğine göre tutulur. Kaynak PDF dağıtım ve Git dışıdır. npm start yerel adresi bildirir; port 4317 doluysa sonraki port kullanılır.
+Kullanıcı hesabı veya veritabanı yoktur. Notlar ve ilerleme yerel tarayıcıda ders kimliğine göre tutulur. İsteğe bağlı Ders Asistanı (NVIDIA NIM / Google Gemini) yerelde `.env` tabanlı `/api/ask` proxy’si veya tarayıcı içi BYOK anahtarıyla çalışır. Kaynak PDF dağıtım ve Git dışıdır. `npm start` yerel adresi bildirir; port 4317 doluysa sonraki port kullanılır.
 
 [GitHub deposu](https://github.com/osmankalkan/beyond-the-textbook). Commit ve push kullanıcı isteğiyle yapılır.
 
@@ -79,3 +79,11 @@ Kitap rafı, ders notu, rehber ve deney, sınav kliniği, kişisel not ve kitap 
 - **§2.6 Video Akışı ve CDN (`kurose-ross-8e:2.6`):** Basılı s. 143–152 (PDF s. 154–163), Şekil 2.25–2.26, R24–R25 ve P27 temelinde DASH, *Enter Deep*/*Bring Home*, DNS yönlendirmesi ve Netflix/YouTube vaka incelemeleriyle tamamlandı (`dist/models/video-cdn.js`, `dist/labs/video-cdn/controller.js`, `dist/lessons/kurose-ross-8e/2-6/`).
 - **§2.7 Soket Programlama (`kurose-ross-8e:2.7`):** Basılı s. 152–164 (PDF s. 163–175), Şekil 2.27–2.29, R26–R27 ve P28–P29 temelinde Python 3 `SOCK_DGRAM` vs `SOCK_STREAM`, `1 + n` soket sayısı ve port davranışlarıyla tamamlandı (`dist/models/socket-programming.js`, `dist/labs/socket-programming/controller.js`, `dist/lessons/kurose-ross-8e/2-7/`).
 - **§2.8 Özet — Uygulama Katmanı Tamamlandı (`kurose-ross-8e:2.8`):** Basılı s. 165–166 (PDF s. 176–177) temelinde §§2.1–2.7 uçtan uca URL→DNS→TCP→HTTP/DASH→CDN sentezi ve karar matrisiyle tamamlandı (`dist/models/app-review.js`, `dist/labs/app-review/controller.js`, `dist/lessons/kurose-ross-8e/2-8/`). Kurose & Ross 2. ünite (§2.1–§2.8) eksiksiz bitti.
+
+## 19–22 Aralık 2026 — Kurose & Ross 8/8 Ünite Tamamlandı + Ders Asistanı ve Masaüstü Yenilemesi
+
+- **Kurose & Ross 3.–8. Üniteler (`3.1–8.10`):** Taşıma Katmanı (3.1–3.9), Ağ Katmanı Veri Düzlemi (4.1–4.6), Ağ Katmanı Denetim Düzlemi (5.1–5.8), Bağlantı Katmanı ve LAN’lar (6.1–6.8), Kablosuz ve Mobil Ağlar (7.1–7.8) ile Bilgisayar Ağlarında Güvenlik (8.1–8.10) eksiksiz tamamlandı. Kurose & Ross 8. Baskı kitabının tüm 8 ünitesi (**65 ders**), Xie (2010) kitabının **26 dersi** ile birlikte toplam **91 hazır ders** yayında.
+- **Kalite ve şema düzeltmeleri:** Tüm Kurose & Ross derslerinde `<figure>` içi boş satır kaynaklı SVG kırılmaları, `examBlueprint` dizi şeması ve `inlinePath` satır içi MathML bağlantıları düzeltilip kalıcı otomatik testlere bağlandı.
+- **Hibrit Ders Asistanı & Kütüphane Kedisi:** `server.mjs` içine sıfır bağımlılıklı NVIDIA NIM (`build.nvidia.com`) ve Google Gemini (`gemini-3.5-flash-lite`) proxy’si (`/api/ask`, `/api/ask/status`) eklendi; `dist/core/tutor.js` ile aktif ders notunu `<lesson_data>` veri bloğu olarak kullanan, statik BYOK yedekli, Kütüphane Kedisi maskotlu sade sohbet penceresi kuruldu.
+- **Görsel yenileme:** Kütüphane kapak görseli (`dist/retro/coast.png`) yeni retro piksel-art sahil terası illüstrasyonuyla yenilendi; uygulama genelindeki yeşil odak çerçeveleri kaldırıldı.
+- **Doğrulama:** `npm test` **252 / 252** otomatik testle hatasız geçer.
